@@ -192,6 +192,8 @@ The shading is physically based and uses the metallic/roughness workflow. The Ca
 - **Clear Coat** - a second glossy layer above the base material: automotive clear coat, lacquered plastic, wet surfaces.
 - **Clear Coat Roughness** - blur of the highlights in the clear-coat layer: 0 means mirror-like clear coat, 1 means a matte coating.
 
+![Описание картинки](images/materials.png)
+
 ### Information Options
 
 In the Card Menu:
