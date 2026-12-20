@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="assets/icon.png" alt="MeshGarage" width="112">
-
-# MeshGarage
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.png">
+<img src="assets/logo-on-light.png" alt="MeshGarage" width="390">
+</picture>
 
 **An infinite 2D board for 3D models**
 
