@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/reference/ai-agents.md)
+
 # AI agents
 
 An AI agent can work in MeshGarage for you. It opens models, arranges them on the board, checks meshes and textures, and measures models. It also highlights problem areas, takes screenshots of the board, and reports what it finds. You describe the task in plain words, and the agent completes the steps. For this purpose, MeshGarage includes the program `mgcli.exe`. The program is in the folder where MeshGarage is installed.
@@ -178,3 +180,7 @@ To get more reliable results from a local model:
 - [Preferences](preferences.md)
 - [Check a mesh](../inspect/mesh-analysis.md)
 - [3D print checks](../print/print-checks.md)
+
+---
+
+[← Supported formats](../reference/formats.md) | [Contents](../README.md) | [License →](../reference/license.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/groups.md)
+
 # Group cards
 
 A group ties cards of the board together so that you can work with them as one. A group can hold, for example, the models of one character or of one supplier. It can contain model cards, scene cards, image cards, text notes, marks, and other groups. When you save a sorted project, every group becomes a folder.
@@ -59,3 +61,7 @@ A group that is left with fewer than two cards or groups disappears by itself.
 
 - [Rename models](rename.md)
 - [Outliner](outliner.md)
+
+---
+
+[← Outliner](../board/outliner.md) | [Contents](../README.md) | [Sort and arrange cards →](../board/sort.md)

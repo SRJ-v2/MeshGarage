@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/materials/textures.md)
+
 # Textures and slots
 
 The **Textures** panel in the card menu shows which textures each material of the model uses. In the same panel, you add, replace, turn off, and remove textures. The panel is visible when the menu is open for a single card, the card is in PBR mode, and the model has a UV layout.
@@ -94,3 +96,7 @@ Texture files can be in the PNG, JPG, TGA, BMP, TIFF, WebP, EXR, and HDR formats
 - [Find textures for a model](texture-search.md)
 - [Texture nodes and UV nodes](nodes.md)
 - [PBR materials and glass](pbr.md)
+
+---
+
+[← PBR materials and glass](../materials/pbr.md) | [Contents](../README.md) | [Find textures for a model →](../materials/texture-search.md)

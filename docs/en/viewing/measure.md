@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/viewing/measure.md)
+
 # Measure a model
 
 You can measure a model in two ways. The size rulers show the height, width, and depth of the whole model. The **Measure** tool measures the distance between any two points on the surface. All lengths are shown in the units that are set for the card in the **Units** row. See [Units and model size](units.md).
@@ -57,3 +59,7 @@ Rulers are saved with the board and appear in rendered images. On a small card, 
 - [Units and model size](units.md)
 - [Slice a model](slice.md)
 - [File Info panel](../inspect/file-info.md)
+
+---
+
+[← Slice a model](../viewing/slice.md) | [Contents](../README.md) | [Units and model size →](../viewing/units.md)

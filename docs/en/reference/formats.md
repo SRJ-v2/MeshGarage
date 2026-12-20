@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/reference/formats.md)
+
 # Supported formats
 
 This page lists the file formats that MeshGarage opens. For each format, it states which data the application reads from the file.
@@ -95,3 +97,7 @@ MeshGarage does not write or change model files. A sorted project holds exact co
 - [Open models and other files](../board/open-files.md)
 - [File Info panel](../inspect/file-info.md)
 - [Troubleshooting](troubleshooting.md)
+
+---
+
+[← Keyboard and mouse](../reference/shortcuts.md) | [Contents](../README.md) | [AI agents →](../reference/ai-agents.md)

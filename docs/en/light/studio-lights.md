@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/light/studio-lights.md)
+
 # Studio lights
 
 The studio lights are a set of three lights: **Key Light**, **Fill Light**, and **Rim Light**. They light every card the same way, so you can compare models under equal conditions. This page describes the options of the lights and the ways to change their direction and brightness.
@@ -73,3 +75,7 @@ The **Reset Global Lighting** button at the bottom of the board menu returns the
 - [HDRI lighting](hdri.md)
 - [AO Shadow and RT Shadow](shadows.md)
 - [Clay, PBR, and the Normals view](../viewing/shading.md)
+
+---
+
+[← Hide objects and explode a model](../viewing/parts.md) | [Contents](../README.md) | [HDRI lighting →](../light/hdri.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/inspect/mesh-errors.md)
+
 # Mesh errors and warnings
 
 This page lists every mesh error and warning that the **Mesh Analysis** section of the **File Info** panel shows after you click **Check Mesh**. For each one, the page says what it means, what it leads to, and how to repair it in a 3D program. To learn how to run the check, see [Check a mesh](mesh-analysis.md).
@@ -174,3 +176,7 @@ Concave polygons have four or more corners, and at least one of the corners is p
 - [Check a mesh](mesh-analysis.md)
 - [File Info panel](file-info.md)
 - [3D print checks](../print/print-checks.md)
+
+---
+
+[← Check a mesh](../inspect/mesh-analysis.md) | [Contents](../README.md) | [Play animation →](../animation/playback.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/print/print-checks.md)
+
 # 3D print checks
 
 The checks show which areas of a model will fail in printing or casting: walls that are too thin and relief that is too shallow. MeshGarage measures the wall thickness and the relief height on the model and highlights the problem areas. The checks only measure: the model file is not changed.
@@ -84,3 +86,7 @@ The highlights now show what will be too thin or too shallow at this size.
 - [Pieces and physics of print-in-place models](pieces-physics.md)
 - [Slice a model](../viewing/slice.md)
 - [Measure a model](../viewing/measure.md)
+
+---
+
+[← Cameras and lights of a file](../animation/file-cameras-lights.md) | [Contents](../README.md) | [Pieces and physics of print-in-place models →](../print/pieces-physics.md)

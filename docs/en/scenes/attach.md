@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/scenes/attach.md)
+
 # Attach a model to a scene
 
 On the board, you can place a model on another model without opening the Scene Editor. For example, put a hat on a head, a wheel on an axle, or a prop in a hand. The two cards become one scene card, and the model that you moved rests against the surface that you chose on the other model. The model files are not changed.
@@ -61,3 +63,7 @@ Press `Ctrl+Z` on the board. The model returns to its own card. While the toolba
 
 - [Scene cards](scenes.md)
 - [Scene Editor](scene-editor.md)
+
+---
+
+[← Scene Editor](../scenes/scene-editor.md) | [Contents](../README.md) | [Cameras and lights of a file →](../animation/file-cameras-lights.md)

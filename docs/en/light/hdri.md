@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/light/hdri.md)
+
 # HDRI lighting
 
 An HDRI map holds the light of a real place or of a studio as a panoramic image. MeshGarage lights cards in PBR mode with such a map, and the same map is visible in the reflections. A material looks the way it would look in that place. A board has one HDRI map for all its models. The map is loaded from a `.hdr` or `.exr` file.
@@ -79,3 +81,7 @@ By default, MeshGarage loads `.hdr` and `.exr` files as the HDRI map. This happe
 - [Studio lights](studio-lights.md)
 - [PBR materials and glass](../materials/pbr.md)
 - [Clay materials](../materials/clay.md)
+
+---
+
+[← Studio lights](../light/studio-lights.md) | [Contents](../README.md) | [AO Shadow and RT Shadow →](../light/shadows.md)

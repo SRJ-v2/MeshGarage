@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/viewing/shading.md)
+
 # Clay, PBR, and the Normals view
 
 A card shows its model in one of three ways: in Clay mode, in PBR mode, or in the Normals view. This page describes these three ways and the options that change the look of the surface.
@@ -65,3 +67,7 @@ The **Rendering** page of the **Preferences** window holds the PBR options that 
 - [Clay materials](../materials/clay.md)
 - [PBR materials and glass](../materials/pbr.md)
 - [Studio lights](../light/studio-lights.md)
+
+---
+
+[← Orbit, projection, and Turntable](../viewing/camera.md) | [Contents](../README.md) | [Slice a model →](../viewing/slice.md)

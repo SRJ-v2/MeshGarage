@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/board-settings.md)
+
 # Background, grid, and guides
 
 In the board menu, you set the look of the board: its background color, vignette, guides, grid, and the corner brackets of the selection. To open the board menu, right-click an empty area of the board.
@@ -77,3 +79,7 @@ MeshGarage remembers the board settings when you close the application, and it s
 
 - [Card menu and board menu](menus.md)
 - [Move around the board](navigate.md)
+
+---
+
+[← Text, marks, and images](../board/notes.md) | [Contents](../README.md) | [Orbit, projection, and Turntable →](../viewing/camera.md)

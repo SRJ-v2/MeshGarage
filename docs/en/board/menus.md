@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/menus.md)
+
 # Card menu and board menu
 
 Almost all the options of MeshGarage are in two menus: the card menu and the board menu. This page describes how these menus are organized and how to change what a menu contains, keep it open, move it, and resize it.
@@ -64,3 +66,7 @@ The **Interface Size** slider (**Menu** > **Preferences** > **General**) sets on
 
 - [Interface](../getting-started/interface.md)
 - [Preferences](../reference/preferences.md)
+
+---
+
+[← Move around the board](../board/navigate.md) | [Contents](../README.md) | [Outliner →](../board/outliner.md)

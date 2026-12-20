@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/viewing/camera.md)
+
 # Orbit, projection, and Turntable
 
 You can orbit the model in a card and look at it from any side. The **Camera** option switches the projection between perspective and orthographic, and the **Turntable** option turns the model continuously. The model always fills its card. To see the model larger, make the card larger or zoom in on the board.
@@ -68,3 +70,7 @@ When you open a saved board, **Turntable** is off on every card. The speed is sa
 - [Move around the board](../board/navigate.md)
 - [Clay, PBR, and the Normals view](shading.md)
 - [Keyboard and mouse](../reference/shortcuts.md)
+
+---
+
+[← Background, grid, and guides](../board/board-settings.md) | [Contents](../README.md) | [Clay, PBR, and the Normals view →](../viewing/shading.md)

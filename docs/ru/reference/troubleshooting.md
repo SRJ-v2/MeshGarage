@@ -1,3 +1,5 @@
+[English](../../en/reference/troubleshooting.md) | **Русский**
+
 # Устранение неполадок
 
 Найдите на этой странице признак неполадки, прочитайте причину и выполните шаги решения по порядку.
@@ -181,3 +183,7 @@ MeshGarage хранит данные открытых моделей в кеше
 - [Поддерживаемые форматы](formats.md)
 - [Настройки приложения](preferences.md)
 - [Установка и запуск MeshGarage](../getting-started/install.md)
+
+---
+
+[← Лицензия](../reference/license.md) | [Содержание](../README.md) | [Глоссарий →](../reference/glossary.md)

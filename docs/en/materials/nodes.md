@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/materials/nodes.md)
+
 # Texture nodes and UV nodes
 
 A node shows a texture or a UV layout of a model on the board. It sits next to the card, and a thread connects it to the card. A texture node shows the file of one slot at full resolution, and a UV node shows the UV layout of one material. With nodes, you can study a model side by side with its maps and find the area of the model that a UV shell covers.
@@ -88,3 +90,7 @@ Nodes that are shown on the board also appear in rendered images. They are saved
 - [Textures and slots](textures.md)
 - [UV channels and UDIM](uv.md)
 - [Text, marks, and images](../board/notes.md)
+
+---
+
+[← Find textures for a model](../materials/texture-search.md) | [Contents](../README.md) | [UV channels and UDIM →](../materials/uv.md)

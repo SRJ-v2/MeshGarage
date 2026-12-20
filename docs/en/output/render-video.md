@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/output/render-video.md)
+
 # Render a video
 
 A video render saves the board as an MP4 file in which the models rotate. Over the length of the video, each model makes one full turn. The last frame leads into the first, so the video loops without a visible seam. Everything else on the board stays in place: text notes, marks, rulers, and image cards are in every frame.
@@ -71,3 +73,7 @@ Render a short test first: a 2-second video at HD 720p already shows how the res
 
 - [Render an image](render-image.md)
 - [Orbit, projection, and Turntable](../viewing/camera.md)
+
+---
+
+[← Render an image](../output/render-image.md) | [Contents](../README.md) | [Save and open projects →](../output/projects.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/reference/troubleshooting.md)
+
 # Troubleshooting
 
 Find the symptom of your problem on this page, read its cause, and follow the steps of the fix in order.
@@ -181,3 +183,7 @@ MeshGarage keeps the data of opened models in a cache so that they open faster t
 - [Supported formats](formats.md)
 - [Preferences](preferences.md)
 - [Install and start MeshGarage](../getting-started/install.md)
+
+---
+
+[← License](../reference/license.md) | [Contents](../README.md) | [Glossary →](../reference/glossary.md)

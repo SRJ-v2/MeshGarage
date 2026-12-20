@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/navigate.md)
+
 # Move around the board
 
 This page shows how to move around the board. It also shows how to select, move, and copy what is on the board: model cards, image cards, text notes, and marks.
@@ -68,3 +70,7 @@ If both checkboxes are selected and another card is nearby, the card that you mo
 - [Sort and arrange cards](sort.md)
 - [Orbit, projection, and Turntable](../viewing/camera.md)
 - [Keyboard and mouse](../reference/shortcuts.md)
+
+---
+
+[← Open models and other files](../board/open-files.md) | [Contents](../README.md) | [Card menu and board menu →](../board/menus.md)

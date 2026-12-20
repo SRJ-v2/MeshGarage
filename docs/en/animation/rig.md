@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/animation/rig.md)
+
 # Skeleton, weights, and Blend Shapes
 
 A model made for animation has a skeleton, weights that bind its vertices to the bones, and often Blend Shapes. MeshGarage shows all of these on the card. You can see which vertices a bone moves, and you can rotate the bone to check the skinning. Each blend shape has a slider that sets its weight. None of these actions changes the model file.
@@ -93,3 +95,7 @@ The bone tree comes after the checks. To see the weights of a bone on the model,
 - [Play animation](playback.md)
 - [Add animation files](animation-files.md)
 - [Outliner](../board/outliner.md)
+
+---
+
+[← Play animation](../animation/playback.md) | [Contents](../README.md) | [Add animation files →](../animation/animation-files.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/viewing/slice.md)
+
 # Slice a model
 
 The **Slice** option lets you go through a model layer by layer. With a slice, you can look inside the model. You can check the wall thickness, examine the inner details, and see how the parts of the model fit into one another. The slice works in Clay and PBR modes. The model file does not change.
@@ -61,3 +63,7 @@ To remove the slice, turn off **Slice**. The card keeps the axis and the depth o
 - [Measure a model](measure.md)
 - [Hide objects and explode a model](parts.md)
 - [3D print checks](../print/print-checks.md)
+
+---
+
+[← Clay, PBR, and the Normals view](../viewing/shading.md) | [Contents](../README.md) | [Measure a model →](../viewing/measure.md)

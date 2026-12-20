@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/inspect/file-info.md)
+
 # File Info panel
 
 The **File Info** panel shows what a model file contains: its format and authorship, polygon and vertex counts, size and units, materials, and skeleton. It also holds the check that finds mesh errors and warnings. The counts match the ones that a 3D program or a game engine reports.
@@ -135,3 +137,7 @@ The panel of a scene card lists the objects of the scene. For each object, it gi
 - [Check a mesh](mesh-analysis.md)
 - [Mesh errors and warnings](mesh-errors.md)
 - [Supported formats](../reference/formats.md)
+
+---
+
+[← UV channels and UDIM](../materials/uv.md) | [Contents](../README.md) | [Check a mesh →](../inspect/mesh-analysis.md)

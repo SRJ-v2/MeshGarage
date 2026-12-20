@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/getting-started/interface.md)
+
 # Interface
 
 The MeshGarage interface consists of a title bar and the board, which takes up all the remaining space. The MeshGarage window has no standard Windows frame. In the screenshot, the card menu, the Outliner, and the **File Info** panel are open.
@@ -79,3 +81,7 @@ Panning and zooming the board, orbiting a model in its card, and changing the an
 
 - [Keyboard and mouse](../reference/shortcuts.md)
 - [Preferences](../reference/preferences.md)
+
+---
+
+[← Your first board](../getting-started/first-board.md) | [Contents](../README.md) | [What's new →](../getting-started/whats-new.md)

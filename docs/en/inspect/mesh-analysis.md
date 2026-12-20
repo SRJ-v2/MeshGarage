@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/inspect/mesh-analysis.md)
+
 # Check a mesh
 
 The **Check Mesh** button checks the mesh of a model and finds its errors and warnings. They include unconnected vertices, flipped faces, incorrect normals, non-manifold geometry, and concave polygons. Not every finding is an error. Some findings are only warnings, which are worth checking. Each finding is counted, explained with a drawing, and shown on the model. Run the check before you hand off a model, and whenever a model shades or bakes incorrectly.
@@ -76,3 +78,7 @@ The number of open edges is shown in the **Geometry** section without a warning.
 - [Mesh errors and warnings](mesh-errors.md)
 - [File Info panel](file-info.md)
 - [Hide objects and explode a model](../viewing/parts.md)
+
+---
+
+[← File Info panel](../inspect/file-info.md) | [Contents](../README.md) | [Mesh errors and warnings →](../inspect/mesh-errors.md)

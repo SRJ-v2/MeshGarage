@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/reference/glossary.md)
+
 # Glossary
 
 This glossary defines the terms used in this guide. The entries are in alphabetical order.
@@ -174,3 +176,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - [What MeshGarage is](../getting-started/overview.md)
 - [Interface](../getting-started/interface.md)
+
+---
+
+[← Troubleshooting](../reference/troubleshooting.md) | [Contents](../README.md)

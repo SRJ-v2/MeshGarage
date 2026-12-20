@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/reference/shortcuts.md)
+
 # Keyboard and mouse
 
 This page lists the default keyboard shortcuts and mouse actions. Most keys act on the card under the cursor, so you do not need to select the card first. If that card is part of the selection, the key acts on the whole selection. The keys `1`, `2`, `3`, `[`, and `]` act only on selected cards.
@@ -139,3 +141,7 @@ The keys `G`, `I`, `Space`, `,`, `.`, `A`, and `B` are the same as on the board.
 - [Preferences](preferences.md)
 - [Move around the board](../board/navigate.md)
 - [Scene Editor](../scenes/scene-editor.md)
+
+---
+
+[← Preferences](../reference/preferences.md) | [Contents](../README.md) | [Supported formats →](../reference/formats.md)

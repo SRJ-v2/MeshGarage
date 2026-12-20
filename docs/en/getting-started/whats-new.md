@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/getting-started/whats-new.md)
+
 # What's new
 
 ## Version 1.0
@@ -80,3 +82,7 @@ This is the official release of MeshGarage.
 - Six interface languages: English, German, Chinese, Japanese, Korean, Russian.
 - [Customizable keyboard shortcuts and interface size](../reference/preferences.md).
 - [AI agent access](../reference/ai-agents.md) through the command line and MCP.
+
+---
+
+[← Interface](../getting-started/interface.md) | [Contents](../README.md) | [Open models and other files →](../board/open-files.md)

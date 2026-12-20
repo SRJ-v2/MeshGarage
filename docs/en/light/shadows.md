@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/light/shadows.md)
+
 # AO Shadow and RT Shadow
 
 The **AO Shadow** and **RT Shadow** options add shadows that the studio lights do not produce. **AO Shadow** darkens recesses and joints on all cards of the board at once. **RT Shadow** is turned on for each card separately and shows the exact shadow that the model casts on itself.
@@ -77,3 +79,7 @@ In the render window, shadows are set separately. With the **Shadows** or **Rend
 - [Studio lights](studio-lights.md)
 - [HDRI lighting](hdri.md)
 - [Render an image](../output/render-image.md)
+
+---
+
+[← HDRI lighting](../light/hdri.md) | [Contents](../README.md) | [Clay materials →](../materials/clay.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/open-files.md)
+
 # Open models and other files
 
 This page describes every way to open files on the board and shows what a file of each type becomes. For the list of model formats, see [Supported formats](../reference/formats.md).
@@ -65,3 +67,7 @@ MeshGarage skips files of all other types, for example text files in a folder th
 - [Units and model size](../viewing/units.md)
 - [Sort and arrange cards](sort.md)
 - [Supported formats](../reference/formats.md)
+
+---
+
+[← What's new](../getting-started/whats-new.md) | [Contents](../README.md) | [Move around the board →](../board/navigate.md)

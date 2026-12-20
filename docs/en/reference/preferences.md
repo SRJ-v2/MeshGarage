@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/reference/preferences.md)
+
 # Preferences
 
 The **Preferences** window holds the settings of MeshGarage itself: the language, the interface size, startup, PBR quality, keyboard shortcuts, mouse actions, and AI agent connections. These settings apply to every board. The settings of a single board, such as the background and the lights, are in the board menu. See [Background, grid, and guides](../board/board-settings.md).
@@ -119,3 +121,7 @@ In the installed version, each user of the computer has separate settings. Peopl
 - [Keyboard and mouse](shortcuts.md)
 - [AI agents](ai-agents.md)
 - [Save and open projects](../output/projects.md)
+
+---
+
+[← Save a sorted project](../output/sorted-project.md) | [Contents](../README.md) | [Keyboard and mouse →](../reference/shortcuts.md)

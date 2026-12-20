@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/getting-started/install.md)
+
 # Install and start MeshGarage
 
 This page lists the system requirements and shows how to install MeshGarage, start it for the first time, and choose the interface language.
@@ -77,3 +79,7 @@ To make the whole board open again, with its models, images, and text notes, sel
 - [Your first board](first-board.md)
 - [Interface](interface.md)
 - [Supported formats](../reference/formats.md)
+
+---
+
+[← What MeshGarage is](../getting-started/overview.md) | [Contents](../README.md) | [Your first board →](../getting-started/first-board.md)

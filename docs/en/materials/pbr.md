@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/materials/pbr.md)
+
 # PBR materials and glass
 
 A card in PBR mode shows the materials of the model with their textures. The sliders of the **Material** panel in the card menu set the values that the textures do not provide. You can change these values for all materials at once or for one material. In the same panel, you can turn a material into glass. The model file does not change.
@@ -91,3 +93,7 @@ The **Vertex Color** and **Back Faces** options are described in [Clay, PBR, and
 - [Textures and slots](textures.md)
 - [HDRI lighting](../light/hdri.md)
 - [Clay materials](clay.md)
+
+---
+
+[← Clay materials](../materials/clay.md) | [Contents](../README.md) | [Textures and slots →](../materials/textures.md)

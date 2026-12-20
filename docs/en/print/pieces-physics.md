@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/print/pieces-physics.md)
+
 # Pieces and physics of print-in-place models
 
 A print-in-place model is printed in a single run, and its pieces can move afterward. Flexi toys, chains, and hinges are made this way. The pieces stay movable only if the gaps between them are wide enough and do not close up during printing. MeshGarage finds the pieces, measures the gaps, and highlights the tight gaps. You can drag the pieces with the mouse to see how the model moves. The model file is not changed.
@@ -67,3 +69,7 @@ Physics treats each piece as a rigid body of the shape stored in the file. The m
 - [3D print checks](print-checks.md)
 - [Units and model size](../viewing/units.md)
 - [Hide objects and explode a model](../viewing/parts.md)
+
+---
+
+[← 3D print checks](../print/print-checks.md) | [Contents](../README.md) | [Render an image →](../output/render-image.md)

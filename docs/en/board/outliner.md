@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/outliner.md)
+
 # Outliner
 
 The Outliner shows the contents of the board as a list: groups, models, images, and text notes. In the Outliner, you can find, select, or hide a card and see the parts of a model: its materials, objects, sub-objects, and skeleton.
@@ -74,3 +76,7 @@ To change the width of the Outliner, drag its edge. To scale the whole Outliner 
 
 - [Group cards](groups.md)
 - [File Info panel](../inspect/file-info.md)
+
+---
+
+[← Card menu and board menu](../board/menus.md) | [Contents](../README.md) | [Group cards →](../board/groups.md)

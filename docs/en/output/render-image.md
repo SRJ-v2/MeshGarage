@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/output/render-image.md)
+
 # Render an image
 
 A render saves the board as an image: model cards and image cards, text notes, marks, rulers, and nodes. You can use the image in a review sheet, in a presentation, or for publication. The image can be much larger than the screen: up to 16K on the longer side, if the graphics card supports that size.
@@ -92,3 +94,7 @@ Under the options, the window shows the size of the image in pixels and the amou
 - [Render a video](render-video.md)
 - [Text, marks, and images](../board/notes.md)
 - [AO Shadow and RT Shadow](../light/shadows.md)
+
+---
+
+[← Pieces and physics of print-in-place models](../print/pieces-physics.md) | [Contents](../README.md) | [Render a video →](../output/render-video.md)

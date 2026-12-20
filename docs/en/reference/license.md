@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/reference/license.md)
+
 # License
 
 MeshGarage is free to use for any lawful purpose: personal work and commercial work, including work in companies and studios of any size. The application needs no key, no account, and no network connection. The full terms are in the license agreement on the MeshGarage website.
@@ -53,3 +55,7 @@ MeshGarage does not check the license over the network, and it sends no data abo
 
 - [Install and start MeshGarage](../getting-started/install.md)
 - [Preferences](preferences.md)
+
+---
+
+[← AI agents](../reference/ai-agents.md) | [Contents](../README.md) | [Troubleshooting →](../reference/troubleshooting.md)

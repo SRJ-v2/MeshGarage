@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/materials/texture-search.md)
+
 # Find textures for a model
 
 During import, MeshGarage automatically finds the textures of a model, assigns them to the matching materials, and places them in the right slots. This page describes where MeshGarage looks for the files, how best to name them, and what to do if a slot stays empty.
@@ -64,3 +66,7 @@ Inside the archive, a model and its textures can be in ZIP archives of their own
 - [Textures and slots](textures.md)
 - [UV channels and UDIM](uv.md)
 - [Open models and other files](../board/open-files.md)
+
+---
+
+[← Textures and slots](../materials/textures.md) | [Contents](../README.md) | [Texture nodes and UV nodes →](../materials/nodes.md)

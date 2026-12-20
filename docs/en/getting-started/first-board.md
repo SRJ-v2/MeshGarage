@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/getting-started/first-board.md)
+
 # Your first board
 
 In this lesson, you open two models, look at them in different shading modes, move the lights, check a file, and save the board. The lesson takes about 15 minutes. You do not need any experience with MeshGarage.
@@ -152,3 +154,7 @@ MeshGarage saves the board to a `.meg` file. This file stores the positions of t
 - [Open models and other files](../board/open-files.md)
 - [Check a mesh](../inspect/mesh-analysis.md)
 - [Save a sorted project](../output/sorted-project.md)
+
+---
+
+[← Install and start MeshGarage](../getting-started/install.md) | [Contents](../README.md) | [Interface →](../getting-started/interface.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/scenes/scenes.md)
+
 # Scene cards
 
 A scene card shows several models together in one 3D space: a character with its props, an assembled set of parts, furniture in a room. You build a scene from cards that are already on the board, and at any time you can split it back into the same cards. The model files are not changed: the position, rotation, and scale of each object are stored in the scene.
@@ -67,3 +69,7 @@ A scene card behaves like a model card. You can move it, add it to a group, and 
 - [Scene Editor](scene-editor.md)
 - [Attach a model to a scene](attach.md)
 - [Group cards](../board/groups.md)
+
+---
+
+[← Add animation files](../animation/animation-files.md) | [Contents](../README.md) | [Scene Editor →](../scenes/scene-editor.md)

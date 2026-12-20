@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/scenes/scene-editor.md)
+
 # Scene Editor
 
 The Scene Editor shows one scene full screen. In it, you move, rotate, and scale the objects of the scene and place them on one another. You play their animation on a timeline. The editor only arranges objects: it does not change any mesh, and it writes nothing to the model files.
@@ -96,3 +98,7 @@ The keys `G`, `I`, `Space`, `,`, `.`, `A`, and `B` are the same as on the board.
 - [Scene cards](scenes.md)
 - [Attach a model to a scene](attach.md)
 - [Play animation](../animation/playback.md)
+
+---
+
+[← Scene cards](../scenes/scenes.md) | [Contents](../README.md) | [Attach a model to a scene →](../scenes/attach.md)

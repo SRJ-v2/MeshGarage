@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/animation/animation-files.md)
+
 # Add animation files
 
 You can add a separate animation file to a model that has a skeleton and play the clips of that file on the model. Studios often store animation this way: the file holds a skeleton and keyframes but no geometry. MeshGarage matches the bones by name, as game engines do. It does not retarget animation to a different skeleton. No file is changed.
@@ -64,3 +66,7 @@ A model and its animation card play a clip together. When you press `Space` with
 - [Play animation](playback.md)
 - [Skeleton, weights, and Blend Shapes](rig.md)
 - [Save a sorted project](../output/sorted-project.md)
+
+---
+
+[← Skeleton, weights, and Blend Shapes](../animation/rig.md) | [Contents](../README.md) | [Scene cards →](../scenes/scenes.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/viewing/parts.md)
+
 # Hide objects and explode a model
 
 Most models consist of several parts. You can hide a part that blocks the view. You can also leave only one part visible, or move the parts of the model apart to see how the model is built. None of these actions changes the model file.
@@ -66,3 +68,7 @@ The card grows to hold the separated parts, and the parts themselves keep their 
 - [Outliner](../board/outliner.md)
 - [Slice a model](slice.md)
 - [Check a mesh](../inspect/mesh-analysis.md)
+
+---
+
+[← Units and model size](../viewing/units.md) | [Contents](../README.md) | [Studio lights →](../light/studio-lights.md)

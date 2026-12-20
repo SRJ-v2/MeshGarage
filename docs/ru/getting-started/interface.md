@@ -1,3 +1,5 @@
+[English](../../en/getting-started/interface.md) | **Русский**
+
 # Интерфейс
 
 Интерфейс MeshGarage состоит из строки заголовка и доски, которая занимает всё остальное место. Стандартной рамки Windows у приложения нет. На снимке экрана открыты меню карточки, Outliner и панель **File Info**.
@@ -79,3 +81,7 @@ Outliner перечисляет группы, модели, изображени
 
 - [Клавиатура и мышь](../reference/shortcuts.md)
 - [Настройки приложения](../reference/preferences.md)
+
+---
+
+[← Первая доска](../getting-started/first-board.md) | [Содержание](../README.md) | [Что нового →](../getting-started/whats-new.md)

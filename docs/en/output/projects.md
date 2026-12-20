@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/output/projects.md)
+
 # Save and open projects
 
 A project saves the board: the cards and their arrangement, all settings of each card, image cards, text notes, marks, groups, and lighting. MeshGarage has two kinds of projects.
@@ -66,3 +68,7 @@ Press `Ctrl+Z` to undo the last change to the board and `Ctrl+Y` to redo it. The
 - [Save a sorted project](sorted-project.md)
 - [Open models and other files](../board/open-files.md)
 - [Preferences](../reference/preferences.md)
+
+---
+
+[← Render a video](../output/render-video.md) | [Contents](../README.md) | [Save a sorted project →](../output/sorted-project.md)

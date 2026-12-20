@@ -1,3 +1,5 @@
+[English](../../en/reference/glossary.md) | **Русский**
+
 # Глоссарий
 
 Термины этого руководства. Сначала идут термины, которые пишутся латиницей, затем остальные в алфавитном порядке.
@@ -176,3 +178,7 @@
 
 - [Что такое MeshGarage](../getting-started/overview.md)
 - [Интерфейс](../getting-started/interface.md)
+
+---
+
+[← Устранение неполадок](../reference/troubleshooting.md) | [Содержание](../README.md)

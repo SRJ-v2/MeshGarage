@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/viewing/units.md)
+
 # Units and model size
 
 A model file stores sizes as numbers. The number 1 can mean a millimeter, a centimeter, or a meter, depending on the format and on the program that saved the file. The units of length in which the sizes are given are called the units of the file. This page describes how to find out the units of a file, how they affect the size of the card, and how to correct them.
@@ -61,3 +63,7 @@ To stand the model upright, in the **Up Axis** row of the **Model** panel, selec
 - [Measure a model](measure.md)
 - [Supported formats](../reference/formats.md)
 - [3D print checks](../print/print-checks.md)
+
+---
+
+[← Measure a model](../viewing/measure.md) | [Contents](../README.md) | [Hide objects and explode a model →](../viewing/parts.md)

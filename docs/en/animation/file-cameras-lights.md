@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/animation/file-cameras-lights.md)
+
 # Cameras and lights of a file
 
 An FBX file can store the cameras and lights of its scene. MeshGarage reads them, so you can view the model through a camera of the file and light it with the lights of the file. The card then shows the shot with the composition and the lighting that the author set up. If a camera is animated, you can also watch its motion on the card.
@@ -110,3 +112,7 @@ The images show the [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca
 - [Orbit, projection, and Turntable](../viewing/camera.md)
 - [Studio lights](../light/studio-lights.md)
 - [Play animation](playback.md)
+
+---
+
+[← Attach a model to a scene](../scenes/attach.md) | [Contents](../README.md) | [3D print checks →](../print/print-checks.md)

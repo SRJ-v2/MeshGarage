@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/materials/clay.md)
+
 # Clay materials
 
 In Clay mode, one material without textures covers the whole model. By default, this material is matte gray clay, which shows the form best. You can make the material look like plastic, metal, ceramic, or translucent resin, for example to present a model made for 3D printing. The model file does not change.
@@ -102,3 +104,7 @@ In the shared menu of the selection, a change to the material applies to every s
 - [Clay, PBR, and the Normals view](../viewing/shading.md)
 - [Studio lights](../light/studio-lights.md)
 - [3D print checks](../print/print-checks.md)
+
+---
+
+[← AO Shadow and RT Shadow](../light/shadows.md) | [Contents](../README.md) | [PBR materials and glass →](../materials/pbr.md)

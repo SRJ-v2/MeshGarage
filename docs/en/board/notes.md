@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/notes.md)
+
 # Text, marks, and images
 
 Next to the models on the board, you can place images, text notes, and marks: lines, arrows, and rectangles. This way, you can write down comments on a model, point at a problem area, or keep concept art next to the model made from it.
@@ -67,3 +69,7 @@ Text notes and marks are saved in projects, and they appear in rendered images a
 
 - [Move around the board](navigate.md)
 - [Render an image](../output/render-image.md)
+
+---
+
+[← Rename models](../board/rename.md) | [Contents](../README.md) | [Background, grid, and guides →](../board/board-settings.md)

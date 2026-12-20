@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/output/sorted-project.md)
+
 # Save a sorted project
 
 A sorted project stores the board together with copies of all its files, sorted into folders. Each model is stored together with its textures, the groups on the board become folders, and the textures are named after their model and map. Files scattered across the Downloads folder and old folders become a tidy folder tree: you only need to group the cards on the board. The original files stay in their places and keep their names, because the project stores copies.
@@ -72,3 +74,7 @@ A texture keeps its own name in three cases:
 - [Save and open projects](projects.md)
 - [Group cards](../board/groups.md)
 - [Rename models](../board/rename.md)
+
+---
+
+[← Save and open projects](../output/projects.md) | [Contents](../README.md) | [Preferences →](../reference/preferences.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/rename.md)
+
 # Rename models
 
 By default, a model card has the name of its file. The name is shown in the header of the card menu and in the Outliner. You can give the card another name, for example before you save a sorted project. The file on disk keeps its name. The new name goes only to the copy of the model that MeshGarage writes into the project along with the other files.
@@ -39,3 +41,7 @@ The whole operation counts as one undo step. Scene cards cannot be renamed.
 
 - [Save a sorted project](../output/sorted-project.md)
 - [Group cards](groups.md)
+
+---
+
+[← Sort and arrange cards](../board/sort.md) | [Contents](../README.md) | [Text, marks, and images →](../board/notes.md)

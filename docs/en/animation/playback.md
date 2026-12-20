@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/animation/playback.md)
+
 # Play animation
 
 MeshGarage plays the animation clips of FBX, glTF, and GLB files on the card. It plays skeletal animation and object motion. From FBX files, it also plays Blend Shapes. You can check a clip on the model before the file goes into a game engine. The model file is not changed.
@@ -78,3 +80,7 @@ The clip and the frame that you select in the Scene Editor carry over to the car
 - [Skeleton, weights, and Blend Shapes](rig.md)
 - [Add animation files](animation-files.md)
 - [Cameras and lights of a file](file-cameras-lights.md)
+
+---
+
+[← Mesh errors and warnings](../inspect/mesh-errors.md) | [Contents](../README.md) | [Skeleton, weights, and Blend Shapes →](../animation/rig.md)

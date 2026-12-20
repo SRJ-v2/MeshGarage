@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/board/sort.md)
+
 # Sort and arrange cards
 
 The **Sort** panel resizes cards and lines them up in rows. The panel appears in two menus:
@@ -56,3 +58,7 @@ In the image, 1 shows the cards before sorting, and 2 shows the same cards sorte
 
 - [Group cards](groups.md)
 - [Units and model size](../viewing/units.md)
+
+---
+
+[← Group cards](../board/groups.md) | [Contents](../README.md) | [Rename models →](../board/rename.md)

@@ -1,3 +1,5 @@
+**English** | [Русский](../../ru/materials/uv.md)
+
 # UV channels and UDIM
 
 A UV layout defines which part of a texture lands on each face of the model. A model can have several UV layouts, which are called UV channels. One layout can span several texture tiles, and such a layout is called UDIM. This page describes how to work with UV channels and with UDIM tiles.
@@ -90,3 +92,7 @@ See [Textures and slots](textures.md).
 - [Texture nodes and UV nodes](nodes.md)
 - [Find textures for a model](texture-search.md)
 - [Supported formats](../reference/formats.md)
+
+---
+
+[← Texture nodes and UV nodes](../materials/nodes.md) | [Contents](../README.md) | [File Info panel →](../inspect/file-info.md)
