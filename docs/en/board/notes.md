@@ -4,15 +4,15 @@
 
 Next to the models on the board, you can place images, text notes, and marks: lines, arrows, and rectangles. This way, you can write down comments on a model, point at a problem area, or keep concept art next to the model made from it.
 
-![A model card with an arrow and a rectangle drawn over it, a text note, and an image card.](../img/board/notes_marks.webp)
+![A model card with an arrow and a rectangle drawn over it, a text note, and an image card.](../img/board/notes_marks.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
 
 ## Images
 
 To add an image, drag its file onto an empty area of the board. An image card appears on the board. MeshGarage reads PNG, JPEG, TGA, BMP, TIFF, and WebP files.
 
 - Images that are added to the board together keep their sizes relative to one another.
-- You move and delete an image card the same way as a model card. To resize an image card, hold `Shift` and drag the card with the right mouse button.
-- To change what the caption of an image shows, hold `Alt` and click the image. Each click switches to the next of four options: file name and resolution, file name only, resolution only, or no caption.
+- You move and delete an image card the same way as a model card. To resize an image card, hold `Shift` and drag the card with the right mouse button. If you press the right mouse button first, the size does not change.
+- To change what the caption of an image shows, hold `Alt` and click the image. Each click switches to the next of four options: file name and resolution, file name only, resolution only, and no caption.
 - If you drag images onto a model card, MeshGarage automatically distributes them among the slots of that model as textures. See [Textures and slots](../materials/textures.md).
 - You can connect an image card that is already on the board to a model card with a thread. While you connect the thread, the model card shows a list of its materials and texture slots. Select the material and the slot in this list. See [Texture nodes and UV nodes](../materials/nodes.md).
 
@@ -22,7 +22,7 @@ To add an image, drag its file onto an empty area of the board. An image card ap
 
    The cursor changes to a text cursor. The height of the text cursor shows how tall a line of the note will be.
 
-2. Optional: Scroll the mouse wheel to set the font size.
+2. Optional: To set the font size, scroll the mouse wheel.
 3. Click the board where you want the first line to start, and then type the text.
 4. To finish, press `Esc` or click outside the note.
 
@@ -30,13 +30,13 @@ You can also copy text from another source and paste it onto the board: press `C
 
 To edit a note, double-click it. When one note is selected, a toolbar appears above it. On the toolbar, you set the text color and the weight, **Regular** or **Bold**. You can also add a background plate under the text and choose the color of the plate.
 
-To scale a note together with its font, hold `Shift` and drag the note with the right mouse button. While you edit a note, the same action resizes only its frame and its background plate, and the font size stays the same. If the note is selected together with cards, you can also scale it by dragging a corner bracket of the selection.
+To scale a note together with its font, hold `Shift` and drag the note with the right mouse button. If you press the right mouse button first, the size does not change. While you edit a note, the same action resizes only its frame and its background plate, and the font size stays the same. If the note is selected together with cards, you can also scale it by dragging a corner bracket of the selection.
 
 ## Draw a mark
 
 1. Press `D`, or click the **Draw** button <img src="../img/icons/toolbar-draw.webp" alt="Draw button" height="22"> in the title bar.
 2. Optional: Select a color and a shape. To do this, click and hold the **Draw** button or right-click it. Select a color, and then select a shape: **Line** <img src="../img/icons/draw-line.webp" alt="Line shape icon" height="22">, **Arrow** <img src="../img/icons/draw-arrow.webp" alt="Arrow shape icon" height="22">, or **Rectangle** <img src="../img/icons/draw-rectangle.webp" alt="Rectangle shape icon" height="22">.
-3. Optional: Scroll the mouse wheel to set the line thickness.
+3. Optional: To set the line thickness, scroll the mouse wheel.
 4. Drag across the board with the left mouse button.
 
    - A line follows the path of the cursor.
@@ -45,11 +45,11 @@ To scale a note together with its font, hold `Shift` and drag the note with the 
 
 5. To finish drawing, press `Esc`.
 
-The tool stays on after each mark, so you can draw the next mark right away. If you press `Esc` while you are drawing a mark, that mark is deleted. The next press of `Esc` turns off the tool.
+The tool stays on after each mark, so you can draw the next mark immediately. If you press `Esc` while you are drawing a mark, that mark is deleted. The next press of `Esc` turns off the tool.
 
 ## Change a mark
 
-First, turn off the **Draw** tool. Then:
+First, turn off the **Draw** tool. You can then work with the marks in these ways:
 
 - To select a mark, click its line. To select a rectangle, click its outline.
 - To move a mark, drag it. To copy a mark, hold `Alt` and drag it. To delete a mark, select it and press `Delete`.

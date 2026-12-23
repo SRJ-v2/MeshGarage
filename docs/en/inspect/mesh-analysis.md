@@ -2,7 +2,7 @@
 
 # Check a mesh
 
-The **Check Mesh** button checks the mesh of a model and finds its errors and warnings. They include unconnected vertices, flipped faces, incorrect normals, non-manifold geometry, and concave polygons. Not every finding is an error. Some findings are only warnings, which are worth checking. Each finding is counted, explained with a drawing, and shown on the model. Run the check before you hand off a model, and whenever a model shades or bakes incorrectly.
+The **Check Mesh** button checks the mesh of a model and reports errors and warnings. They include unconnected vertices, flipped faces, incorrect normals, non-manifold edges and vertices, and concave polygons. Not every finding is an error. Some findings are only warnings, which are worth checking. Each finding is counted and explained with a drawing, and you can highlight almost every finding on the model. Run the check before you hand off a model, and whenever a model shades or bakes incorrectly.
 
 The check works with all supported formats. It does not change the model file.
 
@@ -18,11 +18,11 @@ The check works with all supported formats. It does not change the model file.
 
 3. Read the result.
 
-   Each error and each warning has a row of its own with a count. Red marks the errors, which cause problems with the model in an engine or in printing. Yellow marks the warnings: they do not necessarily interfere with work on the model, but they are worth checking. The **no errors found** row means that the check found nothing.
+   Each error and each warning has its own row with a count. Red marks the errors, which cause problems with the model in an engine or in printing. Yellow marks the warnings: they do not necessarily interfere with work on the model, but they are worth checking. The **no errors found** row means that the check found nothing.
 
 ![The Mesh Analysis section after a check, and the tooltip of one row with the drawings Correct and With the error.](../img/inspect/mesh-analysis_result.webp)
 
-MeshGarage remembers the result. The next time you open this file, the section shows the result right away. If the file has changed, run the check again.
+MeshGarage saves the result. The next time you open this file, the section shows the result immediately. If the file has changed, run the check again.
 
 ## Show findings on the model
 
@@ -40,15 +40,15 @@ MeshGarage remembers the result. The next time you open this file, the section s
 
 If a model consists of many objects, you can find the errors faster with everything else hidden.
 
-1. Click the icon <img src="../img/icons/mesh-error-icon.webp" alt="icon at the start of an error row" height="22"> at the start of the row of an error.
+1. Click the icon <img src="../img/icons/mesh-error-icon.webp" alt="icon at the start of an error row" height="22"> at the start of an error row.
 
    The card shows only the objects and sub-objects that have this error.
 
 2. To show the whole model again, click the icon again. The highlight stays on. To remove it, click the name of the error.
 
-### Open cracks between unconnected vertices
+### Show cracks between unconnected vertices
 
-Unconnected vertices lie exactly on top of each other, so the crack between them cannot be seen. To make the crack visible:
+Unconnected vertices lie exactly on top of each other, so the crack between them cannot be seen. To make the crack visible, do the following:
 
 1. On the card, show only the objects that have the **unconnected verts** error, or click the name of this error.
 2. Hover over the card and press `Space`.

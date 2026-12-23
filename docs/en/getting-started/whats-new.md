@@ -16,7 +16,7 @@ This is the official release of MeshGarage.
 
 - [Model formats](../reference/formats.md): FBX, OBJ, glTF, GLB, STL, PLY, 3MF, STEP, IGES, USD.
 - [Import of folders and ZIP archives](../board/open-files.md), including nested ones.
-- Import of materials, the skeleton, animation, Blend Shapes, and [cameras and lights](../animation/file-cameras-lights.md) from FBX files.
+- Import of materials, the skeleton, animation, blend shapes, and [cameras and lights](../animation/file-cameras-lights.md) from FBX files.
 - [Units](../viewing/units.md) and the real size of models on the board.
 
 ### Materials and textures
@@ -48,16 +48,16 @@ This is the official release of MeshGarage.
 ### Viewing and checking models
 
 - [File Info](../inspect/file-info.md) (`I`): information about the file, the mesh, the materials, and the skeleton.
-- [Check Mesh](../inspect/mesh-analysis.md): finds mesh errors and shows them on the model.
+- [Check Mesh](../inspect/mesh-analysis.md): finding mesh errors and showing them on the model.
 - [Model slice](../viewing/slice.md) (`S` + mouse wheel).
 - [Rulers](../viewing/measure.md): overall size and the distance between two points (`M`).
-- [Exploded view and hidden objects](../viewing/parts.md).
+- [Exploded view and hiding objects](../viewing/parts.md).
 - [Orthographic projection and Turntable](../viewing/camera.md).
 
 ### Animation and skeleton
 
 - [Animation playback](../animation/playback.md) from FBX, glTF, and GLB files, including frame-by-frame playback.
-- [Views of the skeleton and the weights](../animation/rig.md), bone rotation, and Blend Shapes sliders.
+- [Views of the skeleton and the weights](../animation/rig.md), bone rotation, and sliders for blend shapes.
 - [Animation from separate files](../animation/animation-files.md) for models with a skeleton.
 
 ### Scenes

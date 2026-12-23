@@ -4,7 +4,7 @@
 
 A video render saves the board as an MP4 file in which the models rotate. Over the length of the video, each model makes one full turn. The last frame leads into the first, so the video loops without a visible seam. Everything else on the board stays in place: text notes, marks, rulers, and image cards are in every frame.
 
-[![A rendered video: the models on the board make one turn.](../img/output/render-video_turn.webp)](../img/output/render-video_turn.mp4)
+[![A rendered video: the models on the board make one turn.](../img/output/render-video_turn.webp)](../img/output/render-video_turn.mp4)<br><sub>Models: [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock (Poly Haven, CC0); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
 
 ## Render a video of rotating models
 
@@ -48,7 +48,7 @@ A video render saves the board as an MP4 file in which the models rotate. Over t
 
 - **Turn the Models**
 
-  Each model makes one full turn, starting from its current position. To record the board without motion, turn off this option.
+  Each model makes one full turn, starting from its current view. To record the board without motion, turn off this option.
 
 Under the options, the window shows the number of frames and the amount of video memory that the render needs.
 

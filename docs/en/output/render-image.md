@@ -12,7 +12,7 @@ A render saves the board as an image: model cards and image cards, text notes, m
 2. Select **Menu** > **Render**.
 3. In the window that opens, select **Image**.
 4. In the **Picture Area** row, select **Visible Board**.
-5. Select the quality in the **Quality** row and the size in the **Size** list.
+5. In the **Quality** row, select the quality. In the **Size** list, select the size.
 6. In the **Format** row, select **PNG** or **JPEG**.
 7. Click **Start Render**, enter a file name, and save the file.
 
@@ -22,9 +22,9 @@ Menus, panels, and corner brackets are left out of the image. The highlights of 
 
 ## Render part of the board
 
-The export frame marks a rectangular area on the board. Only what is inside the frame is rendered, and the image gets exactly the aspect ratio of the frame.
+The export frame marks a rectangular area on the board. Only what is inside the frame is rendered, and the image has exactly the aspect ratio of the frame.
 
-![The export frame on the board: the area outside the frame is darkened.](../img/output/render-image_frame.webp)
+![The export frame on the board: the area outside the frame is darkened.](../img/output/render-image_frame.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0)</sub>
 
 1. In the render window, in the **Picture Area** row, select **Export Frame**.
 
@@ -33,7 +33,7 @@ The export frame marks a rectangular area on the board. Only what is inside the 
 2. In the **Aspect** row, select an aspect ratio: 16:9, 1:1, 9:16, 4:5, 4:3, or free <img src="../img/icons/export-aspect-free.webp" alt="free aspect ratio button" height="22">.
 3. To resize the frame, drag one of its corners or sides on the board. To move the frame, drag the label above its top-left corner.
 
-   The label shows the aspect ratio of the frame and the size of the future image in pixels.
+   The label shows the aspect ratio of the frame and the size of the rendered image in pixels.
 
 4. Click **Start Render**.
 
@@ -51,7 +51,7 @@ The frame is saved with the board. To hide the frame, click the cross <img src="
 
 - **Render**
 
-  Lighting is computed in full, with shadows and bounced light. Cards in Clay mode are rendered this way. Cards in PBR mode keep their materials and get only the ray-traced shadows. Clay cards that use **Clear Coat**, **Sheen**, **Vertex Color**, or **Scene Lights** also get only these shadows. Resin looks opaque at this quality.
+  Lighting is computed in full, with shadows and bounced light. Cards in Clay mode are rendered this way. Cards in PBR mode keep their materials, and only the shadows are ray traced. Clay cards that use **Clear Coat**, **Sheen**, **Vertex Color**, or **Scene Lights** are rendered in the same way as cards in PBR mode. Resin looks opaque at this quality.
 
 At **Shadows** and **Render** quality, edges in the image come out smoother. The floor itself is not visible: you see only the shadow on it. The **AO Shadow** option has no effect at either quality, because the ray-traced shadows take its place.
 
@@ -72,7 +72,7 @@ Some cards look the same as on the board at any quality:
 
 - **Size**
 
-  With **Visible Board** selected: **Window Size**, **2x Window**, **4x Window**, Full HD, 4K, 8K, 16K, or **Custom**. With **Export Frame** selected: **Frame Size**, **2x Frame**, **4x Frame**, or the same fixed sizes. A fixed size sets the longer side of the image. A size that is too large for the graphics card is shown in gray.
+  With **Visible Board**, you can select **Window Size**, **2x Window**, **4x Window**, Full HD, 4K, 8K, 16K, or **Custom**. With **Export Frame**, you can select **Frame Size**, **2x Frame**, **4x Frame**, one of the same fixed sizes, or **Custom**. A fixed size sets the longer side of the image. A size that is too large for the graphics card is shown in gray.
 
 - **Longer Side**
 

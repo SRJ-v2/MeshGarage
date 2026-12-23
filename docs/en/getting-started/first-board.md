@@ -4,7 +4,7 @@
 
 In this lesson, you open two models, look at them in different shading modes, move the lights, check a file, and save the board. The lesson takes about 15 minutes. You do not need any experience with MeshGarage.
 
-![A model card on the board, with the File Info panel open next to it.](../img/getting-started/first-board_result.webp)
+![A model card on the board, with the File Info panel open next to it.](../img/getting-started/first-board_result.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
 
 ## What you need
 
@@ -17,9 +17,9 @@ In this lesson, you open two models, look at them in different shading modes, mo
 
    A card with the model appears on the board.
 
-   ![A model card on the board right after the file is opened.](../img/getting-started/first-board_open.webp)
+   ![A model card on the board right after the file is opened.](../img/getting-started/first-board_open.webp)<br><sub>Model: [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0)</sub>
 
-If texture files are stored next to the model, MeshGarage finds them and assigns them to the materials. Such a model opens with its textures right away, in PBR mode.
+If texture files are stored next to the model, MeshGarage finds them and assigns them to the materials. Such a model opens with its textures, in PBR mode.
 
 ## 2. Move around the board
 
@@ -59,11 +59,11 @@ The left mouse button moves a card across the board, and the right mouse button 
 
 4. Press `3`.
 
-   The Normals view turns on. It colors the surface by the direction of its normals, so shading errors show up as abrupt changes of color.
+   The Normals view turns on. It colors the surface by the direction of its normals, so shading errors appear as abrupt changes of color.
 
 5. Press `2` to return to PBR mode.
 
-![A chest: 1 in Clay mode, 2 in PBR mode, 3 in the Normals view.](../img/getting-started/first-board_modes.webp)
+![A chest in Clay mode (1), in PBR mode (2), and in the Normals view (3).](../img/getting-started/first-board_modes.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
 
 ## 5. Move the lights
 
@@ -87,11 +87,11 @@ To move the fill light, hold `W` instead of `Q`. To move the rim light, hold `E`
 
    The edges of the mesh appear over the model.
 
-   ![The card menu with the Wireframe Overlay option turned on, and the edges of the mesh visible over the model.](../img/getting-started/first-board_card-menu.webp)
+   ![The card menu with the Wireframe Overlay option turned on, and the edges of the mesh visible over the model.](../img/getting-started/first-board_card-menu.webp)<br><sub>Model: Warrior from [RPG Characters](https://quaternius.com/packs/rpgcharacters.html) by Quaternius (CC0)</sub>
 
 3. Hover over any option.
 
-   The hint line at the bottom of the menu shows a description of the option and its key.
+   The hint line at the bottom of the menu shows a description of the option and its key, if it has one.
 
 4. Turn off **Wireframe Overlay**, and then click an empty area of the board to close the menu.
 
@@ -109,7 +109,7 @@ To move the fill light, hold `W` instead of `Q`. To move the rim light, hold `E`
 
    The places where this error or warning was found are highlighted on the model.
 
-   ![The File Info panel next to the card. The places found by the Mesh Analysis check are highlighted on the model, and a tooltip shows an example of this error.](../img/getting-started/first-board_file-info.webp)
+   ![The File Info panel next to the card. The places found by Check Mesh are highlighted on the model, and a tooltip shows an example of the error.](../img/getting-started/first-board_file-info.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
 
 4. To close the panel, hover over the card again and press `I`.
 
@@ -117,7 +117,7 @@ To move the fill light, hold `W` instead of `Q`. To move the rim light, hold `E`
 
 1. Drag the second model file onto an empty area of the board.
 
-   A second card appears on the board. The size of a card matches the real size of its model, so the cards of different models can differ noticeably in size.
+   A second card appears on the board. The size of a card matches the real size of its model, so one card can be much larger than the other.
 
 2. Click an empty area of the board to clear the selection, and then press `F`.
 

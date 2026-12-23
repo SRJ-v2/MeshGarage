@@ -20,7 +20,7 @@ The lights are tied to the view, not to the model. No matter how you orbit the m
 
 - **Key Light**
 
-  The main light. It stands in front of the model and sets the direction of the light and shadows.
+  The main light. It is placed in front of the model and sets the direction of the light. In renders, it also sets the direction of the shadows.
 
 - **Fill Light**
 
@@ -32,7 +32,7 @@ The lights are tied to the view, not to the model. No matter how you orbit the m
 
 All three lights have the same controls:
 
-- A sphere with a dot <img src="../img/icons/lamp-direction-sphere.webp" alt="light direction sphere" height="22">. To set the direction of the light, drag the dot.
+- A square field with a dot <img src="../img/icons/lamp-direction-sphere.webp" alt="light direction field" height="22">. To set the direction of the light, drag the dot.
 - **Color**: the color of the light.
 - **Intensity**: the brightness. At a value of 0, the light is off.
 
@@ -42,7 +42,7 @@ All three lights have the same controls:
 
 - **Show on Cards**
 
-  If the checkbox is selected, every lit card shows where the lights stand around the model. If the checkbox is cleared, a light is visible on the cards only while you hold the key of that light.
+  If the checkbox is selected, every lit card shows where the lights are placed around the model. If the checkbox is cleared, a light is visible on the cards only while you hold the key of that light.
 
 ## Adjust the lights with keys
 
@@ -57,7 +57,7 @@ You can change the direction and the brightness of the lights interactively whil
 4. To set the brightness, scroll the mouse wheel while you hold the key.
 5. Release the key.
 
-The change applies to all cards of the board. The lighting settings are saved with the board.
+The change applies to all cards on the board. The lighting settings are saved with the board.
 
 [![The key light moves around the model while the Q key is held.](../img/light/studio-lights_key.webp)](../img/light/studio-lights_key.mp4)
 

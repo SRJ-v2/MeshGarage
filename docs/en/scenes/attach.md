@@ -43,7 +43,7 @@ The result depends on the card that you attach the model to:
 
 ## Adjust an object's position
 
-Right after you attach a model, the gizmo of the Scene Editor appears on the card itself, and a small toolbar appears next to the card.
+After you attach a model, the gizmo of the Scene Editor appears on the card itself, and a small toolbar opens above the card.
 
 1. On the toolbar, select **Move** <img src="../img/icons/se-move.webp" alt="Move button" height="22"> (`W`), **Rotate** <img src="../img/icons/se-rotate.webp" alt="Rotate button" height="22"> (`E`), or **Scale** <img src="../img/icons/se-scale.webp" alt="Scale button" height="22"> (`R`).
 2. Drag the gizmo.
@@ -53,11 +53,11 @@ Right after you attach a model, the gizmo of the Scene Editor appears on the car
 To continue in the Scene Editor, click **Open Scene** <img src="../img/icons/scene-open.webp" alt="Open Scene button" height="22"> on the toolbar.
 
 > [!NOTE]
-> While this toolbar is shown, the `W`, `E`, and `R` keys select the gizmo tools on this card. They do not control the lighting of the board.
+> While this toolbar is open, the `W`, `E`, and `R` keys select the gizmo tools on this card. They do not control the lighting of the board.
 
 ## Undo an attachment
 
-Press `Ctrl+Z` on the board. The model returns to its own card. While the toolbar is still shown next to the card, `Ctrl+Z` first undoes what you did with the gizmo, one action with each press.
+Press `Ctrl+Z` on the board. The model returns to its own card. While the toolbar with the gizmo tools is open, `Ctrl+Z` first undoes what you did with the gizmo, one action with each press.
 
 ## See also
 

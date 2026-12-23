@@ -11,7 +11,7 @@ You can measure a model in two ways. The size rulers show the height, width, and
 1. Open the card menu.
 2. In the **Model** panel, select the **H**, **W**, or **D** checkbox.
 
-   A ruler appears along an edge of the bounding box of the model. The **H**, **W**, and **D** checkboxes turn on the rulers for height, width, and depth. The rulers stand in 3D space and rotate with the model.
+   A ruler appears along an edge of the bounding box of the model. The **H**, **W**, and **D** checkboxes turn on the rulers for height, width, and depth. The rulers are placed in 3D space and rotate with the model.
 
 In the shared menu of the selection, these checkboxes act on all the selected cards.
 
@@ -27,11 +27,11 @@ Each end of a size ruler has a green mark <img src="../img/icons/ruler-mark.webp
 
 For example, to find the height of a figure without its head, drag the upper mark of the height ruler down to the shoulders. Near an end of the ruler, the mark snaps to that end.
 
-![A lowered mark on the height ruler, with the outline of the model at that level and the length between the marks.](../img/viewing/measure_marks.webp)
+![A lowered mark on the height ruler, with the outline of the model at that level and the distance between the marks.](../img/viewing/measure_marks.webp)
 
 ## Measure between two points
 
-1. Press `M`, or open the card menu and click **Measure (M)** in the **View** panel.
+1. Press `M`, or open the card menu and, in the **View** panel, click **Measure (M)**.
 2. Click the model to place the first point.
 3. Click the model again to place the second point.
 
@@ -42,7 +42,7 @@ For example, to find the height of a figure without its head, drag the upper mar
 - To snap a point to the nearest vertex, hold `Ctrl` and click.
 - To cancel a ruler after the first point, press `Esc`. A second press of `Esc` turns off the tool.
 - To delete one ruler, click its label while the tool is on.
-- To delete all rulers of the card, click **Clear Rulers** in the **View** panel.
+- To delete all rulers on the card, click **Clear Rulers** in the **View** panel.
 
 Rulers are saved with the board and appear in rendered images. On a small card, a label shrinks to a dot. To read the label, hover over the dot.
 

@@ -4,8 +4,7 @@
 
 An FBX file can store the cameras and lights of its scene. MeshGarage reads them, so you can view the model through a camera of the file and light it with the lights of the file. The card then shows the shot with the composition and the lighting that the author set up. If a camera is animated, you can also watch its motion on the card.
 
-![A card with the view from a camera of the file, lit by a light of the file: a cafe on a street corner.](../img/animation/file-cameras-lights_card.webp)
-*Scene: Amazon Lumberyard Bistro, Open Research Content Archive (ORCA), CC BY 4.0*
+![A card with the view from a camera of the file, lit by a light of the file: a cafe on a street corner.](../img/animation/file-cameras-lights_card.webp)<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
 
 ## Scene panel
 
@@ -19,7 +18,7 @@ When the model file holds cameras or lights, the card menu has a **Scene** panel
 
 - **View From** (2)
 
-  Lists the cameras of the file. Each camera is listed with its lens, and the field of view of the selected camera is shown under the list. The **Orbit** item returns the card to its regular view.
+  Lists the cameras of the file. Each camera is listed with the focal length of its lens, and the field of view of the selected camera is shown under the list. The **Orbit** item returns the card to its regular view.
 
 - **Scene Lights** (3)
 
@@ -61,8 +60,7 @@ When the model file holds cameras or lights, the card menu has a **Scene** panel
 
 To see the path of the camera and the view from it at the same time, add the model to the board as two cards. On the first card, keep the regular view and select the **Show Cameras and Lights** checkbox. This card shows where the camera travels through the scene. On the second card, select this camera in the **View From** list.
 
-[![Two cards of one scene: the left card shows the whole street and the moving camera, and the right card switches to the view from this camera.](../img/animation/file-cameras-lights_camera.webp)](../img/animation/file-cameras-lights_camera.mp4)
-*On the left card, the number 1 marks the camera. Scene: Amazon Lumberyard Bistro, ORCA, CC BY 4.0*
+[![Two cards of one scene: the left card shows the whole street and the moving camera, and the right card switches to the view from this camera.](../img/animation/file-cameras-lights_camera.webp)](../img/animation/file-cameras-lights_camera.mp4)<br>*On the left card, the number 1 marks the camera.*<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
 
 ## Use the lights of the file
 
@@ -73,23 +71,23 @@ To see the path of the camera and the view from it at the same time, add the mod
 You can also turn lights off on the card itself. Select the **Show Cameras and Lights** checkbox, and then use these keys:
 
 - To turn off a light, hover over its icon and press `H`.
-- To turn all lights on again, hover over the card and press `Shift+H`.
+- To turn all lights on again, hover over the card and press `Shift+H`. This also shows all hidden objects of the card.
 
-Surfaces that no light of the file shines on stay black. The shaded side of a street looks like this, for example, when the file stores only a sun. To light the scene from all sides, turn off **Scene Lights**. The card returns to the lighting of the board.
+Surfaces that no light of the file shines on stay black. The shaded side of a street looks like this, for example, when the only light in the file is a sun. To light the scene from all sides, turn off **Scene Lights**. The card returns to the lighting of the board.
 
 ## Scene View
 
 Scene View shows the model full screen, over the board, with the cameras and lights of its file.
 
-![Scene View: the list of cameras and lights on the left, and the whole scene with a camera frustum on the right.](../img/animation/file-cameras-lights_scene-view.webp)
-*Scene: Amazon Lumberyard Bistro, ORCA, CC BY 4.0*
+![Scene View: the list of cameras, lights, and groups of the model on the left, and the whole scene with a camera frustum on the right.](../img/animation/file-cameras-lights_scene-view.webp)<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
 
 1. In the card menu, in the **Scene** panel, click **Open Scene View** <img src="../img/icons/scene-view-open.webp" alt="Open Scene View button" height="22">.
 2. Look around the scene:
 
    - To orbit the view, drag in the viewport with the left or right mouse button.
+   - To orbit the view around the point under the cursor, hold `Alt` and drag in the viewport with the left mouse button.
    - To pan the view, drag in the viewport with the middle mouse button.
-   - To zoom, scroll the mouse wheel.
+   - To zoom, scroll the mouse wheel. The view zooms toward the point under the cursor.
    - To frame the model with its cameras and lights, press `F`.
 
 3. To look through a camera of the file, click the camera in the viewport or its name in the list.
@@ -97,14 +95,12 @@ Scene View shows the model full screen, over the board, with the cameras and lig
 5. To make the card on the board show the view from the selected camera, click **Use on Card**.
 6. To return to the free view, press `Esc`. To return to the board, press `Esc` again.
 
+The list next to the viewport contains the cameras, the lights, and the model itself. Under the name of the model are the same items as in the Outliner: groups, materials, objects, sub-objects, and the skeleton. To highlight an object on the model, click its name. To hide an object, click the eye <img src="../img/icons/outliner-eye-on.webp" alt="green eye" height="22"> next to its name. See [Outliner](../board/outliner.md).
+
 ## Known limitations
 
 - Cameras and lights are read only from FBX files.
 - The lights of a file cast no shadows.
-
-## The scene in the images
-
-The images show the [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro) scene from the Open Research Content Archive (ORCA), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). The textures of the scene were converted to PNG, and its Roughness, Metallic, and Alpha maps were placed in the matching slots.
 
 ## See also
 

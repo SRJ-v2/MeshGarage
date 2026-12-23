@@ -11,7 +11,7 @@ By default, a model card has the name of its file. The name is shown in the head
 
    A text box appears in place of the name, with the whole name selected. The file extension stays outside the selection, and you cannot change it.
 
-   ![The header of a card menu while the name is edited, with the file extension shown paler.](../img/board/rename_title.webp)
+   ![The header of a card menu while the name is edited, with the file extension shown in gray.](../img/board/rename_title.webp)
 
 3. Type the new name and press `Enter`.
 
@@ -33,7 +33,7 @@ To keep the previous name, press `Esc`. If you delete the whole name, the card t
 
    The number of renamed models appears next to the **Rename** label.
 
-The parts of a name are joined with `_`: the prefix `wh` and the name `ork` give `wh_ork`. If you leave the **Name** box empty, each model keeps its own name and gets only the prefix and the suffix. If only one model is selected, it gets the name without a number.
+The parts of a name are joined with `_`: the prefix `wh` and the name `ork` give `wh_ork`. If you leave the **Name** box empty, each model keeps its own name, and only the prefix and the suffix are added. If only one model is selected, no number is added to the name.
 
 The whole operation counts as one undo step. Scene cards cannot be renamed.
 

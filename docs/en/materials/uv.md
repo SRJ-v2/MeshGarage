@@ -2,13 +2,13 @@
 
 # UV channels and UDIM
 
-A UV layout defines which part of a texture lands on each face of the model. A model can have several UV layouts, which are called UV channels. One layout can span several texture tiles, and such a layout is called UDIM. This page describes how to work with UV channels and with UDIM tiles.
+A UV layout defines which part of a texture is applied to each face of the model. A model can have several UV layouts, which are called UV channels. One layout can span several texture tiles, and such a layout is called UDIM. This page describes how to work with UV channels and with UDIM tiles.
 
 ## UV channels
 
 MeshGarage reads up to three UV channels of a model: UV0, UV1, and UV2. FBX, glTF, GLB, and USD files can store more than one channel.
 
-The textures of the materials normally use the first channel. Each further channel has a row of its own in the table of the **Textures** panel, under the **UV Channels** heading. Such a channel works as a layer over the materials. This layer usually holds decals, dirt, or a baked lightmap.
+The textures of the materials normally use the first channel. Each additional channel has its own row in the table of the **Textures** panel, under the **UV Channels** heading. If the materials use different textures in one channel, each of these materials has its own row for the channel, for example `decals: M_metal`. An additional channel works as a layer over the materials. It usually holds decals, dirt, or a baked lightmap.
 
 ![The table of the Textures panel for a model with two materials and two UV channels.](../img/materials/uv_channels.webp)
 
@@ -24,7 +24,7 @@ The textures of the materials normally use the first channel. Each further chann
 
 - **Over**
 
-  Covers the material where the Albedo texture of this UV channel is opaque. This mode suits decals and dirt. Use a PNG, TGA, or EXR file with an alpha channel, or place a separate map in the Alpha slot of this UV channel. A JPG or BMP file without an Alpha map covers the material completely.
+  Covers the material where the Albedo texture of this UV channel is opaque. This mode suits decals and dirt. Use a PNG, TGA, or EXR file with an alpha channel, or place a separate map in the Alpha slot of this UV channel. A JPEG or BMP file without an Alpha map covers the material completely.
 
 - **Multiply**
 
@@ -34,15 +34,15 @@ A channel that the file ties to one material is laid only over the objects with 
 
 ### Layer order
 
-The channel rows work like a layers panel: an upper row covers the rows under it. To change the order, drag a row by its name.
+The channel rows work like a layers panel: a channel is applied over the channels in the rows below it. To change the order, drag a row by its name.
 
 ## UDIM
 
-In a UDIM layout, the UV shells lie on several tiles. The tiles are numbered from 1001, and each tile has a texture file of its own. MeshGarage shows each tile at the full resolution of its file.
+In a UDIM layout, the UV shells lie on several tiles. The tiles are numbered from 1001, and each tile has its own texture file. MeshGarage shows each tile at the full resolution of its file.
 
 ### Tiles found by file name
 
-If the file names contain tile numbers, MeshGarage assigns the tiles by itself. Examples of names:
+If the file names contain tile numbers, MeshGarage assigns the tiles by itself. MeshGarage recognizes names like these:
 
 - `name.1001.png`, `name.1002.png`
 - `name_1001.png`
@@ -76,7 +76,7 @@ The **Materials and Textures** section of the **File Info** panel shows a tag fo
 | `UV0 0-1` | The layout lies inside the tile from 0 to 1. |
 | `UV0 UDIM x4 (1001-1004)` | The layout spans 4 UDIM tiles. The numbers of the first and the last tile are in parentheses. |
 | `UV0 outside 0-1` | The layout extends beyond the tile. In that area, the texture repeats. |
-| `UV0 overlapping` | Parts of the layout lie on top of each other and get the same pixels of the texture. |
+| `UV0 overlapping` | Parts of the layout lie on top of each other and use the same pixels of the texture. |
 
 When you unfold the row of a material, the panel shows the number of UV vertices and UV shells. It also reports what share of the tile the layout fills and what share of the layout overlaps. See [File Info panel](../inspect/file-info.md).
 

@@ -8,13 +8,13 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
   Darkening of the places that receive less light: creases, corners, and joints. Also the name of the map that stores this darkening as a gray texture.
 
-- **Blend Shapes**
+- **Blend shapes**
 
   Stored shapes of a mesh that are blended into it with a set weight, for example a smile. Also called morph targets or shape keys.
 
 - **Board**
 
-  A work space without boundaries that holds model cards, image cards, text notes, and marks.
+  A workspace without boundaries that holds model cards, image cards, text notes, and marks.
 
 - **Board menu**
 
@@ -22,7 +22,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **Card**
 
-  An area of the board that shows one 3D model in a 3D space of its own, with its own settings. On the board, a card looks like a rectangle. A scene card shows several models.
+  An area of the board that shows one 3D model in its own 3D space and has its own settings. On the board, a card looks like a rectangle. A scene card shows several models.
 
 - **Card menu**
 
@@ -30,7 +30,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **Clay**
 
-  A shading mode that covers the whole model with one material without textures, so that you can judge the shape.
+  A shading mode that covers the whole model with one material without textures so that you can judge the shape.
 
 - **Clip**
 
@@ -50,11 +50,11 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **HDRI**
 
-  An image of an environment with a high dynamic range. It lights the models and shows in reflections.
+  A high-dynamic-range image of an environment. It lights the models and is visible in reflections.
 
 - **Image card**
 
-  An image placed on the board next to the model cards, for example a piece of concept art or a blueprint.
+  An image placed on the board next to the model cards, for example concept art or a technical drawing.
 
 - **Map**
 
@@ -74,11 +74,11 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **Normal**
 
-  The direction that a surface faces. The normal of a face follows from the order of its corners. Vertex normals are stored in the file and control the shading.
+  A vector that shows the direction a surface faces. The normal of a face follows from the order of its corners. Vertex normals are stored in the file and control the shading.
 
 - **Object**
 
-  A part of a model that the file stores under a name of its own. In a scene, each model of the scene is called an object.
+  A part of a model that has its own name in the file. In a scene, each model of the scene is called an object.
 
 - **Open edge**
 
@@ -118,7 +118,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **Scene**
 
-  Several models in one card, each with a position of its own.
+  Several models in one card, each with its own position.
 
 - **Skeleton**
 
@@ -134,7 +134,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **Sub-object**
 
-  A piece of an object that no edge and no vertex connects to the rest of the object.
+  A piece of an object that shares no edges or vertices with the rest of the object.
 
 - **Thread**
 
@@ -150,7 +150,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **UDIM**
 
-  A way to spread the UV layout of a model over several tiles, each with a texture file of its own.
+  A way to spread the UV layout of a model over several tiles, each with its own texture file.
 
 - **Unit**
 

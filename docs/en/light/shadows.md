@@ -2,17 +2,17 @@
 
 # AO Shadow and RT Shadow
 
-The **AO Shadow** and **RT Shadow** options add shadows that the studio lights do not produce. **AO Shadow** darkens recesses and joints on all cards of the board at once. **RT Shadow** is turned on for each card separately and shows the exact shadow that the model casts on itself.
+The **AO Shadow** and **RT Shadow** options add shadows that the studio lights do not produce. **AO Shadow** darkens recesses and joints on all cards on the board at once. **RT Shadow** is turned on for each card separately and shows the exact shadow that the model casts on itself.
 
 The main difference between the two is the way the shadows are computed. **AO Shadow** computes shadows fast, in real time, and puts almost no load on the computer, so you can leave it on all the time. **RT Shadow** computes its shadow with true ray tracing. Such a shadow is more accurate, but computing it puts a noticeable load on the graphics card, especially with a heavy model. Turn on **RT Shadow** only on the cards where you need an exact shadow.
 
-![One model: 1 without shadows, 2 with AO Shadow, 3 with RT Shadow.](../img/light/shadows_compare.webp)
+![One model without shadows (1), with AO Shadow (2), and with RT Shadow (3).](../img/light/shadows_compare.webp)
 
 In the image, 1 is the model without shadows, 2 is the model with **AO Shadow**, and 3 is the model with **RT Shadow**.
 
 | | **AO Shadow** | **RT Shadow** |
 |---|---|---|
-| Acts on | All cards of the board | Each card separately |
+| Acts on | All cards on the board | Each card separately |
 | Where it is | Board menu, **Light** panel | Card menu, **View** panel |
 | Computation | Fast, in real time | Ray tracing |
 | Load on the computer | Low | Noticeable |
@@ -21,7 +21,7 @@ In the image, 1 is the model without shadows, 2 is the model with **AO Shadow**,
 
 ## AO Shadow
 
-The **AO Shadow** option darkens the places that get less light: creases, corners, and the joints between objects. With these shadows, the shape of the model reads better.
+The **AO Shadow** option darkens the places that receive less light: creases, corners, and the joints between objects. These shadows make the shape of the model easier to see.
 
 Right-click an empty area of the board, and in the **Light** panel, turn on **AO Shadow**.
 
@@ -37,7 +37,7 @@ Right-click an empty area of the board, and in the **Light** panel, turn on **AO
 
   How sharp the edges of the shadow are.
 
-**AO Shadow** is off by default. On a board with many cards, it slows down drawing slightly.
+**AO Shadow** is off by default. On a board with many cards, it slightly slows down the display.
 
 ## RT Shadow
 
@@ -66,6 +66,7 @@ The **RT Shadow** option is unavailable in these cases:
 - At least one bone is rotated, the weights of a bone are shown, or the weight of a blend shape is set by hand.
 - The Normals view, the exploded view, or the **Physics** option is on for the card.
 - A sub-object of the model is hidden in the Outliner.
+- The card shows only the objects with the error that is selected in the **Mesh Analysis** section.
 - The card is a scene card.
 
 On a sliced card, you can turn on the option, but the shadow is not visible. To see the shadow, turn off **Slice**.

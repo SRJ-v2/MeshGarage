@@ -12,7 +12,7 @@ To show or hide the Outliner, press `O` or click the **Outliner** button <img sr
 
 - **Groups**
 
-  The groups of the board as a tree. The row of a group shows how many groups and cards the group contains. An unfolded group lists the groups inside it first, and then its own cards.
+  The groups of the board as a tree. The row of a group shows how many groups it contains and how many items in total: cards, text notes, and marks. An unfolded group lists the groups inside it first, and then its own cards and text notes.
 
 - **Models**
 
@@ -35,14 +35,14 @@ By default, all rows are folded. To unfold a row, click the arrow <img src="../i
 Under the unfolded row of a model, the Outliner lists the parts of the model:
 
 - Materials <img src="../img/icons/kind-material.webp" alt="material icon" height="22">, if the model has more than one.
-- Objects <img src="../img/icons/kind-model.webp" alt="object icon" height="22">. An object is a part of the model that the file stores under a name of its own.
-- Sub-objects <img src="../img/icons/kind-subobject.webp" alt="sub-object icon" height="22">. A sub-object is a piece of an object that no edge and no vertex joins to the rest of the object.
+- Objects <img src="../img/icons/kind-model.webp" alt="object icon" height="22">. An object is a part of the model that has its own name in the file.
+- Sub-objects <img src="../img/icons/kind-subobject.webp" alt="sub-object icon" height="22">. A sub-object is a piece of an object that shares no edges or vertices with the rest of the object.
 
 If a model consists of one object, its sub-objects are listed directly under the model.
 
 An FBX file can have its own groups and display layers. The tree of these groups <img src="../img/icons/kind-file-group.webp" alt="file group icon" height="22"> and the **Display Layers** list <img src="../img/icons/kind-layers.webp" alt="display layers icon" height="22"> are then shown under the row of the model. If such a model has several materials, a switch in its branch selects what to show: **Groups** or **Materials**.
 
-A model with a skeleton has a **Rig** branch <img src="../img/icons/kind-rig.webp" alt="Rig branch icon" height="22">. See [Skeleton, weights, and Blend Shapes](../animation/rig.md).
+A model with a skeleton has a **Rig** branch <img src="../img/icons/kind-rig.webp" alt="Rig branch icon" height="22">. See [Skeleton, weights, and blend shapes](../animation/rig.md).
 
 ## Actions
 
@@ -59,7 +59,7 @@ The look of the eye shows the state of the item in its row:
 
 - <img src="../img/icons/outliner-eye-on.webp" alt="green eye" height="22"> Green eye: the item is shown on the board.
 - <img src="../img/icons/outliner-eye-closed.webp" alt="closed gray eye" height="22"> Closed gray eye: the item is hidden.
-- <img src="../img/icons/outliner-eye-pale.webp" alt="pale eye" height="22"> Pale eye: the item itself is not hidden, but the model, material, or group that contains it is hidden.
+- <img src="../img/icons/outliner-eye-pale.webp" alt="dim eye" height="22"> Dim eye: the item itself is not hidden, but the model, material, or group that contains it is hidden.
 
 The eye in the row of an object does the same as the `H` key when the cursor is over this object. See [Hide objects and explode a model](../viewing/parts.md).
 
@@ -69,8 +69,8 @@ To change the width of the Outliner, drag its edge. To scale the whole Outliner 
 
 ## Known limitations
 
-- Sub-objects are listed only for models of 10 million triangles or fewer.
-- You can hide individual sub-objects only in models with 4096 sub-objects or fewer.
+- Sub-objects are listed only for models with 10 million triangles or fewer.
+- You can hide individual sub-objects only in models with 65,000 sub-objects or fewer.
 
 ## See also
 

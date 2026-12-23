@@ -2,7 +2,7 @@
 
 # Card menu and board menu
 
-Almost all the options of MeshGarage are in two menus: the card menu and the board menu. This page describes how these menus are organized and how to change what a menu contains, keep it open, move it, and resize it.
+Almost all the options of MeshGarage are in two menus: the card menu and the board menu. This page describes how these menus are organized and how to remove panels that you do not need, pin a menu, move it, and resize it.
 
 | Menu | How to open | What it contains |
 |---|---|---|
@@ -33,12 +33,12 @@ A menu consists of panels, for example **Model**, **Material**, **Textures**, an
 | <img src="../img/icons/menu-file-info.webp" alt="i button" height="22"> **i** | Shows or hides the **File Info** panel next to the card. |
 | <img src="../img/icons/menu-lock.webp" alt="padlock" height="22"> Padlock | Locks the current layout of the panels so that the columns do not change when you resize the menu. Key: `L`. The key works while the cursor is over the menu. |
 | <img src="../img/icons/menu-pin.webp" alt="pin" height="22"> Pin | Pins the menu so that it stays open while you work on the board. |
-| <img src="../img/icons/menu-follow-selection.webp" alt="cube in corner brackets" height="22"> Cube in corner brackets | Appears on a pinned menu. While this button is on, one menu serves all models: it shows the options of whichever model is selected on the board, or the shared options of several selected cards. If nothing is selected, the menu stays empty. |
+| <img src="../img/icons/menu-follow-selection.webp" alt="cube in corner brackets" height="22"> Cube in corner brackets | Appears on a pinned menu. While this button is on, the menu follows the selection: it shows the options of whichever model is selected on the board, or the shared options of several selected cards. If nothing is selected, the menu stays empty. |
 | <img src="../img/icons/menu-hidden-panels.webp" alt="eye with a number" height="22"> Eye with a number | Appears when some panels are hidden, and opens a list of them. To bring a panel back, click its name in the list. To bring all of them back, click **Show All**. |
 
 ## Hints
 
-Hover over an option, and the hint line at the bottom of the menu shows a description of the option and its key. The options have no tooltips.
+Hover over an option, and the hint line at the bottom of the menu shows a description of the option and its key, if it has one. The options have no tooltips.
 
 ![The hint line in the card menu, with the cursor over the Slice option.](../img/board/menus_hint.webp)
 
@@ -50,7 +50,7 @@ Hover over an option, and the hint line at the bottom of the menu shows a descri
 ## Move and resize a menu
 
 - To move a menu, drag it by its header.
-- To resize a menu, drag an edge or a corner of the menu. The card menu remembers its size and opens at the same size the next time.
+- To resize a menu, drag an edge or a corner of the menu. The size of a card menu is saved, so the menu opens at the same size the next time.
 - To close a menu that is not pinned, click the board.
 - To scale one whole menu up or down, font and contents included, hover over it, hold `Ctrl`, and scroll the mouse wheel. The Outliner, the **File Info** panels, and the windows of the application, for example **Preferences**, scale in the same way.
 

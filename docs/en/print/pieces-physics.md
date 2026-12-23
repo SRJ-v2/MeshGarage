@@ -27,7 +27,7 @@ The tools are in the **3D Print** panel of the card menu. The panel is visible o
 
 In the **3D Print** panel, select the **Highlight Tight Gaps** checkbox. Every place where the gap between two pieces is smaller than the **Min Gap** value is highlighted in red on the model. While physics is on, you see only dots at the narrowest places instead of the red areas.
 
-![The tight gaps of a joint, highlighted in red.](../img/print/pieces-physics_gaps.webp)
+![Tight gaps in the joints of a model, highlighted in red.](../img/print/pieces-physics_gaps.webp)
 
 Tight gaps are inside the joints. To look into a joint, slice the model. See [Slice a model](../viewing/slice.md).
 
@@ -52,7 +52,7 @@ Before you turn on physics, check **Up Axis** in the **Model** panel: if the up 
 
 ## What physics shows
 
-- Pieces do not move: they touch each other in the file, or the joint is locked.
+- Pieces that should move stay in place: they touch each other in the file, or the joint is locked.
 - Pieces come off the model: the joint does not hold them, because the pin is too short or the socket is too open.
 - A joint bends only up to a certain angle. This limit shows how flexible the model is.
 

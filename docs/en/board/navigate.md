@@ -2,7 +2,7 @@
 
 # Move around the board
 
-This page shows how to move around the board. It also shows how to select, move, and copy what is on the board: model cards, image cards, text notes, and marks.
+This page shows how to move around the board and how to select, move, copy, and delete cards, text notes, and marks.
 
 ## Zoom and pan the board
 
@@ -41,7 +41,7 @@ A deleted card disappears from the board, but the model file stays on disk.
 
 You can change the size of a card on the board in two ways:
 
-- Hold `Shift` and drag the card with the right mouse button.
+- Hold `Shift` and drag the card with the right mouse button. If you press the right mouse button first, the model turns, and the card keeps its size.
 - Select a model card or a scene card, and then drag one of the corner brackets. The opposite corner stays in place.
 
 If several cards are selected, dragging a corner bracket scales the whole selection. Text notes in the selection scale together with their font.

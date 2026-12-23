@@ -4,7 +4,7 @@
 
 A card shows its model in one of three ways: in Clay mode, in PBR mode, or in the Normals view. This page describes these three ways and the options that change the look of the surface.
 
-![A chest shown in three ways: 1 Clay, 2 PBR, 3 the Normals view.](../img/viewing/shading_modes.webp)
+![A chest in Clay mode (1), in PBR mode (2), and in the Normals view (3).](../img/viewing/shading_modes.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
 
 ## Modes and the Normals view
 
@@ -22,9 +22,9 @@ In the shared menu of the selection, the switch sets the mode of all the selecte
 
 ### Mode after import
 
-Right after import, a model that has a UV layout, its own normals, or textures is shown in PBR mode. All other models, such as sculpts, scans, STL files, and CAD models, are shown in Clay mode.
+Right after import, a model that has a UV layout, its own normals, or textures is shown in PBR mode. A model that has none of these, such as a sculpt, a scan, or an STL file, is shown in Clay mode. All CAD models are also shown in Clay mode.
 
-A model without normals looks faceted in any mode, because each face is lit separately. In PBR mode, the **Smooth Normals** option smooths the shading of such a model. See the "Surface options" section.
+A model without normals looks faceted in any mode, because each face is lit separately. To smooth the shading of such a model in PBR mode, select the **Smooth Normals** checkbox. See the "Surface options" section.
 
 ## Surface options
 
@@ -34,7 +34,7 @@ These options are in the card menu. Each option is shown only for the models tha
 
   In the **View** panel. Shows the edges of the mesh over the model. If the file format stores polygons, you see the polygons themselves, not the triangles that they are split into. The option is unavailable for a model with more than 5 million triangles.
 
-  ![A hemisphere, a ring, and a cube: 1 without Wireframe Overlay, 2 with Wireframe Overlay, which shows the polygon edges.](../img/viewing/shading_wireframe.webp)
+  ![A hemisphere, a ring, and a cube without Wireframe Overlay (1) and with it (2): lines show the polygon edges.](../img/viewing/shading_wireframe.webp)
 
 - **Vertex Color**
 
@@ -46,9 +46,9 @@ These options are in the card menu. Each option is shown only for the models tha
 
   - <img src="../img/icons/back-faces-hidden.webp" alt="empty rectangle" height="22"> Empty rectangle: back faces are transparent.
   - <img src="../img/icons/back-faces-same.webp" alt="gray rectangle" height="22"> Gray rectangle: back faces look the same as front faces.
-  - <img src="../img/icons/back-faces-colored.webp" alt="colored rectangle" height="22"> Colored rectangle: back faces are filled with a color of their own. This button is selected by default, and the color is dark green. With this color, a flipped face and the inner side of an open surface stand out right away. The swatch next to the buttons sets the color.
+  - <img src="../img/icons/back-faces-colored.webp" alt="colored rectangle" height="22"> Colored rectangle: back faces are filled with a separate color. This button is selected by default, and the color is dark green. With this color, a flipped face and the inner side of an open surface are immediately visible. The swatch next to the buttons sets the color.
 
-  ![An open hemisphere seen from below, with its inner side transparent, gray, and dark green.](../img/viewing/shading_back-faces.webp)
+  ![An open hemisphere seen from below, with its inner side transparent (1), gray (2), and dark green (3).](../img/viewing/shading_back-faces.webp)
 
 - **Smooth Normals**
 

@@ -2,7 +2,7 @@
 
 # Play animation
 
-MeshGarage plays the animation clips of FBX, glTF, and GLB files on the card. It plays skeletal animation and object motion. From FBX files, it also plays Blend Shapes. You can check a clip on the model before the file goes into a game engine. The model file is not changed.
+MeshGarage plays the animation clips of FBX, glTF, and GLB files on the card. It plays skeletal animation and object motion. From FBX files, it also plays blend shapes. You can check a clip on the model before the file goes into a game engine. The model file is not changed.
 
 ![The Animation panel in the card menu: the clip list, the frame buttons, and the Frame slider.](../img/animation/playback_panel.webp)
 
@@ -18,15 +18,15 @@ MeshGarage plays the animation clips of FBX, glTF, and GLB files on the card. It
 
    Stepping to another frame pauses playback.
 
-You do not need to select the card first. Right after import, animation is off, and the model stands in the pose that is saved in the file. If a file holds only a skeleton and animation, playback starts right away.
+You do not need to select the card first. Right after import, animation is off, and the model is shown in the pose that is saved in the file. If a file holds only a skeleton and animation, playback starts immediately.
 
 ## Animation panel
 
-The card menu has the **Animation** panel when the model has clips, a skeleton, or Blend Shapes.
+The card menu has the **Animation** panel when the model has clips, a skeleton, or blend shapes.
 
 - **Animation**
 
-  Turns animation on and off. While animation is off, the model stands in the pose from the file. The frame buttons, the **Play** button, and the **Frame** slider appear when animation is on.
+  Turns animation on and off. While animation is off, the model is shown in the pose from the file. The frame buttons, the **Play** button, and the **Frame** slider appear when animation is on.
 
 - **Clip**
 
@@ -72,15 +72,15 @@ The clip and the frame that you select in the Scene Editor carry over to the car
 ## Known limitations
 
 - MeshGarage plays animation only from FBX, glTF, and GLB files.
-- MeshGarage lists the Blend Shapes of glTF and GLB files but does not play them.
+- The blend shapes of glTF and GLB files are listed in the **File Info** panel but are not played.
 - You cannot start clips on a scene card. Start and pause the animation of its objects in the Scene Editor.
 
 ## See also
 
-- [Skeleton, weights, and Blend Shapes](rig.md)
+- [Skeleton, weights, and blend shapes](rig.md)
 - [Add animation files](animation-files.md)
 - [Cameras and lights of a file](file-cameras-lights.md)
 
 ---
 
-[← Mesh errors and warnings](../inspect/mesh-errors.md) | [Contents](../README.md) | [Skeleton, weights, and Blend Shapes →](../animation/rig.md)
+[← Mesh errors and warnings](../inspect/mesh-errors.md) | [Contents](../README.md) | [Skeleton, weights, and blend shapes →](../animation/rig.md)

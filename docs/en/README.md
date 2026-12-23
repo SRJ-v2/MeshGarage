@@ -2,16 +2,16 @@
 
 # MeshGarage user guide
 
-This guide covers MeshGarage, an application for quickly viewing and thoroughly checking large collections of 3D models. On one board, you can open hundreds of models, compare them, and sort them into folders. The guide describes the Windows version.
+This guide covers MeshGarage, an application for quickly viewing and thoroughly checking large collections of 3D models. On one board, you can open hundreds of models, compare them, arrange them in groups, and save a project with the files sorted into folders. The guide describes the Windows version.
 
-![A board with model cards, two groups, and a text note.](img/getting-started/board-overview.webp)
+![A board with model cards, two groups, and a text note.](img/getting-started/board-overview.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0); [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
 
 ## How to read this guide
 
 - If you have not used MeshGarage before, read [What MeshGarage is](getting-started/overview.md), and then work through the lesson [Your first board](getting-started/first-board.md). The lesson takes about 15 minutes.
-- If you have a specific task, find its page in the table of contents. Each page can be read on its own, and it ends with links to related pages.
-- If you want to know what an option does, search for its name exactly as it appears on screen.
-- If something goes wrong, open [Troubleshooting](reference/troubleshooting.md).
+- If you have a specific task, find its page in the table of contents. Each page can be read on its own. Most pages end with links to related pages.
+- If you want to know what an option does, search for its English name.
+- If MeshGarage does not work as expected, open [Troubleshooting](reference/troubleshooting.md).
 - If you come across an unfamiliar term, look it up in the [Glossary](reference/glossary.md).
 
 ## How names and keys are written
@@ -24,7 +24,7 @@ Keys are written the way MeshGarage shows them, for example `Ctrl+Z`. The guide 
 
 ## Getting started
 
-- [What MeshGarage is](getting-started/overview.md): the board, the cards, and what the application is for
+- [What MeshGarage is](getting-started/overview.md): the board, the cards, and the purpose of the application
 - [Install and start MeshGarage](getting-started/install.md): requirements, installer, portable version, language
 - [Your first board](getting-started/first-board.md): a 15-minute lesson
 - [Interface](getting-started/interface.md): title bar, board, menus, and panels
@@ -55,7 +55,7 @@ Keys are written the way MeshGarage shows them, for example `Ctrl+Z`. The guide 
 
 - [Studio lights](light/studio-lights.md): key, fill, and rim lights
 - [HDRI lighting](light/hdri.md): light from an environment map
-- [AO Shadow and RT Shadow](light/shadows.md): shading in recesses and the cast shadow
+- [AO Shadow and RT Shadow](light/shadows.md): darkened recesses and cast shadows
 
 ## Materials and textures
 
@@ -75,7 +75,7 @@ Keys are written the way MeshGarage shows them, for example `Ctrl+Z`. The guide 
 ## Animation and skeleton
 
 - [Play animation](animation/playback.md): clips and frames
-- [Skeleton, weights, and Blend Shapes](animation/rig.md): bones, bone influence, shapes
+- [Skeleton, weights, and blend shapes](animation/rig.md): bones, bone influence, shapes
 - [Add animation files](animation/animation-files.md): clips from other files
 
 ## Scenes
@@ -105,4 +105,4 @@ Keys are written the way MeshGarage shows them, for example `Ctrl+Z`. The guide 
 - [AI agents](reference/ai-agents.md): how an agent works with the board and files
 - [License](reference/license.md): terms of use and the license file for organizations
 - [Troubleshooting](reference/troubleshooting.md): symptoms and fixes
-- [Glossary](reference/glossary.md): the terms of the guide
+- [Glossary](reference/glossary.md): the terms used in the guide

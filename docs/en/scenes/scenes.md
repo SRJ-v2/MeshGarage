@@ -2,11 +2,11 @@
 
 # Scene cards
 
-A scene card shows several models together in one 3D space: a character with its props, an assembled set of parts, furniture in a room. You build a scene from cards that are already on the board, and at any time you can split it back into the same cards. The model files are not changed: the position, rotation, and scale of each object are stored in the scene.
+A scene card shows several models together in one 3D space: a character with its props, an assembled set of parts, or furniture in a room. You build a scene from cards that are already on the board, and at any time you can split it back into the same cards. The model files are not changed: the position, rotation, and scale of each object are stored in the scene.
 
 ![A scene card with three objects on a floor grid.](../img/scenes/scenes_card.webp)
 
-A model file can also store a scene of its own: an FBX file often contains cameras and lights. Such a file opens as a regular model card. Its card menu gets a **Scene** panel with the views from the cameras of the file and with the lights of the file. See [Cameras and lights of a file](../animation/file-cameras-lights.md).
+A model file can also store a scene: an FBX file can contain cameras and lights. Such a file opens as a regular model card. Its card menu has a **Scene** panel with the views from the cameras of the file and with the lights of the file. See [Cameras and lights of a file](../animation/file-cameras-lights.md).
 
 ## Merge cards into a scene
 
@@ -14,11 +14,11 @@ A model file can also store a scene of its own: an FBX file often contains camer
 2. Right-click one of them to open the shared menu of the selection.
 3. At the top of the menu, click **Merge into Scene** <img src="../img/icons/scene-merge.webp" alt="Merge into Scene button" height="22">.
 
-   The cards become one scene card, and each model becomes an object of this scene. The objects stand side by side on the floor at their real sizes.
+   The cards become one scene card, and each model becomes an object of this scene. The objects are placed side by side on the floor at their real sizes.
 
 A card whose model is still being imported cannot join a scene. Wait until the model appears. If the selection includes a scene card, **Merge into Scene** is unavailable. To add a model to an existing scene, attach it on the board.
 
-To arrange the objects, open the scene in the [Scene Editor](scene-editor.md). You can also place a model on another model right on the board. See [Attach a model to a scene](attach.md).
+To arrange the objects, open the scene in the [Scene Editor](scene-editor.md). You can also place a model on another model directly on the board. See [Attach a model to a scene](attach.md).
 
 ## Work with a scene card
 
@@ -35,7 +35,7 @@ A scene card behaves like a model card. You can move it, add it to a group, and 
 
 - **Material**
 
-  The **Clay** / **PBR** switch sets the mode of the whole scene. In Clay mode, each object has a block of its own with its Clay material. The **All Objects** block changes the material of all objects at once. In PBR mode, each object is shown with its own materials and textures.
+  The **Clay** / **PBR** switch sets the mode of the whole scene. In Clay mode, each object has its own block with its Clay material. The **All Objects** block changes the material of all objects at once. In PBR mode, each object is shown with its own materials and textures.
 
 - **Textures**
 
@@ -55,14 +55,14 @@ A scene card behaves like a model card. You can move it, add it to a group, and 
 ## Scenes in projects and renders
 
 - A project saves a scene together with its objects and their positions.
-- A sorted project stores copies of the files of each object. An object goes into the folder named after the group that contains the card of its scene. See [Save a sorted project](../output/sorted-project.md).
+- A sorted project stores copies of the files of each object. If the scene card is in a group, its objects go into the folder of that group. Otherwise, they are sorted by the same rules as models outside groups. See [Save a sorted project](../output/sorted-project.md).
 - A scene card is rendered together with the other cards, but at any quality it looks the same as on the board. See [Render an image](../output/render-image.md).
 
 ## Known limitations
 
 - Scene cards have no **RT Shadow** option.
 - You cannot start or pause animation on a scene card. Do that in the Scene Editor. If you close the editor during playback, the card keeps playing the animation.
-- Changes to the objects of a scene do not go into the undo history of the board. The Scene Editor has its own undo history.
+- Changes to the objects of a scene are not recorded in the undo history of the board. The Scene Editor has its own undo history.
 
 ## See also
 

@@ -24,7 +24,7 @@ You can open a project in any of these ways:
 
 - Select **Menu** > **Open Project or Model**.
 - Drag the project file onto the board.
-- Double-click the file in File Explorer, if this file type is associated with MeshGarage.
+- Double-click the file in File Explorer if this file type is associated with MeshGarage.
 
 If the board is not empty, MeshGarage asks whether to replace it. The confirmation message states how many model cards and image cards the project contains. To open the project, click **Replace Board**.
 
@@ -42,7 +42,7 @@ If MeshGarage cannot create the folder next to the file, for example on a read-o
 - Each card: place, size, name, view of the model, shading mode, materials, texture slots, slice, rulers, units, hidden objects, open panels, and the size of its menu.
 - Scenes with their objects, image cards, text notes, marks, groups, and animation files.
 
-A project does not save bone rotations or Blend Shapes weights that you set by hand, pinned highlights of UV shells, or open menus. Animation playback and the **Turntable** rotation are not saved either: after you open a project, the models stand still.
+A project does not save the bone rotations and the blend shape weights that you set by hand, the highlight of UV shells, or the open menus. Animation playback and the **Turntable** rotation are not saved either: after you open a project, the models do not move.
 
 ## Choose what opens at startup
 
@@ -61,7 +61,7 @@ By default, MeshGarage starts with the settings of the last board, including its
 
 ## Undo
 
-Press `Ctrl+Z` to undo the last change to the board and `Ctrl+Y` to redo it. The undo history keeps 100 steps. It records everything that you do with the board and the cards, except orbiting a model in its card and panning and zooming the board. The arrangement of objects in the Scene Editor is not recorded either: the editor has its own undo history.
+Press `Ctrl+Z` to undo the last change to the board and `Ctrl+Y` to redo it. The undo history keeps 100 steps. It records the changes that you make to the board and the cards. Panning and zooming the board, orbiting a model in its card, changing the animation time, and loading or adjusting an HDRI map are not recorded. The arrangement of objects in the Scene Editor is not recorded either: the editor has its own undo history.
 
 ## See also
 

@@ -4,7 +4,7 @@
 
 В карте HDRI записан свет реального места или студии в виде панорамного изображения. Такой картой MeshGarage освещает карточки в режиме PBR. Она же видна в отражениях. Материал выглядит так, как выглядел бы в этом месте. На доске действует одна карта HDRI для всех моделей. Она загружается из файла `.hdr` или `.exr`.
 
-![Карточки в режиме PBR, освещённые HDRI, флажок Show on Cards установлен.](../img/light/hdri_cards.webp)
+![Карточки в режиме PBR, освещённые HDRI, флажок Show on Cards установлен.](../img/light/hdri_cards.webp)<br><sub>Models: [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock (Poly Haven, CC0); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0); HDRI: [San Giuseppe Bridge](https://polyhaven.com/a/san_giuseppe_bridge) by Greg Zaal (Poly Haven, CC0)</sub>
 
 ## Загрузка HDRI
 
@@ -55,13 +55,13 @@
 
 Карту можно повернуть и без клавиши `R`: удерживая `Shift` и левую кнопку, проведите мышью по доске влево или вправо.
 
-[![Карта HDRI поворачивается вокруг моделей, пока пользователь удерживает клавишу R.](../img/light/hdri_rotate.webp)](../img/light/hdri_rotate.mp4)
+[![Карта HDRI поворачивается вокруг моделей, пока пользователь удерживает клавишу R.](../img/light/hdri_rotate.webp)](../img/light/hdri_rotate.mp4)<br><sub>Models: [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock (Poly Haven, CC0); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0); HDRI: [San Giuseppe Bridge](https://polyhaven.com/a/san_giuseppe_bridge) by Greg Zaal (Poly Haven, CC0)</sub>
 
 ## HDRI вместе со студийным светом
 
-На панели **Light** включите и **Studio Lights**, и **HDRI**. Тогда окружение даёт основной свет и отражения, а студийные источники света добавляют направленный свет.
+На панели **Light** включите и **Studio Lights**, и **HDRI**. Тогда окружение даёт общее освещение и отражения, а студийные источники света добавляют направленный свет.
 
-Выключить и студийный свет, и HDRI одновременно нельзя.
+Выключить и студийный свет, и HDRI нельзя: один из этих вариантов освещения всегда остаётся включённым.
 
 ## На что влияет HDRI
 

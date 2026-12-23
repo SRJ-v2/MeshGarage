@@ -2,7 +2,7 @@
 
 # Slice a model
 
-The **Slice** option lets you go through a model layer by layer. With a slice, you can look inside the model. You can check the wall thickness, examine the inner details, and see how the parts of the model fit into one another. The slice works in Clay and PBR modes. The model file does not change.
+The **Slice** option lets you go through a model layer by layer. With a slice, you can look inside the model. You can check the wall thickness, examine the inner details, and see how the parts of the model fit into one another. The slice works in Clay mode, in PBR mode, and in the Normals view. A scene card cannot be sliced. The model file does not change.
 
 ![A vase with a slice and the Cap checkbox selected: the wall thickness is visible, the cut is closed, and its outline is drawn with a dark green line.](../img/viewing/slice_cap.webp)
 
@@ -45,9 +45,9 @@ To remove the slice, turn off **Slice**. The card keeps the axis and the depth o
 
 ## What the slice shows
 
-- If the **Cap** checkbox is selected, a dark line outlines every surface that the plane crosses. If one part of the model lies inside another, each of the two parts has an outline of its own.
+- If the **Cap** checkbox is selected, a dark line outlines every surface that the plane crosses. If one part of the model lies inside another, each of the two parts has its own outline.
 - If the **Cap** checkbox is cleared, the inner side of the walls is shown in a dark color.
-- A surface without thickness, such as cloth or a sheet, gets no cap, because it has no inner volume to close. Its cut is still marked with a line.
+- A surface without thickness, such as cloth or a sheet, has no cap, because it has no inner volume to close. Its cut is marked only with a line.
 - On the part that is cut away, the edges that the **Wireframe Overlay** option shows are hidden too.
 
 > [!NOTE]

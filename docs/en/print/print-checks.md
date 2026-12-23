@@ -43,7 +43,7 @@ The same check finds thin pins, spikes, and blade edges.
 
 - **Shallow Relief**
 
-  Highlights in orange the relief details whose height or depth is less than the **Min Relief** value: engraving, embossing, small bumps and recesses. Relief shallower than a quarter of this value is treated as surface texture and is not highlighted.
+  Highlights in orange the relief details whose height or depth is less than the **Min Relief** value: engraving, embossing, and small bumps and recesses. Relief shallower than a quarter of this value is treated as surface texture and is not highlighted.
 
 - **Min Relief**
 
@@ -64,7 +64,7 @@ The preset values come from the guidelines of printer manufacturers and print se
 Models are often printed at a size other than the one stored in the file. To check a model at the size at which it will be printed, set the print height.
 
 1. In the **3D Print** panel, turn on **Thin Walls**, **Shallow Relief**, or both, and then select the **Check at Print Height** checkbox.
-2. In the **Print Height** box, set the height of the future print, from 5 mm to 2 m.
+2. With the **Print Height** slider, set the height of the finished print: from 5 mm to 2 m.
 
    The height is measured along the axis that is set as the up axis on the card. The panel shows the height of the model in the file while the **Check at Print Height** checkbox is cleared.
 
@@ -79,7 +79,7 @@ The highlights now show what will be too thin or too shallow at this size.
 ## Known limitations
 
 - Models with more than 40 million triangles are not checked.
-- The checks measure the mesh. They do not replace a slicer or the check of a print service: supports, model orientation, and material are not taken into account.
+- The checks measure the mesh. They do not replace a slicer or a check by a print service: supports, model orientation, and material are not taken into account.
 
 ## See also
 

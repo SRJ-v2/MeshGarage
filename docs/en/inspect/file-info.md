@@ -4,7 +4,7 @@
 
 The **File Info** panel shows what a model file contains: its format and authorship, polygon and vertex counts, size and units, materials, and skeleton. It also holds the check that finds mesh errors and warnings. The counts match the ones that a 3D program or a game engine reports.
 
-![The File Info panel next to a card.](../img/inspect/file-info_panel.webp)
+![The File Info panel next to a card.](../img/inspect/file-info_panel.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
 
 ## Open the panel
 
@@ -14,7 +14,7 @@ The **File Info** panel shows what a model file contains: its format and authors
 | The panels of several cards | Select the cards, hover over one of them, and press `I`. |
 | The panel of the board | Hover over an empty area of the board and press `I`, or select the **File Info** checkbox in the **Selection** panel of the board menu. |
 
-The panel of a card sits next to the card and moves with it. When the card becomes too small on the screen, the panel is hidden. To close the panel, click the cross <img src="../img/icons/file-info-close.webp" alt="cross in the header of the File Info panel" height="22"> in its header.
+The panel of a card is placed next to the card and moves with it. When the card becomes too small on the screen, the panel is hidden. To close the panel, click the cross <img src="../img/icons/file-info-close.webp" alt="cross in the header of the File Info panel" height="22"> in its header.
 
 The panel of the board is fixed on the screen: when you pan or zoom the board, the panel stays in place. It shows the totals for the whole board and, under them, the details of the selected card.
 
@@ -31,7 +31,7 @@ Only the panel of the board has these sections.
 
 - **Board Polycount**
 
-  The number of models, vertices, and triangles on the whole board. Hidden models are included in these numbers, but models that are still being imported are not included yet. Separate rows show how many models are hidden and how many are still being imported.
+  The number of models, vertices, and triangles on the whole board. Hidden models are included in these numbers, but models that are still being imported are not included yet. The line under the numbers shows how many models are hidden and how many are still being imported.
 
 - **Selected Models Together**
 
@@ -61,7 +61,7 @@ The **Authorship** section shows what the file says about the title of the work,
 
   The shares of triangles, quads, and n-gons (faces with more than four corners), shown as a bar. The number of faces of each type is given under the bar. To see the faces of one type on the model, click the name of the type. If the mesh has not been checked yet, **Check Mesh** runs first.
 
-  ![A curved sheet made of polygons of different types: quads are highlighted in green, triangles in yellow, and n-gons in orange.](../img/inspect/file-info_polygon-types.webp)
+  ![A curved sheet made of polygons of different types: quads are highlighted in green (1), triangles in yellow (2), and n-gons in orange (3).](../img/inspect/file-info_polygon-types.webp)
 
 - **parts**, **objects**, **meshes**, **instances**, **sub-objects**
 
@@ -93,7 +93,7 @@ The **Mesh Analysis** section holds the **Check Mesh** button and the result of 
 
 - **Units**
 
-  The units of the file and their source: recorded in the file or set by the standard of the format.
+  The units of the file and their source: recorded in the file or set by the format specification.
 
 - **Up axis**
 
@@ -114,11 +114,11 @@ In the **Materials and Textures** section, each material has a row with the tags
 - The share of the layout that overlaps
 - The number of faces that have no area in UV space
 
-Textures that a material names but that are missing on disk are shown in red. The UV icon <img src="../img/icons/file-info-uv.webp" alt="UV button in the row of a material" height="22"> in the row of a material shows or hides the node of its UV layout on the board.
+Textures that a material names but that are missing on disk are shown in red. The UV icon <img src="../img/icons/file-info-uv.webp" alt="UV icon in the row of a material" height="22"> in the row of a material shows or hides the node of its UV layout on the board.
 
 ## Animation and Rig section
 
-The **Animation and Rig** section shows the number of bones, the number of skinned objects, and the largest number of bones that influence one vertex. It also lists the constraints, the Blend Shapes, and the animation clips with their frame counts and frame rates. Many game engines accept no more than 4 or 8 bones per vertex, so a value above 4 is highlighted in color.
+The **Animation and Rig** section shows the number of bones, the number of skinned objects, and the largest number of bones that influence one vertex. It also lists the constraints, the blend shapes, and the animation clips with their frame counts and frame rates. Many game engines accept no more than 4 or 8 bones per vertex, so a value above 4 is highlighted in color.
 
 ## Scene of the File section
 
@@ -126,7 +126,7 @@ The **Scene of the File** section lists the cameras, lights, groups, and display
 
 ## Warnings in the File section
 
-The **Warnings in the File** section shows the messages that appeared while the file was read, for example about objects that no node uses.
+The **Warnings in the File** section shows the messages that appeared while the file was read, for example about meshes that no node of the file uses.
 
 ## Scene cards
 

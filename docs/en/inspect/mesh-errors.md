@@ -10,7 +10,7 @@ Each image shows an example made for this guide: 1 marks the correct mesh, and 2
 
 ### Unconnected vertices (unconnected verts)
 
-![A surface with shared vertices, and the same surface split along a row of vertices. The halves are moved apart to show that each half has vertices of its own.](../img/inspect/mesh-errors_unconnected-verts.webp)
+![A surface with shared vertices, and the same surface split along a row of vertices. The halves are moved apart to show that each half has its own vertices.](../img/inspect/mesh-errors_unconnected-verts.webp)
 
 Unconnected vertices are vertices of one object that lie at the same coordinates but are not connected to each other. The surface is split there.
 
@@ -34,10 +34,10 @@ A piece is inside out when it is closed and the normals of all its faces point i
 
 A face has a flipped normal when its normal points the opposite way from the normals of the neighboring faces. A face normal shows which way the face points and is set by the order of the face's corners.
 
-- Effect: In an engine, the face is seen from the back or disappears. A 3D printing program might mistake this area for a hole.
+- Effect: In an engine, the face is seen from the back or disappears. A slicer might mistake this area for a hole.
 - Repair: Flip these faces, or recalculate the normals of the object.
 
-By default, MeshGarage fills back faces with dark green, so flipped faces stand out on the card right away. See the **Back Faces** option in [Clay, PBR, and the Normals view](../viewing/shading.md).
+By default, MeshGarage fills back faces with dark green, so flipped faces are easy to see on the card. See the **Back Faces** option in [Clay, PBR, and the Normals view](../viewing/shading.md).
 
 ### Non-manifold edges
 
@@ -68,11 +68,11 @@ A duplicate face is built on the same vertices as another face and points the sa
 
 ### Overlapping faces with separate vertices (faces on another face)
 
-![A surface without duplicates, and a copy of two faces with vertices of its own. The copy is raised so that it is visible.](../img/inspect/mesh-errors_faces-on-another-face.webp)
+![A surface without duplicates, and a copy of two faces with its own vertices. The copy is raised so that it is visible.](../img/inspect/mesh-errors_faces-on-another-face.webp)
 
-Some faces lie exactly on another face but are built on vertices of their own. Usually they are a copy that was made in place and never deleted. In the panel, the full name of the row is **faces on another face (verts not shared)**.
+Some faces lie exactly on another face but are built on their own vertices. Usually they are a copy that was made in place and never deleted. In the panel, the full name of the row is **faces on another face (verts not shared)**.
 
-- Effect: The two surfaces flicker, each covering the other in turn. The model is heavier than it looks.
+- Effect: The two surfaces flicker, each covering the other in turn. The model has more polygons than you see on the screen.
 - Repair: Delete the extra copy.
 
 ### Twisted polygons (twisted polys)
@@ -93,7 +93,7 @@ A vertex has no position when the file stores values that are not numbers in pla
 
 ## Warnings
 
-The rows in this section do not necessarily mean an error. A mesh like this is often made on purpose, but it is worth checking.
+The rows in this section do not necessarily mean an error. What they report is often intentional, but it is worth checking.
 
 ### Polygons with reversed vertex normals (polys with reversed vertex normals)
 
@@ -133,7 +133,7 @@ A face uses a vertex twice when its outline passes through the same vertex two t
 
 ### Broken faces
 
-Broken faces have fewer than three corners, or one of their corners refers to a vertex that does not exist.
+Broken faces have fewer than three corners, or one of their corners refers to a vertex that does not exist. Such faces are not highlighted on the model.
 
 - Effect: Programs skip these faces or do not open the file.
 - Repair: Export the model again from the program in which it was made. If the faces remain, delete them in that program.

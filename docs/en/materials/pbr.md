@@ -53,7 +53,7 @@ By default, the sliders change all materials of the model, and the line under th
 
 The line under the sliders now shows the name of the material, and the sliders change only that material. When you click the model or press `K`, the objects that use this material flash green.
 
-- A material with values of its own is marked with `*`.
+- A material with its own values is marked with `*`.
 - The **Use the Card Values** button returns the material to the shared values of the card.
 - The cross <img src="../img/icons/material-line-cross.webp" alt="cross at the end of the material line" height="22"> at the end of the line switches back to editing all materials.
 
@@ -70,11 +70,11 @@ If the material has an Alpha texture, the texture sets where the glass is more t
 
 To make the material opaque again, return the **Glass** slider to 0.
 
-![A lantern: 1 with an opaque globe, 2 with the material of the globe turned into glass.](../img/materials/pbr_glass.webp)
+![A lantern with an opaque globe (1) and the same lantern with a glass globe (2).](../img/materials/pbr_glass.webp)<br><sub>Model: [Lantern 01](https://polyhaven.com/a/Lantern_01) by Rajil Jose Macatangay (Poly Haven, CC0)</sub>
 
 ### Glass assigned automatically
 
-- If the file says that a material transmits light, the material becomes glass right away. MeshGarage reads the transmission parameter in glTF files, the transparency of materials in FBX files, and the glass materials in MTL files.
+- If the file says that a material transmits light, the material becomes glass immediately. MeshGarage reads the transmission parameter in glTF files, the transparency of materials in FBX files, and the glass materials in MTL files.
 - Any other material becomes glass if its name suggests glass: glass, lens, window, visor, and similar words in several languages. Its **Glass** value starts at 0.5. Names such as `lens_body` and `window_frame` stand for a housing or a frame, not for glass, so these materials stay opaque.
 
 If an object is transparent after import but should not be, select its material and return the **Glass** slider to 0. If the slider is already at 0, the transparency is set in the model file itself. You can change it in the program in which the model was made.

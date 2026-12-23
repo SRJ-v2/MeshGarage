@@ -4,7 +4,7 @@
 
 The **Preferences** window holds the settings of MeshGarage itself: the language, the interface size, startup, PBR quality, keyboard shortcuts, mouse actions, and AI agent connections. These settings apply to every board. The settings of a single board, such as the background and the lights, are in the board menu. See [Background, grid, and guides](../board/board-settings.md).
 
-To open the window, click **Menu** and select **Preferences**. Every change takes effect at once and is saved.
+To open the window, click **Menu** and select **Preferences**. Every change takes effect immediately and is saved.
 
 ![The Preferences window with the General page open.](../img/reference/preferences_general.webp)
 
@@ -24,13 +24,13 @@ To open the window, click **Menu** and select **Preferences**. Every change take
 
 - **New Models**
 
-  The units that a model gets on import when its file does not store units. The option has three values: **3D Print (mm)**, **CG, Meters**, and **CG, Centimeters**. You can change the units of any card in its card menu. See [Units and model size](../viewing/units.md).
+  The units that are used for an imported model when its file does not store units. The option has three values: **3D Print (mm)**, **CG, Meters**, and **CG, Centimeters**. You can change the units of any card in its card menu. See [Units and model size](../viewing/units.md).
 
 ### HDRI Files group
 
 - **Load HDRI Files into the Board Light**
 
-  A `.hdr` or `.exr` file is loaded as an HDRI map and lights the board. This happens when you drag the file onto the board, open it from the menu, or open a ZIP archive that contains it. Textures of the models in the archive stay textures. A `.exr` file dropped on a model card becomes a texture of that model. When the checkbox is cleared, these files open as image cards.
+  An `.hdr` or `.exr` file is loaded as an HDRI map and lights the board. This happens when you drag the file onto the board, open it from the menu, or open a ZIP archive that contains it. Textures of the models in the archive stay textures. An `.exr` file dropped on a model card becomes a texture of that model. When the checkbox is cleared, HDRI files open as image cards.
 
 ### Startup group
 
@@ -50,7 +50,7 @@ Both checkboxes are selected by default, so the board opens empty but keeps its 
 
 - **Supersampled Shading**
 
-  Smooths the image in PBR mode and reduces the flicker of fine detail while the model rotates. On a model with many triangles, this option usually does not slow drawing down. When a model with few triangles fills the whole screen, drawing can slow down. Clay mode and the Normals view are not affected. The checkbox is cleared by default.
+  Smooths the image in PBR mode and reduces the flicker of fine detail while the model rotates. On a model with many triangles, this option usually does not slow down the display. When a model with few triangles fills the whole screen, the display can slow down. Clay mode and the Normals view are not affected. The checkbox is cleared by default.
 
 ### Tone Mapping (PBR) group
 
@@ -73,7 +73,7 @@ Both checkboxes are selected by default, so the board opens empty but keeps its 
 
 The page lists all keyboard shortcuts by group: **Board and Cards**, **Lights**, **Material**, **View Tools**, **Animation**, and **Scene Editor (Fixed)**.
 
-- To assign another key, click the button that shows the current key, and then press the new key. `Esc` cancels the assignment.
+- To assign another key, click the button that shows the current key, and then press the new key. To keep the current key, press `Esc`.
 - Keys in a gray frame cannot be changed.
 - If you assign the key of one action to another action, the first action is left without a key, and its button reads **Not Set**.
 - To find a key, type part of the action name or the key itself in the search box.
@@ -84,7 +84,7 @@ The page lists all keyboard shortcuts by group: **Board and Cards**, **Lights**,
 
 - **Modifier Keys**
 
-  The keys that you hold during mouse actions. With them, you rotate the HDRI map, copy a card, add a card to the selection, resize a card, and resize the contents of a menu.
+  The keys that you hold during mouse actions. With them, you rotate the HDRI map, copy a card, add a card to the selection, and resize a card. You also use them to scale the menus, panels, and windows of MeshGarage.
 
 - **Mouse Buttons**
 

@@ -2,16 +2,16 @@
 
 # Руководство пользователя MeshGarage
 
-Это руководство по MeshGarage, приложению для быстрого просмотра и полной проверки больших коллекций 3D-моделей. На одной доске можно открыть сотни моделей, сравнить их и разложить по папкам. Руководство описывает версию для Windows.
+Это руководство по MeshGarage, приложению для быстрого просмотра и полной проверки больших коллекций 3D-моделей. На одной доске можно открыть сотни моделей, сравнить их, объединить в группы и сохранить проект, в котором файлы разложены по папкам. Руководство описывает версию для Windows.
 
-![Доска с карточками моделей, двумя группами и текстовой заметкой.](img/getting-started/board-overview.webp)
+![Доска с карточками моделей, двумя группами и текстовой заметкой.](img/getting-started/board-overview.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0); [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
 
 ## Как читать руководство
 
 - Если вы ещё не работали с MeshGarage, прочитайте страницу [Что такое MeshGarage](getting-started/overview.md), а затем пройдите урок [Первая доска](getting-started/first-board.md). Он занимает около 15 минут.
-- Если нужно решить конкретную задачу, найдите в оглавлении страницу о ней. Каждую страницу можно читать отдельно: в конце стоят ссылки на связанные с ней страницы.
-- Если нужно узнать, что делает параметр, введите в поиск его название в том виде, в каком оно написано на экране.
-- Если что-то пошло не так, откройте страницу [Устранение неполадок](reference/troubleshooting.md).
+- Если нужно решить конкретную задачу, найдите в оглавлении страницу о ней. Каждую страницу можно читать отдельно. В конце большинства страниц есть ссылки на связанные темы.
+- Если нужно узнать, что делает параметр, введите в поиск его английское название.
+- Если приложение работает не так, как ожидалось, откройте страницу [Устранение неполадок](reference/troubleshooting.md).
 - Если встретился незнакомый термин, найдите его на странице [Глоссарий](reference/glossary.md).
 
 ## Как записаны названия и клавиши

@@ -14,7 +14,7 @@ In the board menu, you set the look of the board: its background color, vignette
 
 - **Vignette**
 
-  Darkens the edges of the board. The slider under the switch sets the strength of the darkening.
+  Darkens the edges of the visible part of the board. The slider under the switch sets the strength of the darkening.
 
 - **Guides**
 
@@ -34,15 +34,15 @@ In the board menu, you set the look of the board: its background color, vignette
   - **Major Every**: makes every Nth line a major line. Major lines are thicker than the other lines, as on graph paper.
   - **Minor Color**, **Major Color**: set the colors of the minor and the major lines.
   - **Minor Opacity**, **Major Opacity**: set how visible the minor and the major lines are.
-  - **Snap to Grid**: snaps a card that you move to the grid lines.
+  - **Snap to Grid**: makes a card snap to the grid lines while you move it.
 
-![The board: 1 with a grid of lines, 2 with a grid of dots.](../img/board/board-settings_grid.webp)
+![The board with a grid of lines (1) and with a grid of dots (2).](../img/board/board-settings_grid.webp)
 
 ## Selection panel
 
 - **Snap to Cards**
 
-  Snaps a card that you move to the edges of nearby cards. This checkbox is cleared by default.
+  Makes a card snap to the edges of nearby cards while you move it. This checkbox is cleared by default.
 
 - **File Info**
 
@@ -50,7 +50,7 @@ In the board menu, you set the look of the board: its background color, vignette
 
 - **Corner Brackets**
 
-  Shows corner brackets around the selection.
+  Shows corner brackets around the selection. The next two options are visible only while this checkbox is selected.
 
 - **Bracket Length**
 
@@ -62,7 +62,7 @@ In the board menu, you set the look of the board: its background color, vignette
 
 - **Camera** <img src="../img/icons/projection-perspective.webp" alt="perspective projection button" height="22">
 
-  Switches all cards of the board between perspective and orthographic projection. After that, you can still switch each card on its own. See [Orbit, projection, and Turntable](../viewing/camera.md).
+  Switches all cards on the board between perspective and orthographic projection. After that, you can still switch each card separately. See [Orbit, projection, and Turntable](../viewing/camera.md).
 
 ## Other panels
 
@@ -73,7 +73,7 @@ In the board menu, you set the look of the board: its background color, vignette
 
 The **Reset Background** button at the bottom of the board menu returns the options of the **Background** and **Selection** panels to their default values. It also resets the **AO Shadow** option and the **Show on Cards** checkboxes in the **Light** panel. The projection of the cards does not change.
 
-MeshGarage remembers the board settings when you close the application, and it saves them in projects.
+MeshGarage saves the board settings when you close the application. They are also saved in projects.
 
 ## See also
 

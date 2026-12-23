@@ -17,14 +17,14 @@
 
 </div>
 
-![Доска с карточками моделей, двумя группами и текстовой заметкой.](docs/ru/img/getting-started/board-overview.webp)
+![Доска с карточками моделей, двумя группами и текстовой заметкой.](docs/ru/img/getting-started/board-overview.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0); [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
 
 ## Скачать
 
 | MeshGarage 1.0 для Windows | Размер | |
 |---|---|---|
 | **Установщик** | 23 МБ | [MeshGarage-1.0.0-Setup.exe](https://github.com/SRJ-v2/MeshGarage/releases/latest/download/MeshGarage-1.0.0-Setup.exe) |
-| **Портативная версия**, работает без установки | 34 МБ | [MeshGarage-1.0.0-portable.zip](https://github.com/SRJ-v2/MeshGarage/releases/latest/download/MeshGarage-1.0.0-portable.zip) |
+| **Переносная версия**, работает без установки | 34 МБ | [MeshGarage-1.0.0-portable.zip](https://github.com/SRJ-v2/MeshGarage/releases/latest/download/MeshGarage-1.0.0-portable.zip) |
 
 Нужны 64-разрядная Windows 10 или 11 и видеокарта с поддержкой DirectX 12 или Vulkan. Учётная запись, лицензионный ключ и подключение к сети не требуются.
 
@@ -45,7 +45,7 @@
 <br><a href="docs/ru/materials/texture-search.md">Подробнее</a>
 </td>
 <td width="50%" valign="top">
-<a href="docs/ru/output/sorted-project.md"><img src="docs/ru/img/output/sorted-project_folders.webp" alt="Группы на доске становятся папками на диске"></a>
+<a href="docs/ru/output/sorted-project.md"><img src="docs/ru/img/output/sorted-project_folders.webp" alt="Группы на доске становятся папками на диске"></a><br><sub>Model: <a href="https://open.smk.dk/artwork/image/KAS38">Sphinx (plaster cast KAS38)</a> from SMK, Statens Museum for Kunst (Public Domain)</sub>
 <h3>Группы на доске становятся папками на диске</h3>
 Выделите модели и нажмите <kbd>Ctrl+G</kbd>, чтобы объединить их в группу. Название группы станет именем папки, когда вы сохраните проект командой <b>Save Sorted Project</b>. Исходные файлы не изменятся.
 <br><a href="docs/ru/output/sorted-project.md">Подробнее</a>

@@ -17,7 +17,7 @@ Quickly view, check, and analyze large collections, from game assets, scenes, an
 
 </div>
 
-![A board with model cards, two groups, and a text note.](docs/en/img/getting-started/board-overview.webp)
+![A board with model cards, two groups, and a text note.](docs/en/img/getting-started/board-overview.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0); [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
 
 ## Download
 
@@ -46,7 +46,7 @@ Drag a folder or a ZIP archive with models and textures onto the board. MeshGara
 <br><a href="docs/en/materials/texture-search.md">Read more</a>
 </td>
 <td width="50%" valign="top">
-<a href="docs/en/output/sorted-project.md"><img src="docs/en/img/output/sorted-project_folders.webp" alt="Groups on the board become folders on disk"></a>
+<a href="docs/en/output/sorted-project.md"><img src="docs/en/img/output/sorted-project_folders.webp" alt="Groups on the board become folders on disk"></a><br><sub>Model: <a href="https://open.smk.dk/artwork/image/KAS38">Sphinx (plaster cast KAS38)</a> from SMK, Statens Museum for Kunst (Public Domain)</sub>
 <h3>Groups on the board become folders on disk</h3>
 Select models and press <kbd>Ctrl+G</kbd> to group them. The <b>Save Sorted Project</b> command saves each group in a folder with the same name. The original files are not changed.
 <br><a href="docs/en/output/sorted-project.md">Read more</a>
@@ -102,7 +102,7 @@ The [user guide](docs/en/README.md) is illustrated with screenshots and videos. 
 | **Lighting** | [Studio lights](docs/en/light/studio-lights.md) · [HDRI lighting](docs/en/light/hdri.md) · [AO Shadow and RT Shadow](docs/en/light/shadows.md) |
 | **Materials and textures** | [Clay materials](docs/en/materials/clay.md) · [PBR materials and glass](docs/en/materials/pbr.md) · [Textures and slots](docs/en/materials/textures.md) · [Find textures for a model](docs/en/materials/texture-search.md) · [Texture nodes and UV nodes](docs/en/materials/nodes.md) · [UV channels and UDIM](docs/en/materials/uv.md) |
 | **Inspecting a file** | [File Info panel](docs/en/inspect/file-info.md) · [Check a mesh](docs/en/inspect/mesh-analysis.md) · [Mesh errors and warnings](docs/en/inspect/mesh-errors.md) |
-| **Animation and skeleton** | [Play animation](docs/en/animation/playback.md) · [Skeleton, weights, and Blend Shapes](docs/en/animation/rig.md) · [Add animation files](docs/en/animation/animation-files.md) |
+| **Animation and skeleton** | [Play animation](docs/en/animation/playback.md) · [Skeleton, weights, and blend shapes](docs/en/animation/rig.md) · [Add animation files](docs/en/animation/animation-files.md) |
 | **Scenes** | [Scene cards](docs/en/scenes/scenes.md) · [Scene Editor](docs/en/scenes/scene-editor.md) · [Attach a model to a scene](docs/en/scenes/attach.md) · [Cameras and lights of a file](docs/en/animation/file-cameras-lights.md) |
 | **3D printing** | [3D print checks](docs/en/print/print-checks.md) · [Pieces and physics of print-in-place models](docs/en/print/pieces-physics.md) |
 | **Output** | [Render an image](docs/en/output/render-image.md) · [Render a video](docs/en/output/render-video.md) · [Save and open projects](docs/en/output/projects.md) · [Save a sorted project](docs/en/output/sorted-project.md) |

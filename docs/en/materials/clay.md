@@ -2,7 +2,7 @@
 
 # Clay materials
 
-In Clay mode, one material without textures covers the whole model. By default, this material is matte gray clay, which shows the form best. You can make the material look like plastic, metal, ceramic, or translucent resin, for example to present a model made for 3D printing. The model file does not change.
+In Clay mode, one material without textures covers the whole model. By default, this material is matte gray clay, which shows the shape best. You can make the material look like plastic, metal, ceramic, or translucent resin, for example to present a model made for 3D printing. The model file does not change.
 
 ![One model in eight cards with different Clay presets.](../img/materials/clay_presets.webp)
 
@@ -21,7 +21,7 @@ In Clay mode, one material without textures covers the whole model. By default, 
 | **Fabric**, **Paper** | Soft matte surfaces |
 | **Clear Resin**, **Amber Resin**, **Frosted Resin** | Resin that lets light through |
 
-A preset without a color of its own keeps the color of the card.
+A preset without its own color keeps the color of the card.
 
 ## Material options
 
@@ -53,7 +53,7 @@ The options are in the **Material** panel. If you select a preset and then chang
 
 - **Sheen**
 
-  A soft glow along the edges of the form, as on velvet.
+  A soft glow along the edges of the model, as on velvet.
 
 - **Transmission**
 
@@ -84,12 +84,12 @@ Thickness is measured in millimeters, so the look of the resin depends on the un
 
 ## Custom presets
 
-Open the list of presets in the **Material** row:
+Open the list of presets in the **Material** row. The list has these commands:
 
-- **Save as Preset**: Saves the current values as a new preset. Type a name and click **Save**. If a preset with this name already exists, the button is named **Replace**.
-- **Update**: Writes the current values to the selected preset.
-- **Delete**: Deletes the selected preset.
-- **Restore Built-in Presets**: Brings back the presets that come with MeshGarage. If you changed one of these presets, your changes to it are lost.
+- **Save as Preset**: saves the current values as a new preset. Type a name and click **Save**. If a preset with this name already exists, the button is named **Replace**.
+- **Update**: writes the current values to the selected preset.
+- **Delete**: deletes the selected preset.
+- **Restore Built-in Presets**: brings back the presets that come with MeshGarage. If you changed one of these presets, your changes to it are lost.
 
 Presets are stored in MeshGarage, not in the project file, so they are available on every board.
 
@@ -97,7 +97,7 @@ Presets are stored in MeshGarage, not in the project file, so they are available
 
 When you switch a card to PBR mode and back, the card keeps the selected preset and your changes to it. If you did not select a preset and changed only the color and the gloss, they return to their default values. If you press `1` when the card is already in Clay mode, the material becomes plain clay again.
 
-In the shared menu of the selection, a change to the material applies to every selected card. In a scene card, each object has a Clay material of its own. See [Scene cards](../scenes/scenes.md).
+In the shared menu of the selection, a change to the material applies to every selected card. In a scene card, each object has its own Clay material. See [Scene cards](../scenes/scenes.md).
 
 ## See also
 

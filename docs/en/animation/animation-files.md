@@ -4,7 +4,7 @@
 
 You can add a separate animation file to a model that has a skeleton and play the clips of that file on the model. Studios often store animation this way: the file holds a skeleton and keyframes but no geometry. MeshGarage matches the bones by name, as game engines do. It does not retarget animation to a different skeleton. No file is changed.
 
-![An animation card connected to a model card by a thread.](../img/animation/animation-files_thread.webp)
+![An animation card connected to a model card by a thread.](../img/animation/animation-files_thread.webp)<br><sub>Model: [Animated Characters 2](https://opengameart.org/content/animated-characters-2) by Kenney (CC0)</sub>
 
 ## What you need
 
@@ -31,11 +31,12 @@ The skeleton of a file that fits can still differ from the skeleton of the model
 - Bones of the model that the animation does not move. They keep their pose.
 - Bones of the animation that the model does not have. Their keyframes are ignored.
 - Bones that have a different parent.
-- Bones of a different length. The bone positions are taken from the animation, so the model can stretch. It would look the same in a game engine without retargeting.
+- Bones that have no rotation keyframes but are rotated in the animation file by more than 15 degrees relative to the pose of the model. Their rotation is taken from the animation file.
+- Bones of a different length. The bone positions are taken from the animation, so the model can stretch. The same happens in a game engine without retargeting.
 
 ## Animation cards on the board
 
-A file that you add gets a card of its own on the board. A thread connects this card to the model card. The card shows the skeleton from the file and plays the animation together with the model. While a clip from this file is selected in the **Clip** list, the **Clip** row shows the **On Board** checkbox and a cross.
+A separate card for the added file appears on the board. A thread connects this card to the model card. The animation card shows the skeleton from the file and plays the animation together with the model. While a clip from this file is selected in the **Clip** list, the **Clip** row shows the **On Board** checkbox and a cross.
 
 - To remove the card from the board and keep the clips, clear the **On Board** checkbox in the **Clip** row.
 - To detach the file from the model, click the cross <img src="../img/icons/clip-detach.webp" alt="cross in the Clip row" height="22"> in the **Clip** row, or drag the end of the thread away from the model. The clips disappear from the list, and the card stays on the board as an independent card.
@@ -64,9 +65,9 @@ A model and its animation card play a clip together. When you press `Space` with
 ## See also
 
 - [Play animation](playback.md)
-- [Skeleton, weights, and Blend Shapes](rig.md)
+- [Skeleton, weights, and blend shapes](rig.md)
 - [Save a sorted project](../output/sorted-project.md)
 
 ---
 
-[← Skeleton, weights, and Blend Shapes](../animation/rig.md) | [Contents](../README.md) | [Scene cards →](../scenes/scenes.md)
+[← Skeleton, weights, and blend shapes](../animation/rig.md) | [Contents](../README.md) | [Scene cards →](../scenes/scenes.md)

@@ -1,10 +1,10 @@
 **English** | [Русский](../../ru/animation/rig.md)
 
-# Skeleton, weights, and Blend Shapes
+# Skeleton, weights, and blend shapes
 
-A model made for animation has a skeleton, weights that bind its vertices to the bones, and often Blend Shapes. MeshGarage shows all of these on the card. You can see which vertices a bone moves, and you can rotate the bone to check the skinning. Each blend shape has a slider that sets its weight. None of these actions changes the model file.
+A model made for animation has a skeleton, weights that bind its vertices to the bones, and often blend shapes. MeshGarage shows all of these on the card. You can see which vertices a bone moves, and you can rotate the bone to check the skinning. Each blend shape has a slider that sets its weight. None of these actions changes the model file.
 
-![A model shown as a skeleton: the bone under the cursor and its weights on the mesh.](../img/animation/rig_skeleton.webp)
+![A model shown as a skeleton: the bone under the cursor and its weights on the mesh.](../img/animation/rig_skeleton.webp)<br><sub>Model: Business Female 01 from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, MIT License</sub>
 
 ## Show the skeleton
 
@@ -40,18 +40,18 @@ A file that holds a skeleton and animation but no geometry always opens as a ske
 
 The rotations are added to the current pose: the pose from the file or a frame of the clip. The rotations are for checking only. They are not saved with the board and do not go into the file.
 
-## Blend Shapes
+## Blend shapes
 
-[![The Blend Shapes panel next to a card: one slider changes the face of the model.](../img/animation/rig_blend-shapes.webp)](../img/animation/rig_blend-shapes.mp4)
+[![The Blend Shapes panel next to a card: one slider changes the face of the model.](../img/animation/rig_blend-shapes.webp)](../img/animation/rig_blend-shapes.mp4)<br><sub>Model: Business Female 01 from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, MIT License</sub>
 
-1. Hover over the card of a model that has Blend Shapes.
+1. Hover over the card of an FBX model that has blend shapes.
 2. Press `J`.
 
    The **Blend Shapes** panel opens next to the card, with a slider for each shape. You can also open the panel with the **Blend Shapes** switch <img src="../img/icons/anim-blend-shapes.webp" alt="Blend Shapes button" height="22"> in the **Animation** panel of the card menu. Next to the name of the switch, the menu shows the number of shapes.
 
 3. To set the weight of a shape, drag its slider.
 
-- A weight that you set by hand replaces the weight from the clip. The sliders that the clip drives are shown paler.
+- A weight that you set by hand replaces the weight from the clip. The sliders that the clip drives are shown in a darker color.
 - If the model has many shapes, type part of a name in the search box of the panel, or scroll the list with the mouse wheel.
 - **Reset Bone Turns** also resets the weights that you set by hand.
 - For a model without a skeleton, the **Animation** panel might not have the **Blend Shapes** switch or the **Reset Bone Turns** button. In that case, press `J` to open the **Blend Shapes** panel and `Shift+B` to reset the weights.
@@ -87,7 +87,7 @@ The bone tree comes after the checks. To see the weights of a bone on the model,
 ## Known limitations
 
 - MeshGarage applies bone constraints only from FBX files. Programs usually bake them into animation keyframes on export.
-- MeshGarage lists the Blend Shapes of glTF and GLB files, but you cannot change their weights.
+- The **Blend Shapes** panel opens only for FBX files. For glTF and GLB files, the **Animation** panel shows only the number of shapes with the note **not played**.
 - **RT Shadow** is unavailable while the skeleton or the weights of a bone are shown. It is also unavailable while a bone is rotated or the weight of a shape is set by hand.
 
 ## See also

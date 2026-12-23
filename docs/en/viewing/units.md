@@ -8,9 +8,9 @@ A model file stores sizes as numbers. The number 1 can mean a millimeter, a cent
 
 Right after import, the size of a card on the board matches the real size of its model. Models from different files therefore keep the correct sizes relative to one another: a bolt next to an engine looks small.
 
-![Models of different real sizes on one board, each with a height ruler.](../img/viewing/units_real-size.webp)
+![Models of different real sizes on one board, each with a height ruler.](../img/viewing/units_real-size.webp)<br><sub>Models: [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0)</sub>
 
-You can change the size of any card. To return a resized card to its real size, click **Reset Card Size** in the **Model** panel of the card menu. To return many cards to their real size at once, click **Original Size** <img src="../img/icons/sort-original-size.webp" alt="Original Size button" height="22"> in the **Sort** panel. See [Sort and arrange cards](../board/sort.md).
+You can change the size of any card. To return a resized card to its real size, click **Reset Card Size** in the **Model** panel of the card menu. To return many cards to their real size at once, click **Original Size** <img src="../img/icons/sort-original-size.webp" alt="Original Size button" height="22"> in the **Sort** panel. This panel is in the board menu and in the shared menu of the selection. See [Sort and arrange cards](../board/sort.md).
 
 ## Units stored in the file
 
@@ -35,7 +35,7 @@ The **Units** row is in the **Model** panel of the card menu. It has two modes.
 
 - **CG**
 
-  You select the units from a list. The **Auto** item takes the units from the file. The other items set them by hand: millimeters, centimeters, meters, inches, or feet. Next to each item, the list names the programs that use these units by default. With the **Custom** item, you can enter how many millimeters one unit of the file equals.
+  You select the units from a list. The **Auto** item takes the units from the file. With the other items, you set the units yourself: millimeters, centimeters, meters, inches, or feet. Next to each item, the list names the programs that use these units by default. With the **Custom** item, you can enter how many millimeters one unit of the file equals.
 
 The choice of units does not change the mesh. It affects only what MeshGarage shows:
 

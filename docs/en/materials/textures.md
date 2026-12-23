@@ -12,7 +12,7 @@ MeshGarage assigns most textures by itself when it imports a model. See [Find te
 
 If the model has one material, its slots are under the **Texture Slots** heading. If the model has several materials or UV channels, the panel shows a table:
 
-- Each row is a material. The rows under the **UV Channels** heading are the additional UV channels of the model. See [UV channels and UDIM](uv.md).
+- Each row is a material or, under the **UV Channels** heading, an additional UV channel of the model. See [UV channels and UDIM](uv.md).
 - Each column is a map: **Alb** (Albedo), **Nrm** (Normal), **Met** (Metallic), **Rgh** (Roughness), **AO** (Ambient Occlusion), **Emi** (Emissive), **Alp** (Alpha), **Spc** (Specular).
 
 If the model has more than 6 materials, the list of materials is folded at first. To unfold the list, click the **Materials** heading.
@@ -40,7 +40,7 @@ To find out which material and map a cell belongs to and which file it holds, ho
 
 ### Find a material
 
-If the model has more than 12 materials, the **Find a material** box appears over the table.
+If the model has more than 12 materials, the **Find a material** box appears above the table.
 
 1. Type one or more words from the name of a material or an object in the model.
 2. To open the first material found, press `Enter`.
@@ -49,7 +49,7 @@ When you hover over the table or click the search box, the up and down arrow key
 
 ## Texture slots
 
-An open material shows one row for each slot.
+The slots of an open material are shown under its name. In a wide menu, they are arranged in two or more columns.
 
 ![One texture slot with its controls numbered.](../img/materials/textures_slot.webp)
 
@@ -64,7 +64,7 @@ An open material shows one row for each slot.
 
 The Metallic, Roughness, AO, and Alpha slots each read one channel of their file. Exactly one of the **R**, **G**, **B**, and **A** buttons is lit. To make the slot read the map from another channel, click another button. Packed maps work this way: one ORM or ARM file is placed in three slots, and each slot reads its own channel.
 
-The Albedo, Normal, Emissive, and Specular slots use the whole image. In these slots, the buttons turn individual channels on and off, for example so that you can inspect one of them.
+The Albedo, Normal, Emissive, and Specular slots use the whole image. In these slots, the buttons turn individual channels on and off, for example to inspect one of them.
 
 ### Color space
 
@@ -74,7 +74,7 @@ The Albedo, Normal, Emissive, and Specular slots use the whole image. In these s
 
 - **OpenGL Normal Map**
 
-  When the checkbox is selected, Normal maps are read according to the OpenGL convention. When the checkbox is cleared, they are read according to the DirectX convention. If dents look like bumps, select the checkbox, or clear it if it is already selected.
+  When the checkbox is selected, Normal maps are read according to the OpenGL convention. When the checkbox is cleared, they are read according to the DirectX convention. By default, the checkbox is selected. If dents look like bumps, change this setting.
 
 - **Flip U**
 
@@ -89,7 +89,7 @@ The Albedo, Normal, Emissive, and Specular slots use the whole image. In these s
 - From File Explorer, drag one or more texture files, or a whole folder, onto the card. MeshGarage assigns the files to materials and slots by itself.
 - To place a file in a specific slot, drag the file onto a cell of the table or onto the file button of the slot.
 
-Texture files can be in the PNG, JPG, TGA, BMP, TIFF, WebP, EXR, and HDR formats. DDS textures are read if the model file names them. Textures that are stored inside a GLB or FBX file also appear in the slots. The file button shows the name of the image.
+Texture files can be in the PNG, JPEG, TGA, BMP, TIFF, WebP, EXR, and HDR formats. DDS textures are read if the model file names them. Textures that are stored inside a GLB or FBX file also appear in the slots. The file button shows the name of the image.
 
 ## See also
 
