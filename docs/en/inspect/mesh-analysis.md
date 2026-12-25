@@ -46,20 +46,20 @@ If a model consists of many objects, you can find the errors faster with everyth
 
 2. To show the whole model again, click the icon again. The highlight stays on. To remove it, click the name of the error.
 
-### Show cracks between unconnected vertices
+### Show cracks at unconnected vertices
 
-Unconnected vertices lie exactly on top of each other, so the crack between them cannot be seen. To make the crack visible, do the following:
+Unconnected vertices lie exactly on top of each other, so the cracks in the surface cannot be seen. To make the cracks visible, do the following:
 
 1. On the card, show only the objects that have the **unconnected verts** error, or click the name of this error.
 2. Hover over the card and press `Space`.
 
    The sub-objects that only touch each other move apart, and the cracks become visible.
 
-3. To close the cracks, press `Space` again.
+3. To move the sub-objects back into place, press `Space` again.
 
 ![Three views: a set of three objects, only the hemisphere that has unconnected vertices, and the same hemisphere after Space is pressed, with its upper part moved away from the lower part.](../img/inspect/mesh-analysis_isolate.webp)
 
-In the image, 1 is the whole model, 2 is only the object with the error, and 3 is the opened crack.
+In the image, 1 is the whole model, 2 is only the object with the error, and 3 is the crack between the sub-objects.
 
 ## Notes on the results
 
