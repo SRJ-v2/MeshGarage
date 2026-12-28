@@ -43,7 +43,7 @@ The hint for the **Type** button calls the two types of models Game Ready and Hi
 
 To reverse the order, click the same button again. The icon on a button shows the order that the next click gives. For example, the arrow on the **Name** button points from A to Z <img src="../img/icons/sort-name.webp" alt="from A to Z" height="22">, and after a click it points from Z to A <img src="../img/icons/sort-name-reversed.webp" alt="from Z to A" height="22">.
 
-![Model cards in five formats before sorting by format (1) and after it (2).](../img/board/sort_by-format.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0); Warrior, Wizard, and Ranger from [RPG Characters](https://quaternius.com/packs/rpgcharacters.html) by Quaternius (CC0); [MBE PMI test case models](https://www.nist.gov/ctl/smart-connected-systems-division/smart-connected-manufacturing-systems-group/mbe-pmi-0) from the National Institute of Standards and Technology (Public Domain)</sub>
+![Model cards in five formats before sorting by format (1) and after it (2).](../img/board/sort_by-format.webp)
 
 In the image, 1 shows the cards before sorting, and 2 shows the same cards sorted by format. Each row holds the models of one format.
 

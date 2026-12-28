@@ -2,11 +2,11 @@
 
 # Textures and slots
 
-The **Textures** panel in the card menu shows which textures each material of the model uses. In the same panel, you add, replace, turn off, and remove textures. The panel is visible when the menu is open for a single card, the card is in PBR mode, and the model has a UV layout.
+The **Textures** panel in the card menu shows which textures each material of the model uses. In the same panel, you add, replace, turn off, and remove textures. The panel is visible when the menu is open for a single card, the card is in PBR, and the model has a UV layout.
 
 MeshGarage assigns most textures by itself when it imports a model. See [Find textures for a model](texture-search.md). This page describes how to check and change the result.
 
-![The Textures panel of a model with four materials: the table, with the slots of one material open.](../img/materials/textures_table.webp)
+![The Textures panel of a radio: the table of materials and maps, with the slots of the case material open.](../img/materials/textures_table.webp)
 
 ## Table of materials and maps
 

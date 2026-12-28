@@ -24,7 +24,7 @@ Menus, panels, and corner brackets are left out of the image. The highlights of 
 
 The export frame marks a rectangular area on the board. Only what is inside the frame is rendered, and the image has exactly the aspect ratio of the frame.
 
-![The export frame on the board: the area outside the frame is darkened.](../img/output/render-image_frame.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0)</sub>
+![A 9:16 export frame on the board and the Export Image window. The area outside the frame is darkened.](../img/output/render-image_frame.webp)
 
 1. In the render window, in the **Picture Area** row, select **Export Frame**.
 
@@ -47,17 +47,19 @@ The frame is saved with the board. To hide the frame, click the cross <img src="
 
 - **Shadows**
 
-  Materials stay the same as on the board. Ray-traced shadows are added on each model and on the floor under it.
+  Materials stay the same as on the board. Ray tracing adds the shadows that a model casts on itself and on the floor.
 
 - **Render**
 
-  Lighting is computed in full, with shadows and bounced light. Cards in Clay mode are rendered this way. Cards in PBR mode keep their materials, and only the shadows are ray traced. Clay cards that use **Clear Coat**, **Sheen**, **Vertex Color**, or **Scene Lights** are rendered in the same way as cards in PBR mode. Resin looks opaque at this quality.
+  Ray tracing computes the shadows and all the lighting, including light reflected from nearby surfaces. Models in Clay are rendered this way. For models in PBR, only the shadows are computed, and the materials stay the same as on the board. Models in Clay that use **Clear Coat**, **Sheen**, **Vertex Color**, or **Scene Lights** are rendered in the same way as models in PBR. Resin looks opaque at this quality.
+
+![A workshop rendered at three quality settings: As on the Board (1), Shadows (2), and Render (3).](../img/output/render-image_quality.webp)
 
 At **Shadows** and **Render** quality, edges in the image come out smoother. The floor itself is not visible: you see only the shadow on it. The **AO Shadow** option has no effect at either quality, because the ray-traced shadows take its place.
 
 - **Samples**
 
-  The row is visible at **Shadows** and **Render** quality. It sets the number of samples per pixel. More samples give less noise and a longer render.
+  The row is visible at **Shadows** and **Render** quality. It sets the number of samples per pixel. More samples give a cleaner image and a longer render. Increase the value if you see noise in the shadows.
 
 Some cards look the same as on the board at any quality:
 

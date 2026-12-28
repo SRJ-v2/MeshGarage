@@ -8,7 +8,7 @@ A model file stores sizes as numbers. The number 1 can mean a millimeter, a cent
 
 Right after import, the size of a card on the board matches the real size of its model. Models from different files therefore keep the correct sizes relative to one another: a bolt next to an engine looks small.
 
-![Models of different real sizes on one board, each with a height ruler.](../img/viewing/units_real-size.webp)<br><sub>Models: [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0)</sub>
+![A workshop, a race car, boxes, a canister, a radio, and miniatures on one board, in their real proportions.](../img/viewing/units_real-size.webp)
 
 You can change the size of any card. To return a resized card to its real size, click **Reset Card Size** in the **Model** panel of the card menu. To return many cards to their real size at once, click **Original Size** <img src="../img/icons/sort-original-size.webp" alt="Original Size button" height="22"> in the **Sort** panel. This panel is in the board menu and in the shared menu of the selection. See [Sort and arrange cards](../board/sort.md).
 
@@ -27,11 +27,11 @@ To find out the units of a file, hover over the word **Units** in the card menu 
 
 ## Units row
 
-The **Units** row is in the **Model** panel of the card menu. It has two modes.
+The **Units** row is in the **Model** panel of the card menu. It has two choices.
 
 - **3D Print**
 
-  The model is measured in the units of its file. If the file stores no units, its sizes are read as millimeters, as in slicers. Lengths are shown in millimeters or meters. If the model comes out smaller than 1 mm or larger than 10 m, a warning appears under the row. Such a size usually means that the file was saved in other units.
+  The model is measured in the units of its file. If the file stores no units, MeshGarage reads its sizes as millimeters, as many slicers for 3D printing do. Lengths are shown in millimeters or meters. If the model comes out smaller than 1 mm or larger than 10 m, a warning appears under the row. Such a size usually means that the file was saved in other units.
 
 - **CG**
 
@@ -44,7 +44,7 @@ The choice of units does not change the mesh. It affects only what MeshGarage sh
 - The size of the card, until you change it by hand
 - The size of the model inside a scene card
 - The results of the 3D print checks, because their thresholds are set in millimeters
-- The look of resin in Clay mode
+- The look of resin in Clay
 
 In the shared menu of the selection, the **Units** row sets the units of all the selected cards.
 

@@ -4,7 +4,7 @@
 
 The MeshGarage interface consists of a title bar and the board, which takes up all the remaining space. The MeshGarage window has no standard Windows frame. In the screenshot, the card menu, the Outliner, and the **File Info** panel are open.
 
-![MeshGarage, with numbers that mark the parts of the interface described on this page.](../img/getting-started/interface_main-window.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0)</sub>
+![MeshGarage, with numbers that mark the parts of the interface described on this page.](../img/getting-started/interface_main-window.webp)
 
 | Number | Part | Purpose |
 |---|---|---|

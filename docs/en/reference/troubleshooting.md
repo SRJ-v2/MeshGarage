@@ -38,11 +38,11 @@ Fix:
 
 ### The model is gray, without textures
 
-Cause: The textures were not found, or the card is in Clay mode.
+Cause: The textures were not found, or the card is in Clay.
 
 Fix:
 
-1. Select the card and press `2` to switch it to PBR mode.
+1. Select the card and press `2` to switch it to PBR.
 2. In the card menu, open the **Textures** panel and check which maps have no file. In the table, such a map has an empty cell <img src="../img/icons/tex-cell-empty.webp" alt="dot in a cell" height="22">. If the model has one material, the panel shows its slots instead of a table.
 3. Drag the folder with the textures onto the card. See [Find textures for a model](../materials/texture-search.md).
 
@@ -102,13 +102,13 @@ Fix:
 
 ### The card menu has no Textures panel
 
-Cause: The panel appears only when the menu is open for a single card, the card is in PBR mode, and its model has a UV layout.
+Cause: The panel appears only when the menu is open for a single card, the card is in PBR, and its model has a UV layout.
 
 Fix: Select one card and press `2`. Textures cannot be applied to a model without a UV layout.
 
 ### The card menu has no 3D Print panel
 
-Cause: The panel appears only when the menu is open for a single model card and that card is in Clay mode.
+Cause: The panel appears only when the menu is open for a single model card and that card is in Clay.
 
 Fix: Select one card and press `1`.
 

@@ -2,9 +2,9 @@
 
 # Slice a model
 
-The **Slice** option lets you go through a model layer by layer. With a slice, you can look inside the model. You can check the wall thickness, examine the inner details, and see how the parts of the model fit into one another. The slice works in Clay mode, in PBR mode, and in the Normals view. A scene card cannot be sliced. The model file does not change.
+The **Slice** option shows a model in cross-section. With a slice, you can look inside the model. You can check the wall thickness, examine the inner details, and see how the parts of the model fit into one another. The slice works in Clay, in PBR, and in the Normals view. A scene card cannot be sliced. The model file does not change.
 
-![A vase with a slice and the Cap checkbox selected: the wall thickness is visible, the cut is closed, and its outline is drawn with a dark green line.](../img/viewing/slice_cap.webp)
+![A chess rook in cross-section. With the Cap checkbox cleared, the inner side of the walls is visible (1). With the checkbox selected, a cap closes the cut (2).](../img/viewing/slice_cap.webp)
 
 ## Slice with a key and the mouse wheel
 
@@ -17,7 +17,7 @@ The **Slice** option lets you go through a model layer by layer. With a slice, y
 
 You do not need to select the card for this. If the card is part of the selection, the slice moves in all the selected cards.
 
-[![The slice plane moves through a model as the mouse wheel is scrolled.](../img/viewing/slice_wheel.webp)](../img/viewing/slice_wheel.mp4)
+![The slice plane moves down through a miniature: the whole model (1) and three further positions of the slice (2-4).](../img/viewing/slice_wheel.webp)
 
 ## Slice from the card menu
 
@@ -27,7 +27,7 @@ You do not need to select the card for this. If the card is part of the selectio
 
 - **Cap**
 
-  Covers the cut of closed volumes with a flat cap, so the model looks solid. To look inside a hollow model, clear the checkbox.
+  Covers the cut of closed volumes with a flat cap, so the model looks solid. When the checkbox is cleared, you see the inner side of the walls.
 
 - **Slice Axis**
 

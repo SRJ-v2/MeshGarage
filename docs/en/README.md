@@ -2,9 +2,9 @@
 
 # MeshGarage user guide
 
-This guide covers MeshGarage, an application for quickly viewing and thoroughly checking large collections of 3D models. On one board, you can open hundreds of models, compare them, arrange them in groups, and save a project with the files sorted into folders. The guide describes the Windows version.
+This guide covers MeshGarage, an application for quickly viewing, checking, and sorting large collections of 3D models. On one board, you can open hundreds of models, compare them, arrange them in groups, and save a project with the files sorted into folders. The guide describes the Windows version.
 
-![A board with model cards, two groups, and a text note.](img/getting-started/board-overview.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0); [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
+![A board with model cards, two groups, images, and text notes.](img/getting-started/board-overview.webp)
 
 ## How to read this guide
 
@@ -45,7 +45,7 @@ Keys are written the way MeshGarage shows them, for example `Ctrl+Z`. The guide 
 ## Viewing a model
 
 - [Orbit, projection, and Turntable](viewing/camera.md): a look at the model from every side, perspective and orthographic projection, continuous rotation
-- [Clay, PBR, and the Normals view](viewing/shading.md): shading modes and the wireframe overlay
+- [Clay, PBR, and the Normals view](viewing/shading.md): the ways to display a mesh and the polygon mesh over the model
 - [Slice a model](viewing/slice.md): a look inside the model
 - [Measure a model](viewing/measure.md): overall size and distances
 - [Units and model size](viewing/units.md): real size on the board
@@ -75,7 +75,7 @@ Keys are written the way MeshGarage shows them, for example `Ctrl+Z`. The guide 
 ## Animation and skeleton
 
 - [Play animation](animation/playback.md): clips and frames
-- [Skeleton, weights, and blend shapes](animation/rig.md): bones, bone influence, shapes
+- [Skeleton, weights, and blend shapes](animation/rig.md): bones, bone influence, facial expressions
 - [Add animation files](animation/animation-files.md): clips from other files
 
 ## Scenes

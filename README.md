@@ -13,25 +13,33 @@ Quickly view, check, and analyze large collections, from game assets, scenes, an
 
 **English** | [Русский](README.ru.md)
 
-[Download](#download) | [Features](#features) | [Documentation](#documentation) | [License](#license)
+[Download](#download) | [Video](#video-overview) | [Features](#features) | [Documentation](#documentation) | [License](#license)
 
 </div>
 
-![A board with model cards, two groups, and a text note.](docs/en/img/getting-started/board-overview.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0); [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
+![A board with model cards, two groups, and a text note.](docs/en/img/getting-started/board-overview.webp)
 
 ## Download
 
-| MeshGarage 1.0 for Windows | Size | |
+| MeshGarage 1.0.1 for Windows | Size | |
 |---|---|---|
-| **Installer** | 23 MB | [MeshGarage-1.0.0-Setup.exe](https://github.com/SRJ-v2/MeshGarage/releases/latest/download/MeshGarage-1.0.0-Setup.exe) |
-| **Portable version**, runs without installation | 34 MB | [MeshGarage-1.0.0-portable.zip](https://github.com/SRJ-v2/MeshGarage/releases/latest/download/MeshGarage-1.0.0-portable.zip) |
+| **Installer** | 24 MB | [MeshGarage-1.0.1-Setup.exe](https://github.com/SRJ-v2/MeshGarage/releases/latest/download/MeshGarage-1.0.1-Setup.exe) |
+| **Portable version**, runs without installation | 39 MB | [MeshGarage-1.0.1-portable.zip](https://github.com/SRJ-v2/MeshGarage/releases/latest/download/MeshGarage-1.0.1-portable.zip) |
 
 Windows 10 or 11, 64-bit, and a graphics card with DirectX 12 or Vulkan. No account, license key, or network connection is needed.
 
-[System requirements and installation](docs/en/getting-started/install.md) | [What's new in version 1.0](docs/en/getting-started/whats-new.md) | [All releases](https://github.com/SRJ-v2/MeshGarage/releases)
+[System requirements and installation](docs/en/getting-started/install.md) | [What's new](docs/en/getting-started/whats-new.md) | [All releases](https://github.com/SRJ-v2/MeshGarage/releases)
 
 > [!NOTE]
 > The installer is not digitally signed yet, so Windows might warn you about an unrecognized app. To continue, click **More info**, and then click **Run anyway**.
+
+## Video overview
+
+[![MeshGarage video overview on YouTube, 39:34](assets/video-overview.webp)](https://www.youtube.com/watch?v=xThyXw0AwSo)
+
+The [video overview on YouTube](https://www.youtube.com/watch?v=xThyXw0AwSo) shows the features of MeshGarage in 39 minutes. The voice-over and subtitles are available in English, German, Simplified Chinese, Japanese, Korean, and Russian.
+
+On YouTube, the voice-over usually starts in the language of your browser. To change it, click the gear icon in the player, and then click **Audio Track**.
 
 ## Features
 
@@ -46,7 +54,7 @@ Drag a folder or a ZIP archive with models and textures onto the board. MeshGara
 <br><a href="docs/en/materials/texture-search.md">Read more</a>
 </td>
 <td width="50%" valign="top">
-<a href="docs/en/output/sorted-project.md"><img src="docs/en/img/output/sorted-project_folders.webp" alt="Groups on the board become folders on disk"></a><br><sub>Model: <a href="https://open.smk.dk/artwork/image/KAS38">Sphinx (plaster cast KAS38)</a> from SMK, Statens Museum for Kunst (Public Domain)</sub>
+<a href="docs/en/output/sorted-project.md"><img src="docs/en/img/output/sorted-project_folders.webp" alt="Groups on the board become folders on disk"></a>
 <h3>Groups on the board become folders on disk</h3>
 Select models and press <kbd>Ctrl+G</kbd> to group them. The <b>Save Sorted Project</b> command saves each group in a folder with the same name. The original files are not changed.
 <br><a href="docs/en/output/sorted-project.md">Read more</a>
@@ -54,7 +62,7 @@ Select models and press <kbd>Ctrl+G</kbd> to group them. The <b>Save Sorted Proj
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="docs/en/inspect/mesh-analysis.md"><img src="docs/en/img/inspect/mesh-analysis_marks.webp" alt="Mesh analysis right on the model"></a>
+<a href="docs/en/inspect/mesh-analysis.md"><img src="docs/en/img/inspect/mesh-analysis_result.webp" alt="Mesh analysis right on the model"></a>
 <h3>Mesh analysis right on the model</h3>
 The <b>Check Mesh</b> command finds flipped face normals, unconnected vertices, and other errors. Hover over an error to highlight it on the model.
 <br><a href="docs/en/inspect/mesh-analysis.md">Read more</a>

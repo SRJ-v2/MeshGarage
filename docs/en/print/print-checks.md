@@ -4,21 +4,25 @@
 
 The checks show which areas of a model will fail in printing or casting: walls that are too thin and relief that is too shallow. MeshGarage measures the wall thickness and the relief height on the model and highlights the problem areas. The checks only measure: the model file is not changed.
 
-The checks are in the **3D Print** panel of the card menu. The panel is visible only when the menu is open for a single model card in Clay mode.
+The checks are in the **3D Print** panel of the card menu. The panel is visible only when the menu is open for a single model card in Clay.
 
-![A miniature with thin walls highlighted in red and shallow relief highlighted in orange.](../img/print/print-checks_marks.webp)
+![A bat made for 3D printing, with thin walls highlighted in red and shallow relief highlighted in orange, and the 3D Print panel with the result of the checks.](../img/print/print-checks_marks.webp)
 
 ## Run the checks
 
 The checks need the real size of the model. If the model looks too large or too small on the board, set its units first. See [Units and model size](../viewing/units.md).
 
-1. Select a model card and switch it to Clay mode.
+1. Select a model card and switch it to Clay.
 2. Open the card menu.
 3. In the **3D Print** panel, turn on **Thin Walls**, **Shallow Relief**, or both.
 
    After a few seconds, the problem areas are highlighted on the model, and the panel reports what the checks found.
 
 4. Orbit the model and examine the highlighted areas.
+
+Fix these areas in a 3D editor, then open the model again and repeat the checks. If everything is in order, **No problems found** appears under each check.
+
+![The same model before it was corrected, with highlighted areas, and after it was corrected in a 3D editor, without them.](../img/print/print-checks_fixed.webp)
 
 ## Thin walls
 
@@ -28,7 +32,7 @@ The checks need the real size of the model. If the model looks too large or too 
 
 - **Min Wall**
 
-  The thinnest wall that the printer can print: from 0.05 to 5 mm. Enter a value or select a preset.
+  The thinnest wall that the printer can print: from 0.05 to 5 mm. Enter a value or select the preset for your printing method.
 
 | Preset | Min Wall |
 |---|---|

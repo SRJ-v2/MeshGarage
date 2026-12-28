@@ -24,16 +24,16 @@ Models that you open together form one block on the board. The size of each card
 | File | Result |
 |---|---|
 | 3D model | A model card. |
-| Folder | One card for each model in the folder and in its subfolders. ZIP archives in the folder are opened as well. Images in the folder are not added to the board. |
+| Folder | One card for each model in the folder and in its subfolders. ZIP archives in the folder are opened as well. Images in the folder are not added to the board, but MeshGarage looks among them for the textures of the models. |
 | ZIP archive | The archive is unpacked into a folder next to it, for example `models.zip` into the folder `models.unpacked`. Models from the archive open with their textures, and images that are not textures become image cards. ZIP archives inside the archive open in the same way. If MeshGarage cannot write next to the archive, it unpacks the archive into its own `archives` folder. Password-protected archives do not open, and damaged files in an archive are left out. |
 | Image dropped on an empty area of the board | An image card. See [Text, marks, and images](notes.md). |
-| Image or folder of images dropped on a model card | Textures of this model. See [Textures and slots](../materials/textures.md). |
+| Image or folder of images dropped on a model card | Textures of this model. If the folder holds the textures of several models, the card gets only the textures of its own model. See [Textures and slots](../materials/textures.md). |
 | HDRI file (`.hdr`, `.exr`) | The lighting of the board. An `.exr` file dropped on a model card becomes a texture of that model. See [HDRI lighting](../light/hdri.md). |
 | Project (`.meg`, `.meprj`) | A saved board. Before the project replaces the current board, MeshGarage asks you to confirm. See [Save and open projects](../output/projects.md). |
 
-## Shading mode after import
+## How a model is displayed after import
 
-Right after import, a model that has a UV layout, its own normals, or textures is shown in PBR mode. A model that has none of these, such as a sculpt, a scan, or an STL file, is shown in Clay mode. All CAD models are also shown in Clay mode.
+Right after import, a model that has a UV layout, its own normals, or textures is shown in PBR. A model that has none of these, such as a sculpt, a scan, or an STL file, is shown in Clay. All CAD models are also shown in Clay.
 
 If texture files are stored next to the model, MeshGarage assigns them to the materials. See [Find textures for a model](../materials/texture-search.md).
 

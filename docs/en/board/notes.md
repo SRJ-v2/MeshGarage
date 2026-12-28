@@ -4,7 +4,7 @@
 
 Next to the models on the board, you can place images, text notes, and marks: lines, arrows, and rectangles. This way, you can write down comments on a model, point at a problem area, or keep concept art next to the model made from it.
 
-![A model card with an arrow and a rectangle drawn over it, a text note, and an image card.](../img/board/notes_marks.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
+![A text note, an arrow from it to a model card, a mark on the model itself, and an image card with another arrow.](../img/board/notes_marks.webp)
 
 ## Images
 

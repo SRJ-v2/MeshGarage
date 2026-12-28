@@ -29,7 +29,7 @@ To make a card fill the screen without changing its size on the board, select th
 
 In perspective projection, the model looks the way an eye or a lens sees it. Orthographic projection has no perspective distortion: parallel edges stay parallel, and you can compare proportions directly.
 
-![Two rows of identical posts. In perspective (1), the far posts are smaller than the near ones. In orthographic projection (2), all the posts are the same size.](../img/viewing/camera_projection.webp)
+![A workshop in perspective (1) and in orthographic projection (2). In orthographic projection, parallel edges stay parallel.](../img/viewing/camera_projection.webp)
 
 You can switch the projection of one card in two ways:
 
@@ -55,7 +55,7 @@ The **Turntable** option rotates the model continuously. Use it to check the sil
 
 You can also turn on **Turntable** from the keyboard: hover over the card and press `Shift+Space`. If the card is part of the selection, the shortcut acts on all the selected cards.
 
-[![A miniature of a warrior with a sword rotates on a card while the Turntable option is on.](../img/viewing/camera_turntable.webp)](../img/viewing/camera_turntable.mp4)
+![A radio on a card with the Turntable option on: four consecutive positions (1-4).](../img/viewing/camera_turntable.webp)
 
 When you open a saved board, **Turntable** is off on every card. The speed is saved with the card.
 

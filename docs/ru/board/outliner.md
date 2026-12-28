@@ -6,7 +6,7 @@ Outliner показывает содержимое доски в виде спи
 
 Чтобы показать или скрыть Outliner, нажмите `O` или кнопку **Outliner** <img src="../img/icons/toolbar-outliner.webp" alt="кнопка Outliner" height="22"> в строке заголовка.
 
-![Outliner: группа, модель, развёрнутая до объектов, изображение и текстовая заметка.](../img/board/outliner_panel.webp)
+![Outliner: группы, модель, развёрнутая до объектов и подобъектов, изображения и текстовые заметки.](../img/board/outliner_panel.webp)
 
 ## Разделы
 
@@ -42,7 +42,7 @@ Outliner показывает содержимое доски в виде спи
 
 Если в файле FBX есть собственные группы и слои отображения, под строкой модели показаны дерево этих групп <img src="../img/icons/kind-file-group.webp" alt="значок группы файла" height="22"> и список **Display Layers** <img src="../img/icons/kind-layers.webp" alt="значок слоёв отображения" height="22">. Если у такой модели несколько материалов, переключатель в её ветке выбирает, что показывать: **Groups** или **Materials**.
 
-У модели со скелетом есть ветка **Rig** <img src="../img/icons/kind-rig.webp" alt="значок ветки Rig" height="22">. См. [Скелет, веса и Blend Shapes](../animation/rig.md).
+У модели со скелетом есть ветка **Rig** <img src="../img/icons/kind-rig.webp" alt="значок ветки Rig" height="22">. См. [Скелет, веса и блендшейпы](../animation/rig.md).
 
 ## Действия
 

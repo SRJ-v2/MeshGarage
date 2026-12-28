@@ -2,6 +2,51 @@
 
 # What's new
 
+## Version 1.0.1
+
+This version fixes errors and adds a few features.
+
+### Additions
+
+- [Texture search](../materials/texture-search.md) in a folder shared by several models: each model gets only its own textures.
+- Texture search in folders up to three levels above the model folder.
+- UV layouts of all materials of a model [on the board](../materials/nodes.md) with the `U` key.
+- Volume, surface area, and texel density in the [File Info](../inspect/file-info.md) panel.
+- The **Open Models from File Explorer on One Board** option in the [preferences](../reference/preferences.md): models opened from File Explorer appear side by side on one board.
+
+### Fixed display and rendering errors
+
+- [AO Shadow](../light/shadows.md) of one model that darkened the models next to it.
+- AO Shadow missing on some models when more than 255 cards were on the screen.
+- White, opaque glass when a model was opened for the first time.
+- Empty cards on boards with a large number of models and materials.
+- Incorrect Smooth Normals and RT Shadow on models in some units.
+- Lights that were too bright in some FBX files from Blender.
+- Shadows of heavy models missing from [rendered images](../output/render-image.md).
+- Wrong order of overlapping models in renders at **Shadows** and **Render** quality.
+
+### Fixed window, menu, and node errors
+
+- A window that stopped responding on computers with integrated Intel graphics.
+- Parts of the old picture left after the window was resized.
+- Loss of the last board after a model was opened from File Explorer.
+- Menus that closed after a click in a list or palette extending past the menu edge.
+- Several options that changed on the selected cards when only one was changed in their shared menu.
+- Overlapping nodes on a model with dozens of materials.
+- Alpha and Specular nodes that never finished loading.
+- Tooltips missing from the File Info panels when several panels were open.
+
+### Fixed Check Mesh errors
+
+- Cavities of 3D print models listed as pieces inside out.
+- Extra non-manifold edges in STEP and OBJ models.
+- Loose vertices of glTF and GLB files missing from the results.
+
+### AI agents
+
+- Correct volume of a model whose parts intersect.
+- Images of UV layouts, from which the agent judges the placement of the UV shells.
+
 ## Version 1.0
 
 This is the official release of MeshGarage.
@@ -26,7 +71,7 @@ This is the official release of MeshGarage.
 - [Support for UDIM and multiple UV channels](../materials/uv.md).
 - [Texture nodes and UV nodes](../materials/nodes.md) that highlight UV shells on the model.
 - [Clay materials](../materials/clay.md): plastic, metal, ceramic, fabric, resin.
-- [Glass](../materials/pbr.md) in PBR mode.
+- [Glass](../materials/pbr.md) among the PBR materials.
 - [Vertex colors](../viewing/shading.md), including Polypaint from ZBrush.
 
 ### Lighting

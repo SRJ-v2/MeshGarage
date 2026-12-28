@@ -2,9 +2,9 @@
 
 # What MeshGarage is
 
-MeshGarage is an application for viewing 3D models quickly. Models open on a shared board, each in its own card. Inside the card, you can orbit the model and look at it from every side. You can move, group, and sort the cards themselves, and place images and text notes next to them.
+MeshGarage is an application for quickly viewing, checking, and sorting large collections of 3D models. Models open on a shared board, each in its own card. Inside the card, you can orbit the model and look at it from every side. You can move, group, and sort the cards themselves, and place images and text notes next to them.
 
-![A board with model cards, two groups, and a text note.](../img/getting-started/board-overview.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0); [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0)</sub>
+![A board with model cards, two groups, images, and text notes.](../img/getting-started/board-overview.webp)
 
 ## What MeshGarage is for
 
@@ -24,7 +24,7 @@ MeshGarage helps when you have many models and need to see them, compare them, a
 - See textures without manual setup. MeshGarage finds the texture files in the folders next to the model and assigns them to the right materials.
 - Organize files. You can group the models on the board, rename them, and save them in a project in which every group becomes a folder.
 - Check the mesh. The **File Info** panel shows what the file contains, and **Check Mesh** finds mesh errors and warnings and shows them on the model.
-- Judge the quality of a model. The tools for this are the Clay and PBR shading modes, the wireframe overlay, the slice, and the rulers. You can also view the UV layout, the skeleton, and the animation.
+- Judge the quality of a model. The tools for this are the two ways to display a mesh, Clay and PBR, the polygon mesh over the model, the slice, and the rulers. You can also view the UV layout, the skeleton, and the animation.
 - Prepare a model for 3D printing. The checks find thin walls, shallow relief, and overly tight gaps between moving pieces.
 - Present the result. You can render the board as an image or as a video in which the models rotate.
 

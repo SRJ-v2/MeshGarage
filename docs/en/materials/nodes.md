@@ -4,22 +4,22 @@
 
 A node shows a texture or a UV layout of a model on the board. It is placed next to the card, and a thread connects it to the card. A texture node shows the file of one slot at full resolution, and a UV node shows the UV layout of one material. With nodes, you can study a model side by side with its maps and find the area of the model that a UV shell covers.
 
-![A card with its texture nodes and its UV node. One UV shell is highlighted on the model.](../img/materials/nodes_overview.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
+![The card of a canister with its texture nodes and its UV node.](../img/materials/nodes_overview.webp)
 
-## Show all nodes of a card
+## Show the UV layouts of all materials
 
 1. Hover over the card.
 2. Press `U`.
 
-   Nodes appear next to the card: one for each texture of the material and one for its UV layout. If the model has several materials, the nodes belong to the material that is open in the table of the **Textures** panel. A card in Clay mode switches to PBR mode.
+   The UV nodes of all materials of the model appear next to the card. If some of them are already shown, the others appear.
 
-3. To hide the nodes, press `U` again.
+3. To hide these nodes, press `U` again.
 
-If the card is part of the selection, the key acts on all selected cards.
+If the card is part of the selection, the key acts on all selected cards. The key does not show or hide texture nodes.
 
 ## Show individual nodes
 
-Switch the card to PBR mode, open the card menu, and go to the **Textures** panel.
+Switch the card to PBR, open the card menu, and go to the **Textures** panel.
 
 - To show one texture, open the slots of its material, and then, in the slot of the texture, select the **On Board** checkbox.
 - To show the UV layout of the open material, select the **Show UV0** checkbox. The number in the name of the checkbox is the number of the UV channel.
@@ -41,14 +41,14 @@ When you zoom in on the board, the pixels of a texture node stay sharp, so you c
 
 1. Click a UV shell in the UV node.
 
-   The shell is highlighted in the node and on the model. On a textured model in PBR mode, the texture stays only on this shell, and the rest of the model turns gray.
+   The shell is highlighted in the node and on the model. On a textured model in PBR, the texture stays only on this shell, and the rest of the model turns gray.
 
 2. To highlight one more shell, or to remove the highlight from a shell, hold `Ctrl` and click the shell.
 3. To remove the highlight from all shells, click an empty area of the node or of the board.
 
    The texture returns to the whole model.
 
-[![UV shells are clicked one after another in a UV node, and each clicked shell is highlighted on the model.](../img/materials/nodes_shells.webp)](../img/materials/nodes_shells.mp4)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
+![One shell is selected in the UV node, and the texture stays only in this place on the canister.](../img/materials/nodes_shells.webp)
 
 If you hover over a shell, it becomes slightly lighter, but only in the node.
 
@@ -60,7 +60,7 @@ A texture with UDIM tiles is shown as a grid of nodes. Each tile has its own cel
 
 You can use an image card that is already on the board as a texture.
 
-1. Switch the model card to PBR mode.
+1. Switch the model card to PBR.
 2. Hover over the image card.
 
    A socket <img src="../img/icons/socket.webp" alt="socket on the edge of a card" height="22"> appears on its left edge.

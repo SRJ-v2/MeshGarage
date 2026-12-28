@@ -4,7 +4,7 @@
 
 В файле FBX могут храниться камеры и источники света его сцены. MeshGarage читает их: модель можно показать через камеру файла и осветить источниками света из файла. Так на карточке получается кадр с той композицией и тем светом, которые задал автор. Если камера анимирована, на карточке можно посмотреть и её движение.
 
-![Карточка с видом из камеры файла, освещённая источником света файла: кафе на углу улицы.](../img/animation/file-cameras-lights_card.webp)<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
+![Карточка с видом из камеры файла: гараж освещён источниками света этого файла.](../img/animation/file-cameras-lights_card.webp)
 
 ## Панель Scene
 
@@ -22,7 +22,7 @@
 
 - **Scene Lights** (3)
 
-  Освещает модель источниками света файла. На этой карточке они заменяют студийный свет и карту HDRI, и в режиме Clay, и в режиме PBR. Остальные параметры света видны, пока переключатель включён.
+  Освещает модель источниками света файла. На этой карточке они заменяют студийный свет и карту HDRI, и в Clay, и в PBR. Остальные параметры света видны, пока переключатель включён.
 
 - **Auto Exposure** и **Exposure** (4)
 
@@ -60,7 +60,7 @@
 
 Чтобы видеть и путь камеры, и её кадр одновременно, добавьте модель на доску двумя карточками. На первой карточке оставьте обычный вид и установите флажок **Show Cameras and Lights**: на ней видно, где камера проходит по сцене. На второй карточке выберите эту камеру в списке **View From**.
 
-[![Две карточки одной сцены: на левой видны вся улица и движущаяся камера, правая переключается на вид из этой камеры.](../img/animation/file-cameras-lights_camera.webp)](../img/animation/file-cameras-lights_camera.mp4)<br>*На левой карточке цифра 1 отмечает камеру.*<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
+[![Две карточки одной сцены: на левой видны весь гараж и движущаяся камера Follow_Kart, на правой показан вид из этой камеры.](../img/animation/file-cameras-lights_camera.webp)](../img/animation/file-cameras-lights_camera.mp4)
 
 ## Освещение из файла
 
@@ -79,7 +79,7 @@
 
 Scene View показывает на весь экран, поверх доски, модель с камерами и источниками света её файла.
 
-![Scene View: слева список камер, источников света и групп модели, справа вся сцена с пирамидой видимости камеры.](../img/animation/file-cameras-lights_scene-view.webp)<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
+![Scene View: слева список камер, источников света и групп модели, справа вся сцена с камерами и источниками света.](../img/animation/file-cameras-lights_scene-view.webp)
 
 1. В меню карточки на панели **Scene** нажмите **Open Scene View** <img src="../img/icons/scene-view-open.webp" alt="кнопка Open Scene View" height="22">.
 2. Осмотрите сцену:

@@ -4,7 +4,7 @@
 
 A group ties cards on the board together so that you can work with them as one. A group can hold, for example, the models of one character or of one supplier. It can contain model cards, scene cards, image cards, text notes, marks, and other groups. When you save a sorted project, every group becomes a folder.
 
-![Three groups on the board: two of them are inside the third, and each has a frame and a name tab.](../img/board/groups_nested.webp)<br><sub>Model: [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain)</sub>
+![Groups on the board: Heroes and Monsters are inside the Miniatures group, which is inside the Tabletop group together with Terrain. Each group has a frame and a name tab.](../img/board/groups_nested.webp)
 
 ## Make a group
 

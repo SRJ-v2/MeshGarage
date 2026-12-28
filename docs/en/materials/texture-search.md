@@ -10,6 +10,13 @@ During import, MeshGarage automatically finds the textures of a model, assigns t
 2. In the folders around the model. MeshGarage scans the folder of the model and the texture folders inside it and next to it. Only the slots that are still empty are filled. If the textures are stored inside an FBX file, MeshGarage does not scan these folders.
 3. Among the files that you drag onto the card. Files that you drop together are assigned together, and they replace what the slots held before.
 
+If MeshGarage finds no textures next to the model, the rest of the search depends on what you opened:
+
+- A folder. MeshGarage scans the whole folder, including all its subfolders.
+- A single file. MeshGarage scans all the folders inside the folder of the model, and then the folders one, two, and three levels above it, together with their subfolders. For example, for the file `chair/source/fbx/chair.fbx`, MeshGarage finds the textures in the folder `chair/textures`.
+
+If a folder holds the textures of several models, each model gets only its own textures. The same happens when you drag such a folder onto a card.
+
 You can connect an image card that is already on the board to a slot by hand. See [Texture nodes and UV nodes](nodes.md).
 
 If a model has no UV layout, MeshGarage does not look for its textures.
@@ -34,9 +41,11 @@ From the parts of the name, MeshGarage determines the slot, the UDIM tile, and t
 
 To assign a texture to a specific material, include the name of that material in the file name. If the file name contains only the model name, the texture is assigned to the model's only material or to the materials that have no textures yet.
 
-MeshGarage can also assign a file whose name says nothing about its content, for example `IMG_2041.png`. In addition to the name, it checks whether the content of the image lines up with the UV shells of the model. A name that follows the pattern is still more reliable.
+In addition to the name, MeshGarage checks the image itself: it compares the image with the outlines of the model's UV shells. When MeshGarage scans folders, it therefore skips the textures of other models, even if their names follow the pattern. On the other hand, MeshGarage can assign a file whose name says nothing about its content, for example `IMG_2041.png`. A name that follows the pattern is still more reliable.
 
-MeshGarage skips the maps that have no slot: height, displacement, bump, and glossiness maps.
+Tileable textures, such as brick or wood, do not depend on a particular UV layout. For this reason, MeshGarage assigns them by name and looks for them only next to the model.
+
+MeshGarage skips the maps that have no slot: height, displacement, bump, and glossiness maps. It also skips an image of the UV layout itself, for example `chair_uv.png`. To assign such an image to a material, drag only this file onto the card.
 
 When you save a project with the **Save Sorted Project** command, the copies of the textures are named according to this pattern. See [Save a sorted project](../output/sorted-project.md).
 
@@ -44,9 +53,9 @@ When you save a project with the **Save Sorted Project** command, the copies of 
 
 MeshGarage assigns a texture only when the texture is certain to fit this model and this material. A slot usually stays empty for one of these reasons:
 
-- The file name lacks the name of the map or the name of the material.
-- The file holds a render, concept art, or a photo instead of a texture. Such an image does not line up with the UV layout of the model.
-- Judging by its name, the file belongs to another model in the same folder.
+- The file is outside the folders that MeshGarage scans.
+- Neither the file name nor the image identifies the material or the type of the map.
+- The image does not match the UV layout of the model. It is a render, concept art, a photo, a texture of another model, or a texture for an earlier version of the layout.
 
 If the file does fit this material, place the file in a slot by hand. Drag it onto a cell of the table in the **Textures** panel. See [Textures and slots](textures.md).
 

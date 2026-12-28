@@ -39,7 +39,7 @@ If MeshGarage cannot create the folder next to the file, for example on a read-o
 ## What a project saves
 
 - The board: position, zoom, background, grid, guides, export frame, studio lights, and HDRI map.
-- Each card: place, size, name, view of the model, shading mode, materials, texture slots, slice, rulers, units, hidden objects, open panels, and the size of its menu.
+- Each card: place, size, name, view of the model, choice of Clay or PBR, materials, texture slots, slice, rulers, units, hidden objects, open panels, and the size of its menu.
 - Scenes with their objects, image cards, text notes, marks, groups, and animation files.
 
 A project does not save the bone rotations and the blend shape weights that you set by hand, the highlight of UV shells, or the open menus. Animation playback and the **Turntable** rotation are not saved either: after you open a project, the models do not move.

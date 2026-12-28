@@ -2,7 +2,7 @@
 
 # Preferences
 
-The **Preferences** window holds the settings of MeshGarage itself: the language, the interface size, startup, PBR quality, keyboard shortcuts, mouse actions, and AI agent connections. These settings apply to every board. The settings of a single board, such as the background and the lights, are in the board menu. See [Background, grid, and guides](../board/board-settings.md).
+The **Preferences** window holds the settings of MeshGarage itself: the language, the interface size, startup, display quality in PBR, keyboard shortcuts, mouse actions, and AI agent connections. These settings apply to every board. The settings of a single board, such as the background and the lights, are in the board menu. See [Background, grid, and guides](../board/board-settings.md).
 
 To open the window, click **Menu** and select **Preferences**. Every change takes effect immediately and is saved.
 
@@ -25,6 +25,12 @@ To open the window, click **Menu** and select **Preferences**. Every change take
 - **New Models**
 
   The units that are used for an imported model when its file does not store units. The option has three values: **3D Print (mm)**, **CG, Meters**, and **CG, Centimeters**. You can change the units of any card in its card menu. See [Units and model size](../viewing/units.md).
+
+### Model Files group
+
+- **Open Models from File Explorer on One Board**
+
+  Double-clicking a model file in File Explorer opens a window with that model. The next models from File Explorer are added next to it on the same board. When the checkbox is cleared, each model opens in its own window. The checkbox is cleared by default.
 
 ### HDRI Files group
 
@@ -50,24 +56,24 @@ Both checkboxes are selected by default, so the board opens empty but keeps its 
 
 - **Supersampled Shading**
 
-  Smooths the image in PBR mode and reduces the flicker of fine detail while the model rotates. On a model with many triangles, this option usually does not slow down the display. When a model with few triangles fills the whole screen, the display can slow down. Clay mode and the Normals view are not affected. The checkbox is cleared by default.
+  Smooths the small details of models in PBR so that they flicker less while the model rotates. On a model with many triangles, this option usually does not slow down the display. When a model with few triangles fills the whole screen, the display can slow down. Clay and the Normals view are not affected. The checkbox is cleared by default.
 
 ### Tone Mapping (PBR) group
 
 - **Tone Mapping**
 
-  The method that converts brightness in PBR mode to the colors of the screen. The option does not affect Clay mode.
+  The method that converts the brightness of models in PBR to the colors of the screen. It sets the look of bright highlights. The option does not affect Clay.
 
 | Value | Result |
 |---|---|
 | **Auto** | **PBR Neutral** under HDRI lighting, and **None** under studio lights alone. |
 | **None** | No tone mapping: everything brighter than white becomes white. |
 | **PBR Neutral** | Bright highlights roll off smoothly to white and keep their detail. Midtones become slightly darker. |
-| **AgX** | A look close to film: the brightest highlights lose their color and turn white. |
+| **AgX** | Bright highlights fade smoothly into white and lose their color, as on film. |
 
 - **Exposure**
 
-  The brightness in PBR mode, in stops: +1 doubles it, -1 halves it, and 0 leaves it unchanged.
+  The brightness of all models in PBR, in stops: +1 doubles it, -1 halves it, and 0 leaves it unchanged.
 
 ## Keyboard page
 

@@ -4,13 +4,13 @@
 
 A print-in-place model is printed in a single run, and its pieces can move afterward. Flexi toys, chains, and hinges are made this way. The pieces stay movable only if the gaps between them are wide enough and do not close up during printing. MeshGarage finds the pieces, measures the gaps, and highlights the tight gaps. You can drag the pieces with the mouse to see how the model moves. The model file is not changed.
 
-The tools are in the **3D Print** panel of the card menu. The panel is visible only when the menu is open for a single model card in Clay mode.
+The tools are in the **3D Print** panel of the card menu. The panel is visible only when the menu is open for a single model card in Clay.
 
-[![A flexi toy is lifted by a tentacle: the links of the tentacle stretch out, and the tentacle pulls the head after it.](../img/print/pieces-physics_pull.webp)](../img/print/pieces-physics_pull.mp4)
+[![A flexi toy is lifted by its foot with the mouse: the links stretch out and pull the whole toy after them, and then it falls to the floor.](../img/print/pieces-physics_pull.webp)](../img/print/pieces-physics_pull.mp4)
 
 ## Check pieces and gaps
 
-1. Select a model card and switch it to Clay mode.
+1. Select a model card and switch it to Clay.
 2. Open the card menu and find the **3D Print** panel.
 
    After a few seconds, the panel shows how many separate pieces the model has and how many of them can move. Pieces that touch each other in the file move as one in MeshGarage. They will also print as one.
@@ -27,7 +27,7 @@ The tools are in the **3D Print** panel of the card menu. The panel is visible o
 
 In the **3D Print** panel, select the **Highlight Tight Gaps** checkbox. Every place where the gap between two pieces is smaller than the **Min Gap** value is highlighted in red on the model. While physics is on, you see only dots at the narrowest places instead of the red areas.
 
-![Tight gaps in the joints of a model, highlighted in red.](../img/print/pieces-physics_gaps.webp)
+![A flexi toy with tight gaps in its joints highlighted in red, and the 3D Print panel with the number of pieces and the gaps.](../img/print/pieces-physics_gaps.webp)
 
 Tight gaps are inside the joints. To look into a joint, slice the model. See [Slice a model](../viewing/slice.md).
 

@@ -2,7 +2,7 @@
 
 # Clay materials
 
-In Clay mode, one material without textures covers the whole model. By default, this material is matte gray clay, which shows the shape best. You can make the material look like plastic, metal, ceramic, or translucent resin, for example to present a model made for 3D printing. The model file does not change.
+In Clay, one material without textures covers the whole model. By default, this material is matte gray clay, which shows the shape best. You can make the material look like plastic, metal, ceramic, or translucent resin, for example to present a model made for 3D printing. The model file does not change.
 
 ![One model in eight cards with different Clay presets.](../img/materials/clay_presets.webp)
 
@@ -77,7 +77,7 @@ A material whose **Transmission** value is above 0 looks like resin. Light passe
 
 Thickness is measured in millimeters, so the look of the resin depends on the units of the card. See [Units and model size](../viewing/units.md).
 
-![A print model with the Amber Resin preset: thin areas are light, and thick areas are dark.](../img/materials/clay_resin.webp)
+![A chess rook with an opaque material (1) and with a resin preset (2): the spiral staircase inside is visible through the resin.](../img/materials/clay_resin.webp)
 
 > [!NOTE]
 > A sliced model and the objects in a scene card are shown opaque.
@@ -95,7 +95,7 @@ Presets are stored in MeshGarage, not in the project file, so they are available
 
 ## Clay and PBR
 
-When you switch a card to PBR mode and back, the card keeps the selected preset and your changes to it. If you did not select a preset and changed only the color and the gloss, they return to their default values. If you press `1` when the card is already in Clay mode, the material becomes plain clay again.
+When you switch a card to PBR and back, the card keeps the selected preset and your changes to it. If you did not select a preset and changed only the color and the gloss, they return to their default values. If you press `1` when the card is already in Clay, the material becomes plain clay again.
 
 In the shared menu of the selection, a change to the material applies to every selected card. In a scene card, each object has its own Clay material. See [Scene cards](../scenes/scenes.md).
 

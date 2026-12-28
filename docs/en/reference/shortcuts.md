@@ -65,8 +65,8 @@ In the two actions that combine the right mouse button with `Shift`, the order m
 
 | Key | Action | Can be changed |
 |---|---|---|
-| `1` | Switches to Clay mode | Yes |
-| `2` | Switches to PBR mode | Yes |
+| `1` | Switches to Clay | Yes |
+| `2` | Switches to PBR | Yes |
 | `3` | Switches to the Normals view | Yes |
 | `[` | Decreases the gloss | Yes |
 | `]` | Increases the gloss | Yes |
@@ -83,7 +83,7 @@ In the two actions that combine the right mouse button with `Shift`, the order m
 | `Shift+H` | Shows all hidden objects of the card and turns on all lights of its file; over a menu, shows all hidden panels | No |
 | `M` | Turns the **Measure** tool on or off | Yes |
 | `V` | Switches between perspective and orthographic projection | Yes |
-| `U` | Shows or hides the texture nodes and UV nodes of the card | Yes |
+| `U` | Shows or hides the UV nodes of all materials of the model | Yes |
 | `I` | Shows or hides the **File Info** panel of the card; over an empty area of the board, shows or hides the **File Info** panel of the board | Yes |
 | `L` | Over a menu, locks or unlocks the layout of its panels | Yes |
 

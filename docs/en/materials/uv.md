@@ -10,11 +10,11 @@ MeshGarage reads up to three UV channels of a model: UV0, UV1, and UV2. FBX, glT
 
 The textures of the materials normally use the first channel. Each additional channel has its own row in the table of the **Textures** panel, under the **UV Channels** heading. If the materials use different textures in one channel, each of these materials has its own row for the channel, for example `decals: M_metal`. An additional channel works as a layer over the materials. It usually holds decals, dirt, or a baked lightmap.
 
-![The table of the Textures panel for a model with two materials and two UV channels.](../img/materials/uv_channels.webp)
+![A wooden crate and the table of the Textures panel: the crate material and the UV channels Decals and Light. The channel with the decals is on, and the stickers are visible on the model.](../img/materials/uv_channels.webp)
 
 ### Use channels as layers
 
-1. Switch the card to PBR mode, open the card menu, and go to the **Textures** panel.
+1. Switch the card to PBR, open the card menu, and go to the **Textures** panel.
 2. Click the icon <img src="../img/icons/textures-uv-channel-off.webp" alt="UV channel icon" height="22"> in the row of the channel.
 
    The icon turns green <img src="../img/icons/textures-uv-channel-on.webp" alt="green UV channel icon" height="22">, and the textures of the channel are laid over the materials.
@@ -38,7 +38,9 @@ The channel rows work like a layers panel: a channel is applied over the channel
 
 ## UDIM
 
-In a UDIM layout, the UV shells lie on several tiles. The tiles are numbered from 1001, and each tile has its own texture file. MeshGarage shows each tile at the full resolution of its file.
+In a UDIM layout, the UV shells lie on several tiles. The tiles are numbered from 1001, and each tile has its own texture file. MeshGarage shows each tile at the full resolution of its file. On the board, the nodes of the tiles are arranged in the UDIM grid. See [Texture nodes and UV nodes](nodes.md).
+
+![A race car with a UDIM layout: the nodes of the UV tiles on the left and the nodes of the texture tiles on the right.](../img/materials/uv_udim.webp)
 
 ### Tiles found by file name
 

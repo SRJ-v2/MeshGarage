@@ -2,9 +2,9 @@
 
 # Measure a model
 
-You can measure a model in two ways. The size rulers show the height, width, and depth of the whole model. The **Measure** tool measures the distance between any two points on the surface. All lengths are shown in the units that are set for the card in the **Units** row. See [Units and model size](units.md).
+You can measure a model in two ways. The size rulers show the height, width, and depth of the whole model. The **Measure** tool measures the distance from one point to another on the surface of the model. All lengths are shown in the units that are set for the card in the **Units** row. See [Units and model size](units.md).
 
-![A vase with size rulers for its height and width and a ruler between two points on its rim.](../img/viewing/measure_rulers.webp)
+![A miniature with size rulers for its height, width, and depth (1), and a ruler between two points on a wrench (2).](../img/viewing/measure_rulers.webp)
 
 ## Measure the overall dimensions
 
@@ -27,7 +27,7 @@ Each end of a size ruler has a green mark <img src="../img/icons/ruler-mark.webp
 
 For example, to find the height of a figure without its head, drag the upper mark of the height ruler down to the shoulders. Near an end of the ruler, the mark snaps to that end.
 
-![A lowered mark on the height ruler, with the outline of the model at that level and the distance between the marks.](../img/viewing/measure_marks.webp)
+![The lowered upper mark of the height ruler, with the outline of the cross-section at the level of the mark and the distance between the marks.](../img/viewing/measure_marks.webp)
 
 ## Measure between two points
 
@@ -41,7 +41,7 @@ For example, to find the height of a figure without its head, drag the upper mar
 
 - To snap a point to the nearest vertex, hold `Ctrl` and click.
 - To cancel a ruler after the first point, press `Esc`. A second press of `Esc` turns off the tool.
-- To delete one ruler, click its label while the tool is on.
+- To delete one ruler, click the number that shows its length while the tool is on.
 - To delete all rulers on the card, click **Clear Rulers** in the **View** panel.
 
 Rulers are saved with the board and appear in rendered images. On a small card, a label shrinks to a dot. To read the label, hover over the dot.

@@ -6,7 +6,7 @@ The Outliner shows the contents of the board as a list: groups, models, images, 
 
 To show or hide the Outliner, press `O` or click the **Outliner** button <img src="../img/icons/toolbar-outliner.webp" alt="Outliner button" height="22"> in the title bar.
 
-![The Outliner: a group, a model unfolded down to its objects, an image, and a text note.](../img/board/outliner_panel.webp)
+![The Outliner: groups, a model expanded down to its objects and sub-objects, images, and text notes.](../img/board/outliner_panel.webp)
 
 ## Sections
 

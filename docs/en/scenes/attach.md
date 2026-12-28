@@ -17,7 +17,7 @@ If you cannot see the surface that you need, for example the sole of a miniature
 
 To cancel after the first click, press `Esc`.
 
-[![A click on the sole of a miniature and then on the top surface of a base: the miniature stands on the base, and the two cards become one scene.](../img/scenes/attach_clicks.webp)](../img/scenes/attach_clicks.mp4)
+![A grip plate clicked while G is held, with the selected surface highlighted in green (1), a click on the surface of a handle on another card (2), and the plate attached to the handle, with the two cards merged into one scene (3).](../img/scenes/attach_clicks.webp)
 
 ## Attach by dragging
 
@@ -32,7 +32,7 @@ To cancel after the first click, press `Esc`.
 
 4. Release the mouse button over the surface on which you want the model to stand.
 
-[![A green line is dragged from the sole of a miniature to the top surface of a base: the miniature stands on the base, and the two cards become one scene.](../img/scenes/attach_drag.webp)](../img/scenes/attach_drag.mp4)
+![A green line from an orange part to the body of a handle on another card. A frame marks the card that will receive the part.](../img/scenes/attach_drag.webp)
 
 ## What you get
 

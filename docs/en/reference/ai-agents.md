@@ -15,7 +15,7 @@ Agent access to the board is turned off by default. If an agent starts MeshGarag
 - Read a model file without opening MeshGarage: the polygon count, the size and units, materials, UV layouts, textures, and animation.
 - Run the mesh check and name every mesh error and warning that it finds, together with its location on the model.
 - Check a whole folder of models. For example, look through every miniature in a set for walls that are too thin to print.
-- Open models on the board, group, sort, and rename them, and set the shading mode, the lights, and the view of a model.
+- Open models on the board, group, sort, and rename them, switch them between Clay and PBR, and set the lights and the view of a model.
 - Highlight triangles or objects on a model, place rulers, and write notes with arrows next to the model.
 - Build scenes: position the objects and place one model on another.
 - Save the board, a sorted project, and images of the board.
@@ -83,7 +83,7 @@ Where the entry goes depends on the program:
 
 | Program | What to do |
 |---|---|
-| LM Studio 0.3.17 or later | In MeshGarage, click **Add to LM Studio**, and then click **Add** in the LM Studio window. You do not need to copy the entry. In the chat, click the hammer icon (its tooltip is **Integrations**) and turn on `meshgarage`. |
+| LM Studio 0.3.17 or later | In MeshGarage, click **Add to LM Studio**, and then click **Add** in the LM Studio window. You do not need to copy the entry. Then turn on `meshgarage` in the **Integrations** list to the right of the chat: right after it is added, it is off. |
 | Jan | Open **Settings** > **MCP Servers** and click **Add MCP Server**. Type the name `meshgarage` and select the **STDIO** type. Paste the path to `mgcli.exe` into the **Command** field and type `mcp` in the **Arguments** field. Click **Save**, and then turn on the server. In the settings of the language model, under **Capabilities**, turn on **Tools**. Otherwise, the model cannot use the MeshGarage commands. |
 | AnythingLLM 1.8.0 or later | Open the **Agent Skills** page. When you open it for the first time, AnythingLLM creates the file `%APPDATA%\anythingllm-desktop\storage\plugins\anythingllm_mcp_servers.json`. Paste the entry into this file, save it, and click **Refresh** on the same page. Start each task in the chat with `@agent`. |
 
@@ -91,7 +91,7 @@ If the settings file is empty or contains only an empty `mcpServers` section, re
 
 In LM Studio, you can also paste the entry by hand. In the right sidebar, in the **Integrations** section, click **Install** and select **Edit mcp.json**.
 
-Two things were tested in LM Studio 0.4.14: the **Add to LM Studio** button opens the window for adding the server, and a language model runs MeshGarage commands. Adding the server with **Add** and working in the LM Studio chat were not tested. The steps for Jan and AnythingLLM come from the documentation of these programs as of December 2026 and were not tested in the programs themselves.
+The connection was tested in LM Studio 0.4.14. The server was added with **Add to LM Studio** and **Add** and turned on in the **Integrations** list. The language model then completed a task in the chat. LM Studio asks you to confirm each command with the **Proceed** button. The steps for Jan and AnythingLLM come from the documentation of these programs as of December 2026 and were not tested in the programs themselves.
 
 ### Use a language model without an agent program
 
@@ -143,7 +143,7 @@ The model `gpt-oss-20b` was tested in LM Studio 0.4.14 on a laptop. Its NVIDIA G
 | Task | Result |
 |---|---|
 | Check a model file: report the number of polygons and vertices, the materials, and the mesh errors | The language model completed the task in every attempt. It gave the correct number of polygons, vertices, and materials. Some of its comments on the numbers were inaccurate. |
-| Open a model on the board, turn on Clay mode, check the mesh, highlight polygons, and save a screenshot, all in one task | The language model did not complete all the steps in any of the five attempts. It stopped halfway or reported a step that it had not done. |
+| Open a model on the board, switch it to Clay, check the mesh, highlight polygons, and save a screenshot, all in one task | The language model did not complete all the steps in any of the five attempts. It stopped halfway or reported a step that it had not done. |
 | The same five steps, each as a separate task | In one attempt out of three, the language model completed all the steps. In the other two, it completed four out of five. |
 
 To get more reliable results from a local model, do the following:

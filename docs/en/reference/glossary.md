@@ -30,7 +30,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **Clay**
 
-  A shading mode that covers the whole model with one material without textures so that you can judge the shape.
+  A way to display a mesh in which one material without textures covers the whole model. It is used to judge the shape and to check models for 3D printing.
 
 - **Clip**
 
@@ -98,7 +98,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **PBR**
 
-  Physically based rendering. In this shading mode, materials are described by maps: Albedo, Normal, Roughness, Metallic, and others.
+  Physically based rendering. A way to display a mesh in which a model is shown with its materials and textures, computed by a physically based shader. The materials are described by maps: Albedo, Normal, Roughness, Metallic, and others.
 
 - **Piece**
 
@@ -170,7 +170,7 @@ This glossary defines the terms used in this guide. The entries are in alphabeti
 
 - **Wireframe**
 
-  The polygon edges of a mesh, drawn as lines over the model. The **Wireframe Overlay** option turns them on.
+  The polygon mesh of a model, drawn as lines over it. The **Wireframe Overlay** option turns it on.
 
 ## See also
 

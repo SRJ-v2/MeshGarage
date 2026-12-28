@@ -2,9 +2,9 @@
 
 # Skeleton, weights, and blend shapes
 
-A model made for animation has a skeleton, weights that bind its vertices to the bones, and often blend shapes. MeshGarage shows all of these on the card. You can see which vertices a bone moves, and you can rotate the bone to check the skinning. Each blend shape has a slider that sets its weight. None of these actions changes the model file.
+A model made for animation has a skeleton and weights that bind its vertices to the bones. Often it also has blend shapes, which are stored shapes of the mesh, such as facial expressions. MeshGarage shows all of these on the card. You can see which vertices a bone moves, and you can rotate the bone to check the skinning. Each blend shape has a slider that sets its weight. None of these actions changes the model file.
 
-![A model shown as a skeleton: the bone under the cursor and its weights on the mesh.](../img/animation/rig_skeleton.webp)<br><sub>Model: Business Female 01 from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, MIT License</sub>
+![The skeleton of a chameleon (1) and the weights of one of its tail bones on the mesh (2).](../img/animation/rig_skeleton.webp)
 
 ## Show the skeleton
 
@@ -42,17 +42,19 @@ The rotations are added to the current pose: the pose from the file or a frame o
 
 ## Blend shapes
 
-[![The Blend Shapes panel next to a card: one slider changes the face of the model.](../img/animation/rig_blend-shapes.webp)](../img/animation/rig_blend-shapes.mp4)<br><sub>Model: Business Female 01 from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, MIT License</sub>
+![A pufferfish and the Blend Shapes panel: all the sliders are at zero (1), then the two upper sliders are moved, and the fish is puffed up with its spines out (2).](../img/animation/rig_blend-shapes.webp)
 
 1. Hover over the card of an FBX model that has blend shapes.
 2. Press `J`.
 
-   The **Blend Shapes** panel opens next to the card, with a slider for each shape. You can also open the panel with the **Blend Shapes** switch <img src="../img/icons/anim-blend-shapes.webp" alt="Blend Shapes button" height="22"> in the **Animation** panel of the card menu. Next to the name of the switch, the menu shows the number of shapes.
+   The **Blend Shapes** panel opens next to the card, with a slider for each blend shape. You can also open the panel with the **Blend Shapes** switch <img src="../img/icons/anim-blend-shapes.webp" alt="Blend Shapes button" height="22"> in the **Animation** panel of the card menu. Next to the name of the switch, the menu shows the number of blend shapes.
 
-3. To set the weight of a shape, drag its slider.
+3. To set the weight of a blend shape, drag its slider.
+
+   The model changes shape.
 
 - A weight that you set by hand replaces the weight from the clip. The sliders that the clip drives are shown in a darker color.
-- If the model has many shapes, type part of a name in the search box of the panel, or scroll the list with the mouse wheel.
+- If the model has many blend shapes, type part of a name in the search box of the panel, or scroll the list with the mouse wheel.
 - **Reset Bone Turns** also resets the weights that you set by hand.
 - For a model without a skeleton, the **Animation** panel might not have the **Blend Shapes** switch or the **Reset Bone Turns** button. In that case, press `J` to open the **Blend Shapes** panel and `Shift+B` to reset the weights.
 
@@ -87,8 +89,8 @@ The bone tree comes after the checks. To see the weights of a bone on the model,
 ## Known limitations
 
 - MeshGarage applies bone constraints only from FBX files. Programs usually bake them into animation keyframes on export.
-- The **Blend Shapes** panel opens only for FBX files. For glTF and GLB files, the **Animation** panel shows only the number of shapes with the note **not played**.
-- **RT Shadow** is unavailable while the skeleton or the weights of a bone are shown. It is also unavailable while a bone is rotated or the weight of a shape is set by hand.
+- The **Blend Shapes** panel opens only for FBX files. For glTF and GLB files, the **Animation** panel shows only the number of blend shapes with the note **not played**.
+- **RT Shadow** is unavailable while the skeleton or the weights of a bone are shown. It is also unavailable while a bone is rotated or the weight of a blend shape is set by hand.
 
 ## See also
 

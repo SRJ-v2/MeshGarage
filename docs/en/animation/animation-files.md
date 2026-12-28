@@ -4,7 +4,7 @@
 
 You can add a separate animation file to a model that has a skeleton and play the clips of that file on the model. Studios often store animation this way: the file holds a skeleton and keyframes but no geometry. MeshGarage matches the bones by name, as game engines do. It does not retarget animation to a different skeleton. No file is changed.
 
-![An animation card connected to a model card by a thread.](../img/animation/animation-files_thread.webp)<br><sub>Model: [Animated Characters 2](https://opengameart.org/content/animated-characters-2) by Kenney (CC0)</sub>
+![An octopus and two animation cards connected to its card by threads.](../img/animation/animation-files_thread.webp)
 
 ## What you need
 

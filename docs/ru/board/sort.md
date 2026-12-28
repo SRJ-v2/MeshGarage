@@ -43,7 +43,7 @@
 
 Чтобы изменить порядок на обратный, нажмите ту же кнопку ещё раз. Значок на кнопке показывает порядок, который даст следующее нажатие. Например, на кнопке **Name** стрелка направлена от A к Z <img src="../img/icons/sort-name.webp" alt="от A к Z" height="22">, а после нажатия она направлена от Z к A <img src="../img/icons/sort-name-reversed.webp" alt="от Z к A" height="22">.
 
-![Карточки моделей пяти форматов до сортировки по формату (1) и после неё (2).](../img/board/sort_by-format.webp)<br><sub>Models: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers, [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock, [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran, [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0); Warrior, Wizard, and Ranger from [RPG Characters](https://quaternius.com/packs/rpgcharacters.html) by Quaternius (CC0); [MBE PMI test case models](https://www.nist.gov/ctl/smart-connected-systems-division/smart-connected-manufacturing-systems-group/mbe-pmi-0) from the National Institute of Standards and Technology (Public Domain)</sub>
+![Карточки моделей пяти форматов до сортировки по формату (1) и после неё (2).](../img/board/sort_by-format.webp)
 
 Цифрой 1 отмечены карточки до сортировки, а цифрой 2 отмечены те же карточки после сортировки по формату. Каждый ряд занимают модели одного формата.
 
@@ -56,7 +56,7 @@
 ## См. также
 
 - [Группировка карточек](groups.md)
-- [Юниты и размер модели](../viewing/units.md)
+- [Единицы измерения и размер модели](../viewing/units.md)
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Освещение HDRI
 
-В карте HDRI записан свет реального места или студии в виде панорамного изображения. Такой картой MeshGarage освещает карточки в режиме PBR. Она же видна в отражениях. Материал выглядит так, как выглядел бы в этом месте. На доске действует одна карта HDRI для всех моделей. Она загружается из файла `.hdr` или `.exr`.
+В карте HDRI записан свет реального места или студии в виде панорамного изображения. Такой картой MeshGarage освещает модели в PBR. Она же видна в отражениях. Материал выглядит так, как выглядел бы в этом месте. На доске действует одна карта HDRI для всех моделей. Она загружается из файла `.hdr` или `.exr`.
 
-![Карточки в режиме PBR, освещённые HDRI, флажок Show on Cards установлен.](../img/light/hdri_cards.webp)<br><sub>Models: [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock (Poly Haven, CC0); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0); HDRI: [San Giuseppe Bridge](https://polyhaven.com/a/san_giuseppe_bridge) by Greg Zaal (Poly Haven, CC0)</sub>
+![Две карточки в PBR, позади моделей видна карта HDRI; ниже две модели в Clay, на металле и пластике которых она только отражается.](../img/light/hdri_cards.webp)<br><sub>HDRI: [San Giuseppe Bridge](https://polyhaven.com/a/san_giuseppe_bridge) by Greg Zaal (Poly Haven, CC0)</sub>
 
 ## Загрузка HDRI
 
@@ -14,7 +14,7 @@
 - Выберите **Menu** > **Open Project or Model** и укажите файл.
 - Щёлкните правой кнопкой мыши по пустому месту доски. На панели **Light** включите **HDRI**, затем нажмите **Load HDRI** или перетащите файл на эту кнопку.
 
-Если до загрузки карты был включён только студийный свет, при загрузке переключатель **HDRI** включается, а переключатель **Studio Lights** выключается. Карточки в режиме PBR в этом случае освещает только окружение. Студийный свет и HDRI можно включать одновременно или по одному. См. раздел «HDRI вместе со студийным светом».
+Если до загрузки карты был включён только студийный свет, при загрузке переключатель **HDRI** включается, а переключатель **Studio Lights** выключается. Модели в PBR в этом случае освещает только окружение. Студийный свет и HDRI можно включать одновременно или по одному. См. раздел «HDRI вместе со студийным светом».
 
 > **Примечание:** Файл `.exr`, перенесённый на карточку модели, становится текстурой этой модели. Чтобы осветить модели картой из этого файла, перетащите его на пустое место доски.
 
@@ -24,7 +24,7 @@
 
 - **Show on Cards**
 
-  Показывает карту HDRI позади модели на каждой карточке в режиме PBR.
+  Показывает карту HDRI позади модели на каждой карточке, которая показана в PBR.
 
 - **Auto Exposure**
 
@@ -55,7 +55,7 @@
 
 Карту можно повернуть и без клавиши `R`: удерживая `Shift` и левую кнопку, проведите мышью по доске влево или вправо.
 
-[![Карта HDRI поворачивается вокруг моделей, пока пользователь удерживает клавишу R.](../img/light/hdri_rotate.webp)](../img/light/hdri_rotate.mp4)<br><sub>Models: [Portable Generator](https://polyhaven.com/a/portable_generator) by James Ray Cock (Poly Haven, CC0); [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) by Guido Odendahl and Eric Chadwick (Khronos glTF Sample Assets, CC0); HDRI: [San Giuseppe Bridge](https://polyhaven.com/a/san_giuseppe_bridge) by Greg Zaal (Poly Haven, CC0)</sub>
+![Модель и карта HDRI позади неё до поворота (1) и после поворота (2): вместе с картой сместились свет и отражения.](../img/light/hdri_rotate.webp)<br><sub>HDRI: [San Giuseppe Bridge](https://polyhaven.com/a/san_giuseppe_bridge) by Greg Zaal (Poly Haven, CC0)</sub>
 
 ## HDRI вместе со студийным светом
 
@@ -65,9 +65,9 @@
 
 ## На что влияет HDRI
 
-- Карточки в режиме PBR получают от карты свет и отражения.
-- Карточки в режиме Clay по-прежнему освещены студийным светом. Материал Clay с отражениями, например **Steel** или **Gold**, отражает карту HDRI вместо встроенной студии.
-- Если для параметра **Tone Mapping** выбрано значение **Auto**, при свете HDRI слишком яркие блики смягчаются. См. [Настройки приложения](../reference/preferences.md).
+- Модели в PBR получают от карты свет и отражения.
+- В Clay карта видна только в отражениях, например на металле или на пластике, а освещены модели по-прежнему студийным светом. Материал с отражениями, например **Steel** или **Gold**, отражает карту HDRI вместо встроенной студии.
+- Если в опции **Tone Mapping** выбрано значение **Auto**, при свете HDRI слишком яркие блики смягчаются. См. [Настройки приложения](../reference/preferences.md).
 
 Карта HDRI сохраняется вместе с доской. Проект с сортировкой хранит копию её файла.
 

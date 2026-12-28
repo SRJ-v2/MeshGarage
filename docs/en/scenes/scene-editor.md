@@ -4,7 +4,7 @@
 
 The Scene Editor shows one scene full screen. In it, you move, rotate, and scale the objects of the scene and place them on one another. You play their animation on a timeline. The editor only arranges objects: it does not change any mesh, and it writes nothing to the model files.
 
-![The Scene Editor: the toolbar, the object list, the viewport with the gizmo, and the timeline.](../img/scenes/scene-editor_overview.webp)<br><sub>Models: Warrior and Wizard from [RPG Characters](https://quaternius.com/packs/rpgcharacters.html) by Quaternius (CC0)</sub>
+![The Scene Editor: the toolbar, the object list, the viewport with the gizmo, and the timeline.](../img/scenes/scene-editor_overview.webp)
 
 | Number | Part | What it holds |
 |---|---|---|

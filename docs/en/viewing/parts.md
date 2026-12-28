@@ -20,6 +20,8 @@ MeshGarage divides the parts of a model into objects and sub-objects:
 | `Ctrl+H` | Hides all objects of the model except the one under the cursor |
 | `Shift+H` | Shows all hidden objects of this card; if the file of the model has lights, turns all of them on |
 
+![A race car: the whole model (1), the model without the objects hidden with the H key (2), and only the engine, left on the card with Ctrl+H (3).](../img/viewing/parts_hide.webp)
+
 You do not need to select the card for this. The keys also work on a sliced model, but not on a scene card. `H` and `Ctrl+H` have no effect while animation or the exploded view is on, the skeleton is shown, or a sub-object is hidden.
 
 ## Hide objects in the Outliner
@@ -35,11 +37,11 @@ To highlight a sub-object on the model, hover over its name. To keep the highlig
 
 The Outliner also lists the groups and the display layers of an FBX file, and each of their rows has its own eye. See [Outliner](../board/outliner.md).
 
-![The Outliner with the objects of a model, two of which are hidden on the card.](../img/viewing/parts_outliner.webp)<br><sub>Model: [Chess Set](https://polyhaven.com/a/chess_set) by Riley Queen (Poly Haven, CC0)</sub>
+![The Outliner with the materials, objects, and sub-objects of a lantern. The objects with one of the materials are hidden.](../img/viewing/parts_outliner.webp)
 
 ## Hide objects by material
 
-Switch the card to PBR mode and open the card menu. In the **Textures** panel, click the icon <img src="../img/icons/textures-material-on.webp" alt="material icon in the table" height="22"> in the row of the material. The objects with this material disappear. To show them again, click the icon once more.
+Switch the card to PBR and open the card menu. In the **Textures** panel, click the icon <img src="../img/icons/textures-material-on.webp" alt="material icon in the table" height="22"> in the row of the material. The objects with this material disappear. To show them again, click the icon once more.
 
 If the model has no UV layout, the card menu has no **Textures** panel. In that case, hide the material in the Outliner.
 
@@ -58,7 +60,7 @@ The **Exploded View** option moves the parts of the model apart so that you can 
 
 The card grows to hold the separated parts, and the parts themselves keep their size on the screen. When you turn off **Exploded View**, the card returns to its previous size.
 
-[![The wheels, the cannonballs, and the barrel of a cannon move away from the carriage and back again as the Distance slider moves.](../img/viewing/parts_explode.webp)](../img/viewing/parts_explode.mp4)<br><sub>Model: [Cannon 01](https://polyhaven.com/a/cannon_01) by James Ray Cock and Yann Kervran (Poly Haven, CC0)</sub>
+![A race car with the Exploded View option on: only the objects are moved apart (1), the objects and sub-objects are moved apart (2).](../img/viewing/parts_explode.webp)
 
 > [!NOTE]
 > The menu of a scene card and the shared menu of the selection do not have the **Exploded View** option. If a model has more than 12 million triangles, its parts do not move apart. While the exploded view is on, the **RT Shadow** option is unavailable.

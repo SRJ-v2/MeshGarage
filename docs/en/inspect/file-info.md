@@ -4,7 +4,7 @@
 
 The **File Info** panel shows what a model file contains: its format and authorship, polygon and vertex counts, size and units, materials, and skeleton. It also holds the check that finds mesh errors and warnings. The counts match the ones that a 3D program or a game engine reports.
 
-![The File Info panel next to a card.](../img/inspect/file-info_panel.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
+![A radio and the File Info panel next to its card.](../img/inspect/file-info_panel.webp)
 
 ## Open the panel
 
@@ -91,6 +91,10 @@ The **Mesh Analysis** section holds the **Check Mesh** button and the result of 
 
   The width, height, and depth of the bounding box of the model, in the units of the card.
 
+- **volume**, **surface area**
+
+  The volume and the surface area of the model. The volume does not include cavities, and where parts of the model intersect, it is counted once. If the surface has holes, the volume is approximate and marked with the ≈ sign. If the surface of the model is not closed, the row shows **no volume** instead.
+
 - **Units**
 
   The units of the file and their source: recorded in the file or set by the format specification.
@@ -113,6 +117,7 @@ In the **Materials and Textures** section, each material has a row with the tags
 - The share of the tile that the layout fills
 - The share of the layout that overlaps
 - The number of faces that have no area in UV space
+- The texel density: how many pixels of the material's texture fall on 1 cm of the surface
 
 Textures that a material names but that are missing on disk are shown in red. The UV icon <img src="../img/icons/file-info-uv.webp" alt="UV icon in the row of a material" height="22"> in the row of a material shows or hides the node of its UV layout on the board.
 

@@ -20,7 +20,7 @@ The check works with all supported formats. It does not change the model file.
 
    Each error and each warning has its own row with a count. Red marks the errors, which cause problems with the model in an engine or in printing. Yellow marks the warnings: they do not necessarily interfere with work on the model, but they are worth checking. The **no errors found** row means that the check found nothing.
 
-![The Mesh Analysis section after a check, and the tooltip of one row with the drawings Correct and With the error.](../img/inspect/mesh-analysis_result.webp)
+![The Mesh Analysis section after a check, and the tooltip of the flipped face normals row with the drawings Correct and With the error.](../img/inspect/mesh-analysis_result.webp)
 
 MeshGarage saves the result. The next time you open this file, the section shows the result immediately. If the file has changed, run the check again.
 
@@ -28,13 +28,11 @@ MeshGarage saves the result. The next time you open this file, the section shows
 
 1. Hover over the name of an error or warning.
 
-   A tooltip appears with two drawings: **Correct** and **With the error**. The places where the error or warning was found are highlighted on the card: faces as colored patches, vertices as dots, and edges as lines.
+   A tooltip appears with two drawings that show the correct mesh (**Correct**) and what the error looks like (**With the error**). The places where the error or warning was found are highlighted on the card: faces as colored patches, vertices as dots, and edges as lines.
 
 2. To keep the highlight, click the name.
 3. To examine these places, orbit the model and zoom in on the board. Highlights behind the surface of the model are fainter.
 4. To remove the highlight, click the name again.
-
-[![After you click the name of an error, the faces with this error stay highlighted while you orbit the model.](../img/inspect/mesh-analysis_marks.webp)](../img/inspect/mesh-analysis_marks.mp4)
 
 ## Show only objects with errors
 
@@ -48,18 +46,18 @@ If a model consists of many objects, you can find the errors faster with everyth
 
 ### Show cracks at unconnected vertices
 
-Unconnected vertices lie exactly on top of each other, so the cracks in the surface cannot be seen. To make the cracks visible, do the following:
+Unconnected vertices have the same coordinates but are not merged, so the surface looks intact. To see where the cracks are, do the following:
 
 1. On the card, show only the objects that have the **unconnected verts** error, or click the name of this error.
 2. Hover over the card and press `Space`.
 
-   The sub-objects that only touch each other move apart, and the cracks become visible.
+   All the parts with this error move apart, and the cracks become visible.
 
-3. To move the sub-objects back into place, press `Space` again.
+3. To move the parts back into place, press `Space` again.
 
-![Three views: a set of three objects, only the hemisphere that has unconnected vertices, and the same hemisphere after Space is pressed, with its upper part moved away from the lower part.](../img/inspect/mesh-analysis_isolate.webp)
+![A radio: the whole model (1), only its objects that have the error (2), and its case after Space is pressed, with the parts moved away from each other and the cracks visible (3).](../img/inspect/mesh-analysis_isolate.webp)
 
-In the image, 1 is the whole model, 2 is only the object with the error, and 3 is the crack between the sub-objects.
+In the image, 1 is the whole model, and 2 is only the objects with the error. 3 is the case, whose parts moved apart at the unconnected vertices.
 
 ## Notes on the results
 

@@ -2,9 +2,9 @@
 
 # PBR materials and glass
 
-A card in PBR mode shows the materials of the model with their textures. The sliders of the **Material** panel in the card menu set the values that the textures do not provide. You can change these values for all materials at once or for one material. In the same panel, you can turn a material into glass. The model file does not change.
+In PBR, a model is shown with its materials and textures, computed by a physically based shader. The sliders of the **Material** panel in the card menu set the values that the textures do not provide. You can change these values for all materials at once or for one material. In the same panel, you can turn a material into glass. The model file does not change.
 
-![The Material panel of a card in PBR mode: a color swatch and sliders.](../img/materials/pbr_panel.webp)
+![The Material panel with PBR selected: a color swatch and sliders.](../img/materials/pbr_panel.webp)
 
 ## Material values
 
@@ -41,14 +41,14 @@ For a material with textures, some of the sliders have no effect:
 - **Roughness / Gloss** and **Metal** have no effect if the material has any of these textures: Roughness, Metallic, or AO. The values come from the textures and from the model file.
 - **Clear Coat** and **Coat Gloss** affect only materials without textures.
 
-When a card switches to PBR mode, **Base Color** and **Roughness / Gloss** return to their default values. The same happens if you press `2` when the card is already in this mode. The values that you set for individual materials are kept.
+When a card switches to PBR, **Base Color** and **Roughness / Gloss** return to their default values. The same happens if you press `2` when the card is already in PBR. The values that you set for individual materials are kept.
 
 ## Edit one material
 
 By default, the sliders change all materials of the model, and the line under the sliders reads **All Materials**. To change only one material, select it in any of these ways:
 
 - With the card menu open, click the model where the material is.
-- Hover over the model where the material is, and press `K`. If the card menu is closed, it opens. A card in Clay mode switches to PBR mode.
+- Hover over the model where the material is, and press `K`. If the card menu is closed, it opens. A card in Clay switches to PBR.
 - In the **Textures** panel, click the name of the material in the table.
 
 The line under the sliders now shows the name of the material, and the sliders change only that material. When you click the model or press `K`, the objects that use this material flash green.
@@ -70,7 +70,7 @@ If the material has an Alpha texture, the texture sets where the glass is more t
 
 To make the material opaque again, return the **Glass** slider to 0.
 
-![A lantern with an opaque globe (1) and the same lantern with a glass globe (2).](../img/materials/pbr_glass.webp)<br><sub>Model: [Lantern 01](https://polyhaven.com/a/Lantern_01) by Rajil Jose Macatangay (Poly Haven, CC0)</sub>
+![A lantern with an opaque globe (1) and the same lantern with a glass globe (2).](../img/materials/pbr_glass.webp)
 
 ### Glass assigned automatically
 

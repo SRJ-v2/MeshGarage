@@ -4,7 +4,7 @@
 
 An FBX file can store the cameras and lights of its scene. MeshGarage reads them, so you can view the model through a camera of the file and light it with the lights of the file. The card then shows the shot with the composition and the lighting that the author set up. If a camera is animated, you can also watch its motion on the card.
 
-![A card with the view from a camera of the file, lit by a light of the file: a cafe on a street corner.](../img/animation/file-cameras-lights_card.webp)<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
+![A card with the view from a camera of the file: a garage lit by the lights of the same file.](../img/animation/file-cameras-lights_card.webp)
 
 ## Scene panel
 
@@ -22,7 +22,7 @@ When the model file holds cameras or lights, the card menu has a **Scene** panel
 
 - **Scene Lights** (3)
 
-  Lights the model with the lights of the file. On this card, they replace the studio lights and the HDRI map, both in Clay mode and in PBR mode. The other light options are visible while the switch is on.
+  Lights the model with the lights of the file. On this card, they replace the studio lights and the HDRI map, both in Clay and in PBR. The other light options are visible while the switch is on.
 
 - **Auto Exposure** and **Exposure** (4)
 
@@ -60,7 +60,7 @@ When the model file holds cameras or lights, the card menu has a **Scene** panel
 
 To see the path of the camera and the view from it at the same time, add the model to the board as two cards. On the first card, keep the regular view and select the **Show Cameras and Lights** checkbox. This card shows where the camera travels through the scene. On the second card, select this camera in the **View From** list.
 
-[![Two cards of one scene: the left card shows the whole street and the moving camera, and the right card switches to the view from this camera.](../img/animation/file-cameras-lights_camera.webp)](../img/animation/file-cameras-lights_camera.mp4)<br>*On the left card, the number 1 marks the camera.*<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
+[![Two cards of one scene: the left card shows the whole garage and the moving Follow_Kart camera, and the right card shows the view from this camera.](../img/animation/file-cameras-lights_camera.webp)](../img/animation/file-cameras-lights_camera.mp4)
 
 ## Use the lights of the file
 
@@ -79,7 +79,7 @@ Surfaces that no light of the file shines on stay black. The shaded side of a st
 
 Scene View shows the model full screen, over the board, with the cameras and lights of its file.
 
-![Scene View: the list of cameras, lights, and groups of the model on the left, and the whole scene with a camera frustum on the right.](../img/animation/file-cameras-lights_scene-view.webp)<br><sub>Scene: [Amazon Lumberyard Bistro](https://developer.nvidia.com/orca/amazon-lumberyard-bistro), Open Research Content Archive (ORCA), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), textures converted to PNG</sub>
+![Scene View: the list of cameras, lights, and groups of the model on the left, and the whole scene with its cameras and lights on the right.](../img/animation/file-cameras-lights_scene-view.webp)
 
 1. In the card menu, in the **Scene** panel, click **Open Scene View** <img src="../img/icons/scene-view-open.webp" alt="Open Scene View button" height="22">.
 2. Look around the scene:

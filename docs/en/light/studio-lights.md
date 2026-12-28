@@ -16,7 +16,7 @@ The lights are tied to the view, not to the model. No matter how you orbit the m
 
 - **Studio Lights**
 
-  Turns the three lights on or off for cards in PBR mode. Cards in Clay mode are always lit by them, even when the switch is off. While the switch is off, the options of the lights are hidden in the menu.
+  Turns the three lights on or off for models in PBR. Models in Clay are always lit by them, even when the switch is off. While the switch is off, the options of the lights are hidden in the menu.
 
 - **Key Light**
 
@@ -59,7 +59,7 @@ You can change the direction and the brightness of the lights interactively whil
 
 The change applies to all cards on the board. The lighting settings are saved with the board.
 
-[![The key light moves around the model while the Q key is held.](../img/light/studio-lights_key.webp)](../img/light/studio-lights_key.mp4)
+![Two miniatures: the key light is to the left of the models (1) and to the right of them (2).](../img/light/studio-lights_key.webp)
 
 ## Reset the lights
 

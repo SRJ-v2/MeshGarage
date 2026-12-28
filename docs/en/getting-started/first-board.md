@@ -2,9 +2,9 @@
 
 # Your first board
 
-In this lesson, you open two models, look at them in different shading modes, move the lights, check a file, and save the board. The lesson takes about 15 minutes. You do not need any experience with MeshGarage.
+In this lesson, you open two models, compare how they look in Clay and in PBR, move the lights, check a file, and save the board. The lesson takes about 15 minutes. You do not need any experience with MeshGarage.
 
-![A model card on the board, with the File Info panel open next to it.](../img/getting-started/first-board_result.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
+![A model card on the board, with the File Info panel open next to it.](../img/getting-started/first-board_result.webp)
 
 ## What you need
 
@@ -17,9 +17,9 @@ In this lesson, you open two models, look at them in different shading modes, mo
 
    A card with the model appears on the board.
 
-   ![A model card on the board right after the file is opened.](../img/getting-started/first-board_open.webp)<br><sub>Model: [Vintage Video Camera](https://polyhaven.com/a/vintage_video_camera) by James Ray Cock and Jenelle van Heerden (Poly Haven, CC0)</sub>
+   ![A model card on the board right after the file is opened.](../img/getting-started/first-board_open.webp)
 
-If texture files are stored next to the model, MeshGarage finds them and assigns them to the materials. Such a model opens with its textures, in PBR mode.
+If texture files are stored next to the model, MeshGarage finds them and assigns them to the materials. Such a model opens in PBR, with its textures.
 
 ## 2. Move around the board
 
@@ -46,24 +46,24 @@ If texture files are stored next to the model, MeshGarage finds them and assigns
 
 The left mouse button moves a card across the board, and the right mouse button orbits the model inside the card.
 
-## 4. Switch the shading mode
+## 4. Compare Clay, PBR, and the Normals view
 
 1. Click the card to select it.
 2. Press `1`.
 
-   The card switches to Clay mode. In this mode, one material without textures covers the whole model and brings out its shape and shading.
+   The card switches to Clay. One material without textures covers the whole model, so its shape is easy to see.
 
 3. Press `2`.
 
-   The card switches to PBR mode. In this mode, the model is shown with its materials and textures.
+   The card switches to PBR. The model is shown with its materials and textures.
 
 4. Press `3`.
 
    The Normals view turns on. It colors the surface by the direction of its normals, so shading errors appear as abrupt changes of color.
 
-5. Press `2` to return to PBR mode.
+5. Press `2` to return to PBR.
 
-![A chest in Clay mode (1), in PBR mode (2), and in the Normals view (3).](../img/getting-started/first-board_modes.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
+![A toolbox in Clay (1), in PBR (2), and in the Normals view (3).](../img/getting-started/first-board_modes.webp)
 
 ## 5. Move the lights
 
@@ -85,9 +85,9 @@ To move the fill light, hold `W` instead of `Q`. To move the rim light, hold `E`
 
 2. In the **View** panel, turn on **Wireframe Overlay**.
 
-   The edges of the mesh appear over the model.
+   The polygon mesh appears over the model.
 
-   ![The card menu with the Wireframe Overlay option turned on, and the edges of the mesh visible over the model.](../img/getting-started/first-board_card-menu.webp)<br><sub>Model: Warrior from [RPG Characters](https://quaternius.com/packs/rpgcharacters.html) by Quaternius (CC0)</sub>
+   ![The card menu with the Wireframe Overlay option turned on, and the polygon mesh visible over the model.](../img/getting-started/first-board_card-menu.webp)
 
 3. Hover over any option.
 
@@ -109,7 +109,7 @@ To move the fill light, hold `W` instead of `Q`. To move the rim light, hold `E`
 
    The places where this error or warning was found are highlighted on the model.
 
-   ![The File Info panel next to the card. The places found by Check Mesh are highlighted on the model, and a tooltip shows an example of the error.](../img/getting-started/first-board_file-info.webp)<br><sub>Model: [Treasure Chest](https://polyhaven.com/a/treasure_chest) by Rico Cilliers (Poly Haven, CC0)</sub>
+   ![The File Info panel next to the card. The places found by Check Mesh are highlighted on the model, and a tooltip shows an example of the error.](../img/getting-started/first-board_file-info.webp)
 
 4. To close the panel, hover over the card again and press `I`.
 
@@ -130,7 +130,7 @@ To move the fill light, hold `W` instead of `Q`. To move the rim light, hold `E`
 
 5. In the header of the **Material** panel, select **Clay**.
 
-   Both models switch to Clay mode.
+   Both models switch to Clay.
 
 ## 9. Save the board
 
@@ -143,7 +143,7 @@ MeshGarage saves the board to a `.meg` file. This file stores the positions of t
 
 - How to open models by dragging files onto the board.
 - How to zoom and pan the board, and how to frame cards with `F`.
-- How to orbit a model and switch between Clay mode, PBR mode, and the Normals view.
+- How to orbit a model and switch between Clay, PBR, and the Normals view.
 - How to move the lights of the board with `Q`, `W`, and `E`.
 - How to open the card menu, read the hints, and check a file in the **File Info** panel.
 - How to change the options of several cards at once and save the board.

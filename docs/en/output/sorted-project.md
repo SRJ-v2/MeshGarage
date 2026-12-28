@@ -4,7 +4,7 @@
 
 A sorted project stores the board together with copies of all its files, sorted into folders. Each model is stored together with its textures, the groups on the board become folders, and the textures are named after their model and map. Files that were stored in different folders become one organized folder tree: you only need to group the cards on the board. The original files stay in their places and keep their names, because the project stores copies.
 
-![Groups on the board and the folders that they become in a sorted project.](../img/output/sorted-project_folders.webp)<br><sub>Model: [Sphinx (plaster cast KAS38)](https://open.smk.dk/artwork/image/KAS38) from SMK, Statens Museum for Kunst (Public Domain)</sub>
+![Groups on the board and the folders that they become in a sorted project.](../img/output/sorted-project_folders.webp)
 
 ## Before you save
 

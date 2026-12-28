@@ -4,7 +4,7 @@
 
 A scene card shows several models together in one 3D space: a character with its props, an assembled set of parts, or furniture in a room. You build a scene from cards that are already on the board, and at any time you can split it back into the same cards. The model files are not changed: the position, rotation, and scale of each object are stored in the scene.
 
-![A scene card with three objects on a floor grid.](../img/scenes/scenes_card.webp)
+![A scene card with five objects on a floor grid: an armchair, a wooden crate, a lantern, a toolbox, and a radio.](../img/scenes/scenes_card.webp)
 
 A model file can also store a scene: an FBX file can contain cameras and lights. Such a file opens as a regular model card. Its card menu has a **Scene** panel with the views from the cameras of the file and with the lights of the file. See [Cameras and lights of a file](../animation/file-cameras-lights.md).
 
@@ -35,11 +35,11 @@ A scene card behaves like a model card. You can move it, add it to a group, and 
 
 - **Material**
 
-  The **Clay** / **PBR** switch sets the mode of the whole scene. In Clay mode, each object has its own block with its Clay material. The **All Objects** block changes the material of all objects at once. In PBR mode, each object is shown with its own materials and textures.
+  The **Clay** / **PBR** switch applies to the whole scene. In Clay, each object has its own block with its Clay material. The **All Objects** block changes the material of all objects at once. In PBR, each object is shown with its own materials and textures.
 
 - **Textures**
 
-  The panel is visible in PBR mode. Select an object in the **Object** list, and then work with its table of materials and maps as on a model card. See [Textures and slots](../materials/textures.md).
+  The panel is visible in PBR. Select an object in the **Object** list, and then work with its table of materials and maps as on a model card. See [Textures and slots](../materials/textures.md).
 
 - **View**
 
